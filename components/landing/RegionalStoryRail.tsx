@@ -8,16 +8,12 @@ export default function RegionalStoryRail({ children, count }: { children: React
   const container = useRef<HTMLDivElement>(null);
   const id = useId();
   const [paused, setPaused] = useState(false);
-  const [reducedMotion, setReducedMotion] = useState(false);
 
   useEffect(() => {
     const element = track.current;
     const wrapper = container.current;
     if (!element || !wrapper) return;
     const preference = matchMedia('(prefers-reduced-motion: reduce)');
-    const updatePreference = () => setReducedMotion(preference.matches);
-    updatePreference();
-    preference.addEventListener('change', updatePreference);
     let visible = false;
     let interactingUntil = 0;
     const observer = new IntersectionObserver(entries => {
@@ -29,17 +25,19 @@ export default function RegionalStoryRail({ children, count }: { children: React
     element.addEventListener('wheel', defer, { passive: true });
     element.addEventListener('keydown', defer);
     const timer = window.setInterval(() => {
-      if (paused || preference.matches || !visible || document.hidden || wrapper.matches(':hover') || wrapper.contains(document.activeElement) || Date.now() < interactingUntil) return;
-      const card = element.firstElementChild?.getBoundingClientRect();
-      if (!card || element.scrollWidth <= element.clientWidth) return;
-      const gap = Number.parseFloat(getComputedStyle(element).columnGap) || 0;
-      const atEnd = element.scrollLeft + element.clientWidth >= element.scrollWidth - 6;
-      element.scrollTo({ left: atEnd ? 0 : element.scrollLeft + card.width + gap, behavior: 'smooth' });
+      if (paused || preference.matches || !visible || document.hidden || element.contains(document.activeElement) || Date.now() < interactingUntil) return;
+      const maximum = element.scrollWidth - element.clientWidth;
+      if (maximum <= 1) return;
+      const origin = element.getBoundingClientRect().left + element.clientLeft;
+      const destinations = Array.from(element.children).map(child => Math.max(0, Math.min(maximum,
+        child.getBoundingClientRect().left - origin + element.scrollLeft,
+      )));
+      const next = destinations.find(left => left > element.scrollLeft + 4);
+      element.scrollTo({ left: next ?? 0, behavior: next === undefined ? 'instant' : 'smooth' });
     }, 6000);
     return () => {
       window.clearInterval(timer);
       observer.disconnect();
-      preference.removeEventListener('change', updatePreference);
       element.removeEventListener('pointerdown', defer);
       element.removeEventListener('wheel', defer);
       element.removeEventListener('keydown', defer);
@@ -47,7 +45,10 @@ export default function RegionalStoryRail({ children, count }: { children: React
   }, [paused]);
 
   return <div className="kk-regional-stories" ref={container}>
-    <div className="kk-story-rail-controls"><p>{count} regional stories <span>· Swipe or scroll to explore</span></p>{!reducedMotion && <button type="button" aria-controls={id} aria-pressed={paused} onClick={() => setPaused(value => !value)}>{paused ? 'Resume carousel' : 'Pause carousel'}</button>}</div>
-    <div className="kk-journal-story-grid kk-story-rail" ref={track} id={id} tabIndex={0} role="region" aria-roledescription="carousel" aria-label="Regional craft stories">{children}</div>
+    <div className="kk-story-rail-controls"><p>{count} regional stories <span>· Swipe or scroll to explore</span></p></div>
+    <p id={`${id}-help`} className="kk-sr-only">{paused ? 'Automatic movement is paused. Press Space to resume.' : 'Focus pauses movement while reading. Press Space to keep movement paused.'}</p>
+    <div className="kk-journal-story-grid kk-story-rail" ref={track} id={id} tabIndex={0} role="region" aria-label="Regional craft stories" aria-keyshortcuts="Space" aria-describedby={`${id}-help`} onKeyDown={event => {
+      if (event.target === event.currentTarget && event.key === ' ') { event.preventDefault(); setPaused(value => !value); }
+    }}>{children}</div>
   </div>;
 }

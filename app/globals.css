@@ -4839,3 +4839,8 @@ body .nav .nav-right .kk-search-panel .kk-search-results.kk-search-results { pos
 }
 .kk-craft-shop .kk-craft-filter-panel .kk-craft-directory-filters { background: transparent; }
 .kk-craft-zoom { border: 3px double var(--kk-line); }
+
+/* Page-language farewells retain the current regional footer palette. */
+.kk-site-footer .kk-footer-farewell-local { max-width: 100%; color: inherit; font-size: 16px; line-height: 1.8; letter-spacing: normal; overflow-wrap: anywhere; unicode-bidi: isolate; }
+/* Explore shares the localized footer; the atlas itself is unchanged. */
+body:has(.kk-explore) > .kk-site-footer { display: block; }

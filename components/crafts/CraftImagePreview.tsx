@@ -3,7 +3,7 @@
 import { useEffect, useId, useRef, useState } from 'react';
 import Image from 'next/image';
 import Link from 'next/link';
-import { ArrowUpRight, Minus, Plus, RotateCcw, X } from 'lucide-react';
+import { Box, Minus, Plus, RotateCcw, X } from 'lucide-react';
 import { type ImageAsset } from '@/lib/states/types';
 
 /** A native modal keeps keyboard focus contained while inspecting existing artwork. */
@@ -36,7 +36,7 @@ export default function CraftImagePreview({ image, name, href, onClose }: { imag
   }}>
     <header><h2 id={`${id}-title`}>{name}</h2><button type="button" aria-label="Close image preview" onClick={onClose}><X size={22} aria-hidden="true" /></button></header>
     <div className="kk-craft-zoom-viewport" ref={viewport} tabIndex={0} role="region" aria-label="Artwork detail; scroll to inspect when enlarged"><div style={{ width: `${zoom * 100}%`, height: `${zoom * 100}%` }}><Image src={image.src} alt={image.alt} fill sizes="(min-width: 1024px) 1200px, 100vw" quality={90} /></div></div>
-    <div className="kk-craft-zoom-controls"><button type="button" aria-label="Zoom out" disabled={zoom <= 1} onClick={() => setZoom(value => Math.max(1, value - .5))}><Minus size={20} aria-hidden="true" /></button><span role="status">{Math.round(zoom * 100)}%</span><button type="button" aria-label="Zoom in" disabled={zoom >= 3} onClick={() => setZoom(value => Math.min(3, value + .5))}><Plus size={20} aria-hidden="true" /></button><button type="button" aria-label="Reset zoom" onClick={reset}><RotateCcw size={18} aria-hidden="true" /></button><Link href={href}>Full details &amp; 3D view <ArrowUpRight size={16} aria-hidden="true" /></Link></div>
+    <div className="kk-craft-zoom-controls"><button type="button" aria-label="Zoom out" disabled={zoom <= 1} onClick={() => setZoom(value => Math.max(1, value - .5))}><Minus size={20} aria-hidden="true" /></button><span role="status">{Math.round(zoom * 100)}%</span><button type="button" aria-label="Zoom in" disabled={zoom >= 3} onClick={() => setZoom(value => Math.min(3, value + .5))}><Plus size={20} aria-hidden="true" /></button><button type="button" aria-label="Reset zoom" onClick={reset}><RotateCcw size={18} aria-hidden="true" /></button><Link href={href}>Full details &amp; 3D view <Box size={16} aria-hidden="true" /></Link></div>
     <p id={`${id}-help`}>Zoom in to inspect the pattern. Scroll or swipe to move around the image.</p>
   </dialog>;
 }

@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { bihar } from '@/lib/states/bihar';
@@ -10,7 +10,7 @@ export default function FeaturedProductsRow() {
       const craft = bihar.crafts!.find(c => c.id === id)!;
       return <Link href={`/state/bihar#craft-${id}`} className="kk-home-collection" key={id}>
         <div className={`kk-home-collection-art kk-home-collection-art--${id}`}><Image src={`/images/${id === 'madhubani' ? 'painting' : id === 'sikki' ? 'basket' : 'textile'}-study.webp`} alt={`Illustrated study inspired by ${craft.name}; not an item for sale`} fill sizes="(min-width: 901px) 20vw, (min-width: 641px) 30vw, 100vw" /><span className="kk-home-collection-tag">Craft study · 0{i + 1}</span></div>
-        <div className="kk-home-collection-body"><p className="kk-home-eyebrow">{craft.district}, Bihar</p><h3>{craft.name}</h3><p>{id === 'madhubani' ? 'A world told in line and colour.' : id === 'sikki' ? 'Wetland grass, woven into gold.' : 'The natural beauty of woven silk.'}</p><span className="kk-home-card-link">Explore the tradition <ArrowUpRight className="kk-ui-icon" size={16} aria-hidden="true" /></span></div>
+        <div className="kk-home-collection-body"><p className="kk-home-eyebrow">{craft.district}, Bihar</p><h3>{craft.name}</h3><p>{id === 'madhubani' ? 'A world told in line and colour.' : id === 'sikki' ? 'Wetland grass, woven into gold.' : 'The natural beauty of woven silk.'}</p><span className="kk-home-card-link">Explore the tradition <ArrowRight className="kk-ui-icon" size={16} aria-hidden="true" /></span></div>
       </Link>;
     })}</div>
   </section>;

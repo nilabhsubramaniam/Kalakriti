@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { ArrowUpRight } from 'lucide-react';
+import { Map } from 'lucide-react';
 import AccountForm from '@/components/account/AccountForm';
 import AccountBackdrop from '@/components/account/AccountBackdrop';
 import { Motif } from '@/components/ornament/Motifs';
@@ -37,6 +37,6 @@ export default function AccountShell({ mode }: { mode: AccountMode }) {
         <p className="kk-auth-alt">{mode === 'signin' ? <>New to Kalakriti? <Link href="/signup">Create an account</Link></> : <>Already have an account? <Link href="/login">Sign in</Link></>}</p>
       </section>
     </div>
-    <footer className="kk-auth-page-footer"><p>Rooted in Mithila. Open to India.</p><Link href="/explore">Keep exploring<ArrowUpRight size={15} aria-hidden="true" /></Link></footer>
+    <footer className="kk-auth-page-footer"><p>Rooted in Mithila. Open to India.</p><Link href="/explore">Keep exploring<Map size={15} aria-hidden="true" /></Link></footer>
   </article>;
 }

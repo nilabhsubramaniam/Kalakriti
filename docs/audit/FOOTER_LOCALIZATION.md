@@ -1,0 +1,19 @@
+# Footer languages
+
+Implemented 30 November 2026.
+
+## Farewell behaviour
+
+`lib/states/footerContent.ts` contains short farewell equivalents for the page languages already configured in `lib/states/journalTheme.ts`: Maithili, Hindi, Urdu, Bengali, Assamese, Gujarati, Marathi, Punjabi, Tamil, Telugu, Kannada, Malayalam, Odia, Konkani and English.
+
+`components/layout/SiteFooter.tsx` selects the farewell by the current regional page's language, including nested craft/product/journal routes. Urdu uses `dir="rtl"`; every phrase has its own language tag. The English duplicate is removed from non-English farewells. Bihar and non-regional pages retain the existing Maithili identity. Existing regional chapters configured in English retain English; the change does not assign one community language to a multilingual state or change the page's language metadata. An unrecognised language falls back to correctly tagged English.
+
+Goa uses the Roman-script Konkani phrase “Borem tor, mellum ia” (`kok-Latn`), as recorded in [Local Goan's local guide](https://localgoan.com/local-guide/). Other entries are concise, idiomatic editorial farewell equivalents rather than literal word-for-word renderings of the English clause.
+
+## Presentation and scope
+
+Farewells retain the existing footer design with readable regional text colours, language tags, wrapping and isolated bidirectional text. Explore shares the localized footer. Account pages retain their existing compact footer. The previously added Rigveda verse has been removed at the user's request, including its component, text data and styles.
+
+## Validation
+
+TypeScript, strict ESLint and isolated static production build pass. The localization was checked across all 36 regional pages, including Urdu RTL and narrow layouts. Following removal of the verse, browser checks cover public, regional and account routes at 320, 390, 768, 1024 and 1440px for absent verse content, retained farewells and no horizontal overflow. No dependencies, external resources, account submission, cart or map implementation changes are introduced.

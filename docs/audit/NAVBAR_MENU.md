@@ -50,3 +50,9 @@ TypeScript and strict lint pass. Browser checks cover home, Explore and Bihar at
 ## Direct craft access — 28 November 2026
 
 A dedicated “Crafts” action now links to `/crafts` on all routes, independently of regional chapter links. It appears before search on desktop and between search and Explore India in the phone header's second row. The mobile grid retains the fixed 124px header and 44px cart/profile/menu controls. “Traditions” returns to `/#collections`, so the homepage section and cross-state craft shop have distinct destinations. Actual viewport checks include 320, 390, 641, 650, 768, 1024, 1281 and 1440px; no action extends beyond the viewport.
+
+## Contextual navigation icons — 30 November 2026
+
+Generic tilted `ArrowUpRight` icons are replaced across the interface using the existing Lucide library: `Map` for Explore/Discover India and account-page exploration, `MapPin` for state links, `Eye` for product details, `Box` for the detail/3D destination, `BookOpen` for regional stories, and `ArrowRight` for ordinary internal navigation and search results. This includes navbar/menu actions, homepage traditions, regional discovery, craft cards/zoom and the existing featured collection component. Real external visitor-information links retain Lucide's meaningful `ExternalLink` indicator. Labels, destinations, focus behaviour and target sizes are preserved. No new icon package, font, custom drawing or external origin is introduced.
+
+Icon validation: TypeScript, strict lint and the isolated production build pass. Actual Chrome checks cover home, crafts, Explore, login and Bihar at 320, 390, 768, 1024 and 1440px: no horizontal overflow, correct navbar map icon, no `ArrowUpRight` icons, preserved Explore target height, and correct product/state/story/3D icons. No runtime exceptions were reported.

@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowUpRight, Search, X } from 'lucide-react';
+import { ArrowRight, Search, X } from 'lucide-react';
 
 import Link from 'next/link';
 import { useEffect, useId, useRef, useState } from 'react';
@@ -55,7 +55,7 @@ export default function CraftSearch() {
       </form>
       {open && (term || searched) && <div className="kk-search-results" id={`${id}-results`}>
         <p className="kk-home-eyebrow" role="status">{results.length ? 'Explore these traditions' : term ? 'No matching traditions. Try Bihar or silk.' : 'Enter a craft or a region to search.'}</p>
-        {results.map(([state, theme]) => <Link key={state} href={`/state/${slugForState(state)}`} onClick={() => { setOpen(false); setExpanded(false); setQuery(''); }}><span>{displayName(state)}<small>{matched(theme.art, theme.crafts)}</small></span><ArrowUpRight className="kk-ui-icon" size={16} aria-hidden="true" /></Link>)}
+        {results.map(([state, theme]) => <Link key={state} href={`/state/${slugForState(state)}`} onClick={() => { setOpen(false); setExpanded(false); setQuery(''); }}><span>{displayName(state)}<small>{matched(theme.art, theme.crafts)}</small></span><ArrowRight className="kk-ui-icon" size={16} aria-hidden="true" /></Link>)}
       </div>}
     </div>}
   </div>;

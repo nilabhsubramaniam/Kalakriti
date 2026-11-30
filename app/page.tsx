@@ -1,4 +1,4 @@
-import { ArrowRight, ArrowUpRight, HandHeart, MapPin, Sparkles } from 'lucide-react';
+import { ArrowRight, Map, HandHeart, MapPin, Sparkles } from 'lucide-react';
 import Image from 'next/image';
 import type { CSSProperties } from 'react';
 import Link from 'next/link';
@@ -17,7 +17,7 @@ export default function LandingPage() {
         <p className="kk-journal-kicker"><span className="kk-deva" lang="mai">मिथिलाक माटि</span><span className="kk-journal-kicker-dot" aria-hidden="true" />The soil of Mithila. The stories of India.</p>
         <h1 id="home-title">Living threads.<br /><em>Timeless traditions.</em></h1>
         <p>Hand embroidery, regional craft and the people who keep a place’s stories alive.<br className="kk-journal-desktop-break" /> Rooted in Mithila, with room for all of India.</p>
-        <div className="kk-journal-intro-links"><a href="#collections">Explore the traditions <ArrowRight size={15} aria-hidden="true" /></a><Link href="/explore">Discover India <ArrowUpRight size={15} aria-hidden="true" /></Link></div>
+        <div className="kk-journal-intro-links"><a href="#collections">Explore the traditions <ArrowRight size={15} aria-hidden="true" /></a><Link href="/explore">Discover India <Map size={15} aria-hidden="true" /></Link></div>
       </div>
       <figure className="kk-journal-panorama">
         <Image src="/images/stitching-courtyard.webp" alt="Editorial illustration of women embroidering a shared textile frame in a sunlit stone courtyard" width={1920} height={819} priority sizes="100vw" />
@@ -27,9 +27,9 @@ export default function LandingPage() {
     <section className="kk-journal-roots" aria-labelledby="roots-title">
       <div className="kk-roots-art" aria-hidden="true"><Image src="/images/painted-roots-background.webp" alt="" fill sizes="100vw" /></div>
       <div className="kk-journal-section kk-roots-content">
-      <header className="kk-journal-section-head" data-home-reveal><p className="kk-journal-kicker">Place, practice & belonging</p><h2 id="roots-title">The roots of a living craft</h2><p>Six places. Distinct skills, materials and ways of carrying a story forward.</p></header>
+      <header className="kk-journal-section-head" data-home-reveal><p className="kk-journal-kicker">Place, practice & belonging</p><h2 id="roots-title">The roots of a living craft</h2><p>36 regional chapters. Distinct skills, materials and ways of carrying a story forward.</p></header>
       <RegionalStoryRail count={regionalStories.length}>{regionalStories.map(story => <article className="kk-journal-story kk-journal-frame" key={story.state} style={{ '--kk-story-pigment': themeFor(story.state).colors.accent } as CSSProperties} data-home-reveal>
-        <Link href={story.href} className="kk-journal-story-link"><div className="kk-journal-story-image"><Image src={`/images/${story.image}.webp`} alt={story.alt} fill sizes="(min-width: 901px) 340px, (min-width: 641px) 45vw, 100vw" /></div><div className="kk-journal-story-copy"><p className="kk-journal-card-kicker"><span>{story.state}</span></p><h3>{story.title}</h3><p>{story.text}</p><dl className="kk-story-specialities"><div><dt>Signature craft</dt><dd>{themeFor(story.state).crafts[story.craftIndex]}</dd></div><div><dt>Also explore</dt><dd>{themeFor(story.state).crafts.filter((_, index) => index !== story.craftIndex).slice(0, 2).join(' · ')}</dd></div></dl><span className="kk-journal-story-native kk-indic" lang={story.lang}>{story.native}</span><span className="kk-journal-read">Read the regional story</span></div></Link>
+        <Link href={story.href} prefetch={false} className="kk-journal-story-link"><div className="kk-journal-story-image"><Image src={story.image} alt={story.alt} fill sizes="(min-width: 901px) 340px, (min-width: 641px) 45vw, 100vw" /></div><div className="kk-journal-story-copy"><p className="kk-journal-card-kicker"><span>{story.name}</span></p><h3>{story.title}</h3><p>{story.text}</p><dl className="kk-story-specialities"><div><dt>Signature craft</dt><dd>{story.signature}</dd></div><div><dt>Also explore</dt><dd>{story.alsoExplore.join(' · ')}</dd></div></dl><span className="kk-journal-story-native kk-indic" lang={story.lang}>{story.native}</span><span className="kk-journal-read">Read the regional story</span></div></Link>
       </article>)}</RegionalStoryRail>
       <p className="kk-journal-image-note">Illustrated regional scenes · Craft stories first, online shopping to follow.</p>
       </div>
@@ -39,7 +39,7 @@ export default function LandingPage() {
       <div className="kk-textile-art" aria-hidden="true"><Image src="/images/stitched-textile-background.webp" alt="" fill sizes="100vw" /></div>
       <div className="kk-journal-section kk-textile-content">
         <header className="kk-journal-section-head" data-home-reveal><p className="kk-journal-kicker">An atlas in cloth</p><h2 id="traditions-title">Stitched, woven, remembered.</h2><p>Explore embroidery and textile traditions across states and union territories.</p></header>
-        <div className="kk-journal-tradition-grid" id="categories">{regionalStudies.map(study => <Link href={study.href ?? `/state/${slugForState(study.state)}`} prefetch={false} key={study.state} className="kk-journal-tradition kk-journal-frame" style={{ '--kk-story-pigment': themeFor(study.state).colors.accent } as CSSProperties} data-home-reveal><div className="kk-journal-swatch"><Image src={`/images/${study.image}.webp`} alt={`Illustrative study inspired by ${study.craft} from ${study.state}`} fill sizes="(min-width: 901px) 250px, (min-width: 481px) 45vw, 100vw" /><span>{study.kind}</span></div><div className="kk-journal-tradition-copy"><p>{study.state}</p><h3>{study.craft}</h3><span className="kk-tradition-detail">{study.detail}</span><span className="kk-journal-card-action">Explore the tradition <ArrowUpRight size={14} aria-hidden="true" /></span></div></Link>)}</div>
+        <div className="kk-journal-tradition-grid" id="categories">{regionalStudies.map(study => <Link href={study.href ?? `/state/${slugForState(study.state)}`} prefetch={false} key={study.state} className="kk-journal-tradition kk-journal-frame" style={{ '--kk-story-pigment': themeFor(study.state).colors.accent } as CSSProperties} data-home-reveal><div className="kk-journal-swatch"><Image src={`/images/${study.image}.webp`} alt={`Illustrative study inspired by ${study.craft} from ${study.state}`} fill sizes="(min-width: 901px) 250px, (min-width: 481px) 45vw, 100vw" /><span>{study.kind}</span></div><div className="kk-journal-tradition-copy"><p>{study.state}</p><h3>{study.craft}</h3><span className="kk-tradition-detail">{study.detail}</span><span className="kk-journal-card-action">Explore the tradition <ArrowRight size={14} aria-hidden="true" /></span></div></Link>)}</div>
         <div className="kk-journal-region-end"><p>Illustrative studies, rather than a catalogue of items for sale.</p><Link href="/crafts">Browse all crafts <ArrowRight size={16} aria-hidden="true" /></Link></div>
       </div>
     </section>

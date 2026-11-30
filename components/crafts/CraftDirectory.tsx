@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useId, useMemo, useRef, useState } from 'react';
-import { ArrowRight, ArrowUpRight, Search, X, ZoomIn, SlidersHorizontal } from 'lucide-react';
+import { ArrowRight, MapPin, Eye, Search, X, ZoomIn, SlidersHorizontal } from 'lucide-react';
 import Link from 'next/link';
 import Image from 'next/image';
 import { MarketSelector, ProductPurchase } from '@/components/commerce/ShopControls';
@@ -71,11 +71,11 @@ export default function CraftDirectory({ regions }: { regions: Region[] }) {
             {craft.image && <button type="button" aria-label={`Zoom ${craft.product?.name ?? craft.name}`} onClick={() => setPreview({ image: craft.image!, name: craft.product?.name ?? craft.name, href: craft.product?.href ?? craft.href })}><ZoomIn size={20} aria-hidden="true" /></button>}
           </div>
           <div className="kk-craft-shop-copy">
-            <Link className="kk-craft-shop-state" href={`/state/${region.slug}`} prefetch={false}>{region.name}<ArrowUpRight size={13} aria-hidden="true" /></Link>
+            <Link className="kk-craft-shop-state" href={`/state/${region.slug}`} prefetch={false}>{region.name}<MapPin size={13} aria-hidden="true" /></Link>
             <h2><Link href={craft.product?.href ?? craft.href} prefetch={false}>{craft.product?.name ?? craft.name}</Link></h2>
             <Link className="kk-craft-shop-collection" href={craft.href} prefetch={false}>{craft.name}<ArrowRight size={14} aria-hidden="true" /></Link>
             {craft.product && <ProductPurchase productId={craft.product.id} />}
-            <Link className="kk-craft-shop-details" href={craft.product?.href ?? craft.href} prefetch={false}>View details <ArrowUpRight size={15} aria-hidden="true" /></Link>
+            <Link className="kk-craft-shop-details" href={craft.product?.href ?? craft.href} prefetch={false}>View details <Eye size={15} aria-hidden="true" /></Link>
           </div>
         </article>))}
       </div>

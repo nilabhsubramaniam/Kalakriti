@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowLeft, ArrowUpRight, ChevronLeft, ChevronRight, Minus, Pause, Play, Plus, RotateCcw } from 'lucide-react';
+import { ArrowLeft, BookOpen, ChevronLeft, ChevronRight, Minus, Pause, Play, Plus, RotateCcw } from 'lucide-react';
 
 import dynamic from 'next/dynamic';
 import Link from 'next/link';
@@ -146,7 +146,7 @@ export default function RegionalDiscovery() {
         <div ref={previewCard} className="kk-discovery-preview" onPointerEnter={keepPreview} onPointerLeave={() => preview(null)} onFocusCapture={keepPreview} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) preview(null); }}><RegionPreview region={region} previewing={Boolean(hovered && hovered !== selected)} touring={showcase.running} onSelect={() => choose(region)} /></div>
       </div>
       <p className="kk-sr-only" role="status" aria-live="polite">{selected ? `${displayName(selected)} selected. Explore its traditions in the state preview.` : 'All of India. Bihar is our featured first chapter.'}</p>
-      <div className="kk-discovery-caption"><span><Motif name={theme.motif} size={19} />{theme.script.roman} <span aria-hidden="true">·</span> {theme.script.meaning}</span><Link href={`/state/${slugForState(region)}`}>The stories of {displayName(region)} <ArrowUpRight className="kk-ui-icon" size={16} aria-hidden="true" /></Link></div>
+      <div className="kk-discovery-caption"><span><Motif name={theme.motif} size={19} />{theme.script.roman} <span aria-hidden="true">·</span> {theme.script.meaning}</span><Link href={`/state/${slugForState(region)}`}>The stories of {displayName(region)} <BookOpen className="kk-ui-icon" size={16} aria-hidden="true" /></Link></div>
     </div>
   </section>;
 }

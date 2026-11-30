@@ -1,4 +1,4 @@
-import { ArrowUpRight } from 'lucide-react';
+import { MapPin } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Motif } from '@/components/ornament/Motifs';
@@ -18,7 +18,7 @@ export default function RegionPreview({ region, previewing, touring, onSelect }:
     <div className="kk-region-identity"><h2>{displayName(region)}</h2><p className="kk-region-native kk-indic">{theme.script.native}</p></div>
     <p className="kk-region-description">{theme.description}</p>
     <div className="kk-region-crafts" aria-label="Craft highlights">{theme.crafts.slice(0, 3).map(craft => <span key={craft}>{craft}</span>)}</div>
-    <Link href={`/state/${slug}`} className="kk-region-explore" onClick={onSelect}>Explore {displayName(region)}<ArrowUpRight className="kk-ui-icon" size={18} aria-hidden="true" /></Link>
+    <Link href={`/state/${slug}`} className="kk-region-explore" onClick={onSelect}>Explore {displayName(region)}<MapPin className="kk-ui-icon" size={18} aria-hidden="true" /></Link>
     <p className="kk-region-footnote">Craft collections, stories and places to discover.</p>
   </aside>;
 }

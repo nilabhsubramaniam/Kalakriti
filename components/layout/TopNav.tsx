@@ -1,6 +1,6 @@
 'use client';
 
-import { ArrowLeft, ArrowRight, ChevronDown, Menu, X, ArrowUpRight, UserRound } from 'lucide-react';
+import { ArrowLeft, ArrowRight, ChevronDown, Menu, X, Map, UserRound } from 'lucide-react';
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
@@ -120,7 +120,7 @@ export default function TopNav() {
       <div className="nav-right" ref={menuRef} onFocusCapture={event => { if (event.target instanceof Element && event.target.closest('.kk-craft-search')) setOpen(false); }}>
         <Link className="nav-crafts-link" href="/crafts" aria-current={pathname === '/crafts' ? 'page' : undefined} onClick={() => setOpen(false)}>Crafts</Link>
         <CraftSearch />
-        <Link className="nav-explore-link" href="/explore" aria-current={pathname === "/explore" ? "page" : undefined} onClick={() => choose(null)}>Explore India <ArrowUpRight size={14} aria-hidden="true" /></Link>
+        <Link className="nav-explore-link" href="/explore" aria-current={pathname === "/explore" ? "page" : undefined} onClick={() => choose(null)}>Explore India <Map size={14} aria-hidden="true" /></Link>
         {/* What is currently open, so the navbar always names the region */}
         {current && visibleRegion && (
           <span className="nav-current">
@@ -153,7 +153,7 @@ export default function TopNav() {
         </button>
         {open && (
           <div ref={panelRef} className="nav-menu" id="state-navigation" aria-label="Pages and states">
-            <div className="nav-menu-primary" aria-label="Explore Kalakriti">{links.map(item => <Link key={item.href} href={item.href} aria-current={currentPage(item.href)} onClick={() => followPage(item.href)}>{item.label}<ArrowUpRight size={14} aria-hidden="true" /></Link>)}<Link className="nav-menu-account" href="/login" aria-current={accountPage ? 'page' : undefined} onClick={() => setOpen(false)}>Sign in<UserRound size={15} aria-hidden="true" /></Link></div>
+            <div className="nav-menu-primary" aria-label="Explore Kalakriti">{links.map(item => <Link key={item.href} href={item.href} aria-current={currentPage(item.href)} onClick={() => followPage(item.href)}>{item.label}<ArrowRight size={14} aria-hidden="true" /></Link>)}<Link className="nav-menu-account" href="/login" aria-current={accountPage ? 'page' : undefined} onClick={() => setOpen(false)}>Sign in<UserRound size={15} aria-hidden="true" /></Link></div>
             <div className="nav-menu-heading"><span><span className="kk-deva" lang="mai">मिथिलाक माटि</span><strong>Explore by region</strong></span><span>36 regional chapters</span></div>
             <Link className="nav-menu-all" href="/explore" onClick={() => choose(null)}><ArrowLeft className="kk-ui-icon" size={16} aria-hidden="true" /> All of India</Link>
 
