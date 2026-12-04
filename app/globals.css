@@ -4981,3 +4981,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Odisha Hindi copy — retain regional artwork and theme slots. */
 .kk-od-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-od-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Jharkhand Hindi copy — retain Sohrai/Khovar artwork and theme slots. */
+.kk-jh-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-jh-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

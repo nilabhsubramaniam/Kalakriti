@@ -4,11 +4,11 @@ Updated 2026-12-04. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **75 / 564**.
+- Content pages completed: **91 / 564**.
 - General pages: **1 / 6**.
-- State pages: **74 / 558**, across **36** current registry regions.
+- State pages: **90 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **75 / 565**.
+- Total page tasks including the fallback: **91 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -51,7 +51,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Haryana | 1 | 6 | 6 | 3 | 16 | 0 |
 | Himachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
 | Jammu & Kashmir | 1 | 6 | 6 | 3 | 16 | 16 |
-| Jharkhand | 1 | 6 | 6 | 3 | 16 | 0 |
+| Jharkhand | 1 | 6 | 6 | 3 | 16 | 16 |
 | Karnataka | 1 | 6 | 6 | 3 | 16 | 0 |
 | Kerala | 1 | 6 | 6 | 3 | 16 | 0 |
 | Lakshadweep | 1 | 3 | 6 | 3 | 13 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal and Odisha batches are now checked. Next in the original regional rollout order: Jharkhand. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha and Jharkhand batches are now checked. Next in the original regional rollout order: Uttar Pradesh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -524,31 +524,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/jharkhand`
+- [x] `/state/jharkhand`
 
 **crafts**
 
-- [ ] `/state/jharkhand/crafts/bamboo`
-- [ ] `/state/jharkhand/crafts/dhokra`
-- [ ] `/state/jharkhand/crafts/khovar`
-- [ ] `/state/jharkhand/crafts/paitkar`
-- [ ] `/state/jharkhand/crafts/sohrai`
-- [ ] `/state/jharkhand/crafts/tasar`
+- [x] `/state/jharkhand/crafts/bamboo`
+- [x] `/state/jharkhand/crafts/dhokra`
+- [x] `/state/jharkhand/crafts/khovar`
+- [x] `/state/jharkhand/crafts/paitkar`
+- [x] `/state/jharkhand/crafts/sohrai`
+- [x] `/state/jharkhand/crafts/tasar`
 
 **products**
 
-- [ ] `/state/jharkhand/products/dhokra-turtle-ornament`
-- [ ] `/state/jharkhand/products/everyday-bamboo-basket`
-- [ ] `/state/jharkhand/products/khovar-combed-panel`
-- [ ] `/state/jharkhand/products/paitkar-forest-scroll`
-- [ ] `/state/jharkhand/products/sohrai-woodland-panel`
-- [ ] `/state/jharkhand/products/tasar-rust-border-stole`
+- [x] `/state/jharkhand/products/dhokra-turtle-ornament`
+- [x] `/state/jharkhand/products/everyday-bamboo-basket`
+- [x] `/state/jharkhand/products/khovar-combed-panel`
+- [x] `/state/jharkhand/products/paitkar-forest-scroll`
+- [x] `/state/jharkhand/products/sohrai-woodland-panel`
+- [x] `/state/jharkhand/products/tasar-rust-border-stole`
 
 **journal**
 
-- [ ] `/state/jharkhand/journal/reading-a-paitkar-scroll`
-- [ ] `/state/jharkhand/journal/sohrai-and-khovar`
-- [ ] `/state/jharkhand/journal/the-structure-of-a-basket`
+- [x] `/state/jharkhand/journal/reading-a-paitkar-scroll`
+- [x] `/state/jharkhand/journal/sohrai-and-khovar`
+- [x] `/state/jharkhand/journal/the-structure-of-a-basket`
 
 ### Karnataka — 16 pages
 
@@ -1165,3 +1165,5 @@ Completed means translation plus technical verification; the separate fluent edi
 - Mark only the verified route above, then update the progress totals and state table. A translated overview does not complete its linked detail pages.
 
 - Odisha full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/tourism labels, English restoration, original palettes/link targets and gallery/cart flows passed. The Odia identity line remains, with its explanation translated.
+
+- Jharkhand full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, theme/link preservation and live-gallery/cart flows passed. The native सोहराय line is retained; Sohrai and Khovar keep their separate source contexts.

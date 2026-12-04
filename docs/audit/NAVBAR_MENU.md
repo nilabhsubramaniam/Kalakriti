@@ -70,3 +70,5 @@ Language selection now has its own Lucide Languages trigger beside search. It is
 The language trigger now displays English / हिन्दी with a Lucide chevron, replacing the mixed-script Languages icon. The selected label remains visible at every width; the current choice keeps its check and background highlight. English is the default until a saved manual choice exists. On 320px phones, Explore India retains its labelled map icon to leave room for the full language name and touch targets. Location-based selection has not been implemented.
 
 The completed Odisha Hindi batch now opts into the existing in-place language controls and Hindi branding through `lib/language/regions.ts`; regional menu destinations, footer artwork and native farewell remain unchanged. The selector scope note includes Odisha.
+
+The completed Jharkhand Hindi batch now opts into the existing language controls and Hindi brand via the published-region registry; destinations, native footer farewell and regional artwork remain unchanged. The selector scope note includes Jharkhand.

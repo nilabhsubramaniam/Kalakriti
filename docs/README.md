@@ -14,7 +14,7 @@ Baseline: commit `6473826`, audited 2026-11-17. These baseline documents retain 
 
 - [Hindi translation checklist](HINDI_TRANSLATION_TODO.md) — every content route, grouped by state, with completion counts and individual checkboxes
 
-- [Hindi pilot](audit/HINDI_PILOT.md) — in-place homepage and shared navigation translation; state-page designs remain unchanged
+- [Hindi pilot](audit/HINDI_PILOT.md) — in-place Hindi translation for the homepage and completed regional batches; state-page designs remain unchanged
 
 - [Footer languages](audit/FOOTER_LOCALIZATION.md) — page-language farewells with correct language tags and text direction
 
