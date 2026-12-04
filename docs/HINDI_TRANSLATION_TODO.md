@@ -4,11 +4,11 @@ Updated 2026-12-04. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **59 / 564**.
+- Content pages completed: **75 / 564**.
 - General pages: **1 / 6**.
-- State pages: **58 / 558**, across **36** current registry regions.
+- State pages: **74 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **59 / 565**.
+- Total page tasks including the fallback: **75 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -61,7 +61,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Meghalaya | 1 | 5 | 6 | 3 | 15 | 0 |
 | Mizoram | 1 | 5 | 6 | 3 | 15 | 0 |
 | Nagaland | 1 | 6 | 6 | 3 | 16 | 0 |
-| Odisha | 1 | 6 | 6 | 3 | 16 | 0 |
+| Odisha | 1 | 6 | 6 | 3 | 16 | 16 |
 | Puducherry | 1 | 6 | 6 | 3 | 16 | 0 |
 | Punjab | 1 | 6 | 6 | 3 | 16 | 0 |
 | Rajasthan | 1 | 6 | 6 | 3 | 16 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir and West Bengal batches are now checked. Next in the original regional rollout order: Odisha. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal and Odisha batches are now checked. Next in the original regional rollout order: Jharkhand. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -818,31 +818,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/odisha`
+- [x] `/state/odisha`
 
 **crafts**
 
-- [ ] `/state/odisha/crafts/dhokra`
-- [ ] `/state/odisha/crafts/kotpad`
-- [ ] `/state/odisha/crafts/pattachitra`
-- [ ] `/state/odisha/crafts/pipili`
-- [ ] `/state/odisha/crafts/sambalpuri`
-- [ ] `/state/odisha/crafts/tarakasi`
+- [x] `/state/odisha/crafts/dhokra`
+- [x] `/state/odisha/crafts/kotpad`
+- [x] `/state/odisha/crafts/pattachitra`
+- [x] `/state/odisha/crafts/pipili`
+- [x] `/state/odisha/crafts/sambalpuri`
+- [x] `/state/odisha/crafts/tarakasi`
 
 **products**
 
-- [ ] `/state/odisha/products/dhokra-bird-sculpture`
-- [ ] `/state/odisha/products/kotpad-border-stole`
-- [ ] `/state/odisha/products/lotus-filigree-ornament`
-- [ ] `/state/odisha/products/lotus-garden-panel`
-- [ ] `/state/odisha/products/pipili-lotus-hanging`
-- [ ] `/state/odisha/products/sambalpuri-pattern-sari`
+- [x] `/state/odisha/products/dhokra-bird-sculpture`
+- [x] `/state/odisha/products/kotpad-border-stole`
+- [x] `/state/odisha/products/lotus-filigree-ornament`
+- [x] `/state/odisha/products/lotus-garden-panel`
+- [x] `/state/odisha/products/pipili-lotus-hanging`
+- [x] `/state/odisha/products/sambalpuri-pattern-sari`
 
 **journal**
 
-- [ ] `/state/odisha/journal/a-pattern-before-the-loom`
-- [ ] `/state/odisha/journal/cloth-in-layers`
-- [ ] `/state/odisha/journal/inside-a-painted-border`
+- [x] `/state/odisha/journal/a-pattern-before-the-loom`
+- [x] `/state/odisha/journal/cloth-in-layers`
+- [x] `/state/odisha/journal/inside-a-painted-border`
 
 ### Puducherry — 16 pages
 
@@ -1163,3 +1163,5 @@ Completed means translation plus technical verification; the separate fluent edi
 - Original artwork, regional palette and responsive layout checked at 320, 390, 768, 1024 and 1440 px, including long Hindi text.
 - Coverage, strict TypeScript, zero-warning lint and isolated production build pass.
 - Mark only the verified route above, then update the progress totals and state table. A translated overview does not complete its linked detail pages.
+
+- Odisha full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/tourism labels, English restoration, original palettes/link targets and gallery/cart flows passed. The Odia identity line remains, with its explanation translated.

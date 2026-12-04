@@ -23,16 +23,18 @@ const home = new Map([...shared, ...dictionary('lib/language/homepage.ts')]);
 const bihar = new Map([...home, ...dictionary('lib/language/bihar.tsx'), ...dictionary('lib/language/bihar-details.ts')]);
 const jk = new Map([...home, ...dictionary('lib/language/jammu-kashmir.ts')]);
 const wb = new Map([...home, ...dictionary('lib/language/west-bengal.ts')]);
-for (const filename of ['app/page.tsx', 'components/state/WestBengalJournal.tsx', 'app/state/west-bengal/crafts/[craft]/page.tsx', 'app/state/west-bengal/journal/[article]/page.tsx', 'components/state/JammuKashmirJournal.tsx', 'app/state/jammu-and-kashmir/crafts/[craft]/page.tsx', 'app/state/jammu-and-kashmir/journal/[article]/page.tsx', 'components/state/BiharJournal.tsx', 'app/state/bihar/crafts/[craft]/page.tsx', 'app/state/bihar/journal/[article]/page.tsx', 'components/product/ProductDetail.tsx', 'components/product/ProductGallery.tsx', 'components/shared/SelectField.tsx', 'components/layout/TopNav.tsx', 'components/language/LanguageDropdown.tsx', 'components/layout/CraftSearch.tsx', 'components/layout/SiteFooter.tsx', 'components/landing/RegionalStoryRail.tsx', 'components/commerce/ShopControls.tsx']) {
+const od = new Map([...home, ...dictionary('lib/language/odisha.ts')]);
+for (const filename of ['components/state/OdishaJournal.tsx', 'app/state/odisha/crafts/[craft]/page.tsx', 'app/state/odisha/journal/[article]/page.tsx', 'app/page.tsx', 'components/state/WestBengalJournal.tsx', 'app/state/west-bengal/crafts/[craft]/page.tsx', 'app/state/west-bengal/journal/[article]/page.tsx', 'components/state/JammuKashmirJournal.tsx', 'app/state/jammu-and-kashmir/crafts/[craft]/page.tsx', 'app/state/jammu-and-kashmir/journal/[article]/page.tsx', 'components/state/BiharJournal.tsx', 'app/state/bihar/crafts/[craft]/page.tsx', 'app/state/bihar/journal/[article]/page.tsx', 'components/product/ProductDetail.tsx', 'components/product/ProductGallery.tsx', 'components/shared/SelectField.tsx', 'components/layout/TopNav.tsx', 'components/language/LanguageDropdown.tsx', 'components/layout/CraftSearch.tsx', 'components/layout/SiteFooter.tsx', 'components/landing/RegionalStoryRail.tsx', 'components/commerce/ShopControls.tsx']) {
   const source = read(filename);
   const visit = node => {
     if (ts.isCallExpression(node) && ['copy', 'hindi', 't', 'sentence', 'phrase', 'text', 'translate'].includes(node.expression.getText(source))) {
       const first = node.arguments[0];
-      const keys = filename === 'components/state/WestBengalJournal.tsx' || filename.startsWith('app/state/west-bengal/') ? wb
+      const keys = filename === 'components/state/OdishaJournal.tsx' || filename.startsWith('app/state/odisha/') ? od
+        : filename === 'components/state/WestBengalJournal.tsx' || filename.startsWith('app/state/west-bengal/') ? wb
         : filename === 'components/state/JammuKashmirJournal.tsx' || filename.startsWith('app/state/jammu-and-kashmir/') ? jk
         : filename === 'components/state/BiharJournal.tsx' || filename.startsWith('app/state/bihar/') ? bihar
         : filename === 'app/page.tsx' ? home : shared;
-      const namespaces = filename === 'components/product/ProductDetail.tsx' ? [bihar, jk, wb] : [keys];
+      const namespaces = filename === 'components/product/ProductDetail.tsx' ? [bihar, jk, wb, od] : [keys];
       if (first && ts.isStringLiteral(first) && namespaces.some(entries => !entries.has(first.text))) errors.push(`${filename}: missing ${first.text}`);
     }
     ts.forEachChild(node, visit);
@@ -40,4 +42,4 @@ for (const filename of ['app/page.tsx', 'components/state/WestBengalJournal.tsx'
   visit(source);
 }
 if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }
-else console.log(`Hindi pilot coverage passed: ${shared.size} shared keys, ${home.size - shared.size} homepage-only keys, ${bihar.size - home.size} Bihar keys, ${jk.size - home.size} Jammu/Kashmir keys, ${wb.size - home.size} West Bengal keys; matching placeholders.`);
+else console.log(`Hindi pilot coverage passed: ${shared.size} shared keys, ${home.size - shared.size} homepage-only keys, ${bihar.size - home.size} Bihar keys, ${jk.size - home.size} Jammu/Kashmir keys, ${wb.size - home.size} West Bengal keys, ${od.size - home.size} Odisha keys; matching placeholders.`);

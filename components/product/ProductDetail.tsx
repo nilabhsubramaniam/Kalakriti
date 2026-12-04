@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { HomeImage as Image } from '@/components/language/HomeCopy';
 import { TranslatedArticle, LanguageNav } from '@/components/language/TranslatedArticle';
 import * as biharCopy from '@/lib/language/bihar';
+import * as odishaCopy from '@/lib/language/odisha-copy';
 import * as westBengalCopy from '@/lib/language/west-bengal-copy';
 import * as jammuKashmirCopy from '@/lib/language/jammu-kashmir-copy';
 import { isHindiRegion } from '@/lib/language/regions';
@@ -29,7 +30,7 @@ export default function ProductDetail({ productId }: { productId?: string }) {
   const craft = page?.crafts?.find(item => item.id === product?.craft);
   if (!entry || !product?.image || !craft || !page) notFound();
   const local = isHindiRegion(page.slug);
-  const { copy, hindi, sentence } = page.slug === 'west-bengal' ? westBengalCopy : page.slug === 'jammu-and-kashmir' ? jammuKashmirCopy : biharCopy;
+  const { copy, hindi, sentence } = page.slug === 'odisha' ? odishaCopy : page.slug === 'west-bengal' ? westBengalCopy : page.slug === 'jammu-and-kashmir' ? jammuKashmirCopy : biharCopy;
   const text = (source: string) => local ? copy(source) : source;
   const translate = (source: string) => local ? hindi(source) : source;
   const phrase = (source: string, values: Record<string, string>) => local ? sentence(source, values) : Object.entries(values).reduce((result, [key, value]) => result.replaceAll(`{${key}}`, value), source);

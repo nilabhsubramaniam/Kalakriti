@@ -4977,3 +4977,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
   .nav .kk-hindi-brand > strong { font-size: 25px; line-height: 1.08; }
   .nav .kk-hindi-brand > small { font-size: 9px; line-height: 1; }
 }
+
+/* Odisha Hindi copy — retain regional artwork and theme slots. */
+.kk-od-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-od-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

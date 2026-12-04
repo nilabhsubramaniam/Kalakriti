@@ -21,3 +21,5 @@ TypeScript, strict ESLint and isolated static production build pass. The localiz
 ## Hindi homepage/navigation pilot — 2026-12-04
 
 When Hindi is explicitly selected, shared footer labels and the farewell use Hindi. English mode retains the original regional farewell behaviour. Footer palette slots, art and original-script regional identity remain unchanged; the selected-language styling is local to the footer. See [Hindi pilot](HINDI_PILOT.md).
+
+The completed Odisha Hindi batch now opts into the existing in-place language controls and Hindi branding through `lib/language/regions.ts`; regional menu destinations, footer artwork and native farewell remain unchanged. The selector scope note includes Odisha.

@@ -55,3 +55,11 @@ Strict TypeScript, zero-warning lint and a 113-output production build passed. L
 These local checks do not establish physical-device performance, comprehensive screen-reader coverage or authenticity of sellable inventory.
 
 The existing West Bengal journey regression also passed after the shared styling/catalogue expansion, including its six viewers, mixed-region prices, navigation/footer and the earlier regional-page theme checks.
+
+## Hindi localization — 2026-12-04
+
+The overview and all 15 child routes now support in-place English/Hindi switching. Regional copy, complete article bodies, collection/process text, product specifications, image alternatives and tourism labels are paired through `lib/language/odisha.ts` and its strict server helper. The canonical state data, artwork, Odia identity, theme slots, URLs, prices and 3D lifecycle are unchanged. The published-region registry enables Hindi branding and shared market/gallery/cart labels only for completed batches. Hindi font rules are scoped to Odisha articles.
+
+All 16 pages passed 112 responsive checks (320/390/641/650/768/1024/1440px), English restoration, no untranslated Latin body text apart from currency codes, stable article identity, and unchanged theme/link targets. Hindi alternatives and visitor labels passed. EUR/cart previews, 3D angle/canvas continuity and unavailable-WebGL fallback passed. Coverage, TypeScript, strict lint and the isolated static build pass. Editorial Hindi review and localized metadata remain tracked separately in the translation checklist.
+
+Final regression checks passed on 12 representative Bihar, Jammu & Kashmir and West Bengal pages (84 viewport checks); untranslated Kerala/Gujarat bodies remain unchanged. At five widths from 320 to 1440px, actual primary-button contrast stays at least 4.5:1 in both languages, touch height is at least 44px, and heading text fits without clipping. These checks do not replace a full accessibility audit.
