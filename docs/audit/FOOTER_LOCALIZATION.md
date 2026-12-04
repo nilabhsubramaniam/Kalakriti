@@ -25,3 +25,5 @@ When Hindi is explicitly selected, shared footer labels and the farewell use Hin
 The completed Odisha Hindi batch now opts into the existing in-place language controls and Hindi branding through `lib/language/regions.ts`; regional menu destinations, footer artwork and native farewell remain unchanged. The selector scope note includes Odisha.
 
 The completed Jharkhand Hindi batch now opts into the existing language controls and Hindi brand via the published-region registry; destinations, native footer farewell and regional artwork remain unchanged. The selector scope note includes Jharkhand.
+
+The completed Uttar Pradesh Hindi batch opts into the existing language controls and Hindi brand through `lib/language/regions.ts`. The selector scope note includes Uttar Pradesh; menu destinations, regional footer artwork and native farewell remain unchanged.

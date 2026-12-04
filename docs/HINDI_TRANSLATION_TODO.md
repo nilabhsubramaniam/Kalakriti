@@ -4,11 +4,11 @@ Updated 2026-12-04. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **91 / 564**.
+- Content pages completed: **107 / 564**.
 - General pages: **1 / 6**.
-- State pages: **90 / 558**, across **36** current registry regions.
+- State pages: **106 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **91 / 565**.
+- Total page tasks including the fallback: **107 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -69,13 +69,13 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 0 |
 | Telangana | 1 | 6 | 6 | 3 | 16 | 0 |
 | Tripura | 1 | 5 | 6 | 3 | 15 | 0 |
-| Uttar Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Uttar Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Uttarakhand | 1 | 6 | 6 | 3 | 16 | 0 |
 | West Bengal | 1 | 6 | 6 | 3 | 16 | 16 |
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha and Jharkhand batches are now checked. Next in the original regional rollout order: Uttar Pradesh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand and Uttar Pradesh batches are now checked. Next in the original regional rollout order: Uttarakhand. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -1056,31 +1056,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/uttar-pradesh`
+- [x] `/state/uttar-pradesh`
 
 **crafts**
 
-- [ ] `/state/uttar-pradesh/crafts/banarasi`
-- [ ] `/state/uttar-pradesh/crafts/brass`
-- [ ] `/state/uttar-pradesh/crafts/carpet`
-- [ ] `/state/uttar-pradesh/crafts/chikankari`
-- [ ] `/state/uttar-pradesh/crafts/khurja`
-- [ ] `/state/uttar-pradesh/crafts/terracotta`
+- [x] `/state/uttar-pradesh/crafts/banarasi`
+- [x] `/state/uttar-pradesh/crafts/brass`
+- [x] `/state/uttar-pradesh/crafts/carpet`
+- [x] `/state/uttar-pradesh/crafts/chikankari`
+- [x] `/state/uttar-pradesh/crafts/khurja`
+- [x] `/state/uttar-pradesh/crafts/terracotta`
 
 **products**
 
-- [ ] `/state/uttar-pradesh/products/banarasi-floral-sari`
-- [ ] `/state/uttar-pradesh/products/bhadohi-floral-rug`
-- [ ] `/state/uttar-pradesh/products/chikankari-floral-stole`
-- [ ] `/state/uttar-pradesh/products/engraved-brass-vase`
-- [ ] `/state/uttar-pradesh/products/khurja-floral-bowl`
-- [ ] `/state/uttar-pradesh/products/terracotta-elephant`
+- [x] `/state/uttar-pradesh/products/banarasi-floral-sari`
+- [x] `/state/uttar-pradesh/products/bhadohi-floral-rug`
+- [x] `/state/uttar-pradesh/products/chikankari-floral-stole`
+- [x] `/state/uttar-pradesh/products/engraved-brass-vase`
+- [x] `/state/uttar-pradesh/products/khurja-floral-bowl`
+- [x] `/state/uttar-pradesh/products/terracotta-elephant`
 
 **journal**
 
-- [ ] `/state/uttar-pradesh/journal/from-clay-to-painted-surface`
-- [ ] `/state/uttar-pradesh/journal/looking-closely-at-chikankari`
-- [ ] `/state/uttar-pradesh/journal/understanding-a-banarasi-border`
+- [x] `/state/uttar-pradesh/journal/from-clay-to-painted-surface`
+- [x] `/state/uttar-pradesh/journal/looking-closely-at-chikankari`
+- [x] `/state/uttar-pradesh/journal/understanding-a-banarasi-border`
 
 ### Uttarakhand — 16 pages
 
@@ -1155,6 +1155,12 @@ Completed means translation plus technical verification; the separate fluent edi
 
 - West Bengal full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, English restoration, original palettes/link targets and gallery/cart flows passed. Bengali identity is retained with a Hindi explanation.
 
+- Odisha full batch:all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/tourism labels, English restoration, original palettes/link targets and gallery/cart flows passed. The Odia identity line remains, with its explanation translated.
+
+- Jharkhand full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, theme/link preservation and live-gallery/cart flows passed. The native सोहराय line is retained; Sohrai and Khovar keep their separate source contexts.
+
+- Uttar Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, theme/link preservation and live-gallery/cart flows passed. The original उत्तर प्रदेश की कारीगरी identity remains.
+
 ## Definition of done
 
 - Main copy, data-driven names/descriptions and accessible labels translated; authentic regional phrases retain their language tags.
@@ -1163,7 +1169,3 @@ Completed means translation plus technical verification; the separate fluent edi
 - Original artwork, regional palette and responsive layout checked at 320, 390, 768, 1024 and 1440 px, including long Hindi text.
 - Coverage, strict TypeScript, zero-warning lint and isolated production build pass.
 - Mark only the verified route above, then update the progress totals and state table. A translated overview does not complete its linked detail pages.
-
-- Odisha full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/tourism labels, English restoration, original palettes/link targets and gallery/cart flows passed. The Odia identity line remains, with its explanation translated.
-
-- Jharkhand full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, theme/link preservation and live-gallery/cart flows passed. The native सोहराय line is retained; Sohrai and Khovar keep their separate source contexts.
