@@ -12,6 +12,10 @@ Baseline: commit `6473826`, audited 2026-11-17. These baseline documents retain 
 
 ## Current experience — implemented
 
+- [Hindi translation checklist](HINDI_TRANSLATION_TODO.md) — every content route, grouped by state, with completion counts and individual checkboxes
+
+- [Hindi pilot](audit/HINDI_PILOT.md) — in-place homepage and shared navigation translation; state-page designs remain unchanged
+
 - [Footer languages](audit/FOOTER_LOCALIZATION.md) — page-language farewells with correct language tags and text direction
 
 - [All-crafts directory](audit/CRAFT_DIRECTORY.md) — 200 regional craft entries with product images, preview prices, cart actions, zoom and detail links

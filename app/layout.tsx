@@ -8,6 +8,8 @@ import {
   Inter,
 } from 'next/font/google';
 import './globals.css';
+import LanguageProvider from '@/components/language/LanguageProvider';
+import { HomeText } from '@/components/language/HomeCopy';
 import TopNav from '@/components/layout/TopNav';
 import SiteFooter from '@/components/layout/SiteFooter';
 
@@ -89,10 +91,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en" className={fontVars}>
       <body>
-        <a className="kk-skip-link" href="#main-content">Skip to content</a>
+        <LanguageProvider>
+        <a className="kk-skip-link" href="#main-content"><HomeText tagged english="Skip to content" hindi="मुख्य सामग्री पर जाएँ" /></a>
         <TopNav />
         <main id="main-content">{children}</main>
         <SiteFooter />
+        </LanguageProvider>
       </body>
     </html>
   );

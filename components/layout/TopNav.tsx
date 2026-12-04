@@ -1,13 +1,17 @@
 'use client';
 
+import { useLanguage } from '@/components/language/LanguageProvider';
+
 import { ArrowLeft, ArrowRight, ChevronDown, Menu, X, Map, UserRound } from 'lucide-react';
 
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
-import { usePathname } from 'next/navigation';
 import { CartLink } from '@/components/commerce/ShopControls';
 import CraftSearch from '@/components/layout/CraftSearch';
+import LanguageDropdown from '@/components/language/LanguageDropdown';
+import { isHindiRegionPath } from '@/lib/language/regions';
+import HindiBrand from '@/components/language/HindiBrand';
 import { regionalJournals } from '@/lib/states/journalTheme';
 import { SLUG_TO_STATE } from '@/lib/states/slugs';
 import { stateThemeVars } from '@/lib/states/theme';
@@ -31,7 +35,7 @@ function focusFirstMenuControl(panel: HTMLDivElement | null) {
 }
 
 export default function TopNav() {
-  const pathname = usePathname();
+  const { path: pathname, language, t } = useLanguage();
   const routeState = pathname.startsWith('/state/') ? SLUG_TO_STATE[pathname.split('/')[2]] : null;
   const regionalSlug = pathname.startsWith('/state/') ? pathname.split('/')[2] : '';
   const regional = Boolean(regionalJournals[regionalSlug]);
@@ -110,23 +114,26 @@ export default function TopNav() {
   };
 
   return (
-    <nav className="nav" aria-label="Main navigation" style={routeState ? stateThemeVars(routeState) : undefined}>
-      <Link href="/" className="nav-logo" aria-label="Kalakriti — home" onClick={() => { choose(null); setHash(''); }}>
-        <Image className="nav-brand-lockup" src="/brand/kalakriti-logo.webp" alt="Kalakriti — Craft, Culture, Community" width={2149} height={732} priority sizes="(min-width: 1200px) 236px, 195px" />
-        <span className="nav-brand-compact" aria-hidden="true"><Image src="/brand/kalakriti-emblem.webp" alt="" width={1254} height={1254} sizes="44px" /><span>Kalakriti</span></span>
+    <nav lang={language} className="nav" aria-label={t("Main navigation")} style={routeState ? stateThemeVars(routeState) : undefined}>
+      <Link href="/" className="nav-logo" aria-label={t("Kalakriti — home")} onClick={() => { choose(null); setHash(''); }}>
+        {(pathname === '/' || isHindiRegionPath(pathname)) && language === 'hi' ? <HindiBrand /> : <>
+        <Image className="nav-brand-lockup" src="/brand/kalakriti-logo.webp" alt={t("Kalakriti — Craft, Culture, Community")} width={2149} height={732} priority sizes="(min-width: 1200px) 236px, 195px" />
+        <span className="nav-brand-compact" aria-hidden="true"><Image src="/brand/kalakriti-emblem.webp" alt="" width={1254} height={1254} sizes="44px" /><span>{t("Kalakriti")}</span></span>
+        </>}
       </Link>
 
-      <div className="nav-primary-links">{links.map(item => <Link key={item.href} href={item.href} aria-current={currentPage(item.href)} onClick={() => followPage(item.href)}>{item.label}</Link>)}</div>
-      <div className="nav-right" ref={menuRef} onFocusCapture={event => { if (event.target instanceof Element && event.target.closest('.kk-craft-search')) setOpen(false); }}>
-        <Link className="nav-crafts-link" href="/crafts" aria-current={pathname === '/crafts' ? 'page' : undefined} onClick={() => setOpen(false)}>Crafts</Link>
+      <div className="nav-primary-links">{links.map(item => <Link key={item.href} href={item.href} aria-current={currentPage(item.href)} onClick={() => followPage(item.href)}>{t(item.label)}</Link>)}</div>
+      <div className="nav-right" ref={menuRef} onFocusCapture={event => { if (event.target instanceof Element && event.target.closest('.kk-craft-search, .kk-language-dropdown')) setOpen(false); }}>
+        <div className="nav-discovery-actions"><Link className="nav-crafts-link" href="/crafts" aria-current={pathname === '/crafts' ? 'page' : undefined} onClick={() => setOpen(false)}>{t("Crafts")}</Link>
         <CraftSearch />
-        <Link className="nav-explore-link" href="/explore" aria-current={pathname === "/explore" ? "page" : undefined} onClick={() => choose(null)}>Explore India <Map size={14} aria-hidden="true" /></Link>
+        <LanguageDropdown />
+        <Link className="nav-explore-link" aria-label={t("Explore India")} href="/explore" aria-current={pathname === "/explore" ? "page" : undefined} onClick={() => choose(null)}><span className="nav-explore-text">{t("Explore India")}</span><Map size={14} aria-hidden="true" /></Link></div>
         {/* What is currently open, so the navbar always names the region */}
         {current && visibleRegion && (
           <span className="nav-current">
             <Motif name={current.motif} size={13} strokeWidth={2.2} />
-            <span className="nav-current-name">{displayName(visibleRegion)}</span>
-            <span className="nav-current-art">{current.art}</span>
+            <span className="nav-current-name">{t(displayName(visibleRegion))}</span>
+            <span className="nav-current-art">{t(current.art)}</span>
           </span>
         )}
 
@@ -135,7 +142,7 @@ export default function TopNav() {
           className="nav-menu-btn"
           type="button"
           /* Contains every visible label — States, Menu, Close — for voice control. */
-          aria-label={open ? 'Close states menu' : 'Menu: browse pages and states'}
+          aria-label={t(open ? 'Close states menu' : 'Menu: browse pages and states')}
           aria-controls="state-navigation"
           onClick={() => open ? setOpen(false) : showMenu()}
           onKeyDown={event => {
@@ -147,35 +154,35 @@ export default function TopNav() {
           }}
           aria-expanded={open}
         >
-          <span className="nav-states-label">States</span><span className="nav-mobile-label">{open ? 'Close' : 'Menu'}</span>
+          <span className="nav-states-label">{t('States')}</span><span className="nav-mobile-label">{t(open ? 'Close' : 'Menu')}</span>
           <ChevronDown className="kk-ui-icon nav-caret" data-open={open} size={16} aria-hidden="true" />
           <span className="nav-mobile-icon" aria-hidden="true">{open ? <X size={17} /> : <Menu size={17} />}</span>
         </button>
         {open && (
-          <div ref={panelRef} className="nav-menu" id="state-navigation" aria-label="Pages and states">
-            <div className="nav-menu-primary" aria-label="Explore Kalakriti">{links.map(item => <Link key={item.href} href={item.href} aria-current={currentPage(item.href)} onClick={() => followPage(item.href)}>{item.label}<ArrowRight size={14} aria-hidden="true" /></Link>)}<Link className="nav-menu-account" href="/login" aria-current={accountPage ? 'page' : undefined} onClick={() => setOpen(false)}>Sign in<UserRound size={15} aria-hidden="true" /></Link></div>
-            <div className="nav-menu-heading"><span><span className="kk-deva" lang="mai">मिथिलाक माटि</span><strong>Explore by region</strong></span><span>36 regional chapters</span></div>
-            <Link className="nav-menu-all" href="/explore" onClick={() => choose(null)}><ArrowLeft className="kk-ui-icon" size={16} aria-hidden="true" /> All of India</Link>
+          <div ref={panelRef} className="nav-menu" id="state-navigation" aria-label={t("Pages and states")}>
+            <div className="nav-menu-primary" aria-label={t("Explore Kalakriti")}>{links.map(item => <Link key={item.href} href={item.href} aria-current={currentPage(item.href)} onClick={() => followPage(item.href)}>{t(item.label)}<ArrowRight size={14} aria-hidden="true" /></Link>)}<Link className="nav-menu-account" href="/login" aria-current={accountPage ? 'page' : undefined} onClick={() => setOpen(false)}>{t("Sign in")}<UserRound size={15} aria-hidden="true" /></Link></div>
+            <div className="nav-menu-heading"><span><span className="kk-deva" lang="mai">मिथिलाक माटि</span><strong>{t("Explore by region")}</strong></span><span>{t("36 regional chapters")}</span></div>
+            <Link className="nav-menu-all" href="/explore" onClick={() => choose(null)}><ArrowLeft className="kk-ui-icon" size={16} aria-hidden="true" />{t("All of India")}</Link>
 
             <div className="nav-menu-grid">
               {REGIONS.map((region, index) => (
                 <section key={region.label} className="nav-menu-group">
-                  <p className="nav-menu-label kk-label">{region.label}</p>
+                  <p className="nav-menu-label kk-label">{t(region.label)}</p>
                   <button className="nav-menu-region-toggle" type="button" aria-expanded={expandedRegion === region.label} aria-controls={`nav-region-${index}`} onClick={() => setExpandedRegion(current => current === region.label ? null : region.label)}>
-                    <span>{region.label}<small>{region.states.length}</small></span><ChevronDown size={16} aria-hidden="true" />
+                    <span>{t(region.label)}<small>{region.states.length}</small></span><ChevronDown size={16} aria-hidden="true" />
                   </button>
                   <ul className="nav-menu-list" id={`nav-region-${index}`} hidden={compactMenu && expandedRegion !== region.label}>
                     {region.states.map(state => {
-                      const t = STATE_THEMES[state];
-                      if (!t) return null;
+                      const rowTheme = STATE_THEMES[state];
+                      if (!rowTheme) return null;
                       const slug = slugForState(state);
                       /* Each row wears its own tradition's pigment. */
-                      const rowStyle = { ['--row' as string]: t.colors.accent };
+                      const rowStyle = { ['--row' as string]: rowTheme.colors.accent };
                       const inner = (
                         <>
-                          <Motif name={t.motif} size={20} strokeWidth={2.2} className="nav-menu-motif" />
-                          <span className="nav-menu-name">{displayName(state)}</span>
-                          <span className="nav-menu-art">{t.art}</span>
+                          <Motif name={rowTheme.motif} size={20} strokeWidth={2.2} className="nav-menu-motif" />
+                          <span className="nav-menu-name">{t(displayName(state))}</span>
+                          <span className="nav-menu-art">{t(rowTheme.art)}</span>
                           {slug && <ArrowRight className="kk-ui-icon nav-menu-go" size={16} aria-hidden="true" />}
                         </>
                       );
@@ -215,7 +222,7 @@ export default function TopNav() {
             </div>
           </div>
         )}
-        <CartLink /><Link className="kk-account-link" href="/login" aria-label="Sign in or create an account" aria-current={accountPage ? 'page' : undefined}><UserRound size={22} aria-hidden="true" /></Link></div>
+        <CartLink /><Link className="kk-account-link" href="/login" aria-label={t("Sign in or create an account")} aria-current={accountPage ? 'page' : undefined}><UserRound size={22} aria-hidden="true" /></Link></div>
       </div>
     </nav>
   );

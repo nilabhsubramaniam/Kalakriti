@@ -1,5 +1,10 @@
 import type { Metadata } from 'next';
-import Image from 'next/image';
+import { HomeImage as Image } from '@/components/language/HomeCopy';
+import { TranslatedArticle, LanguageNav } from '@/components/language/TranslatedArticle';
+import * as biharCopy from '@/lib/language/bihar';
+import * as westBengalCopy from '@/lib/language/west-bengal-copy';
+import * as jammuKashmirCopy from '@/lib/language/jammu-kashmir-copy';
+import { isHindiRegion } from '@/lib/language/regions';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import ProductGallery from '@/components/product/ProductGallery';
@@ -23,13 +28,19 @@ export default function ProductDetail({ productId }: { productId?: string }) {
   const product = page?.products?.find(item => item.id === productId);
   const craft = page?.crafts?.find(item => item.id === product?.craft);
   if (!entry || !product?.image || !craft || !page) notFound();
+  const local = isHindiRegion(page.slug);
+  const { copy, hindi, sentence } = page.slug === 'west-bengal' ? westBengalCopy : page.slug === 'jammu-and-kashmir' ? jammuKashmirCopy : biharCopy;
+  const text = (source: string) => local ? copy(source) : source;
+  const translate = (source: string) => local ? hindi(source) : source;
+  const phrase = (source: string, values: Record<string, string>) => local ? sentence(source, values) : Object.entries(values).reduce((result, [key, value]) => result.replaceAll(`{${key}}`, value), source);
+  const Article = local ? TranslatedArticle : 'article';
   const related = (page.products ?? []).filter(item => item.id !== product.id && item.craft === craft.id);
   const otherWorks = related.length ? related : (page.products ?? []).filter(item => item.id !== product.id).slice(0, 3);
-  return <article className={`${journalClassFor(page.slug)} kk-painting-page`} data-state={page.slug} style={stateThemeVars(page.state)}>
-    <div className="kk-bj-section"><nav className="kk-painting-breadcrumb" aria-label="Breadcrumb"><Link href={`/state/${page.slug}`}>{page.title}</Link><span aria-hidden="true">/</span><Link href={`/state/${page.slug}/crafts/${craft.id}#collection`}>{craft.name}</Link><span aria-hidden="true">/</span><span aria-current="page">{product.name}</span></nav>
-      <div className="kk-painting-product"><ProductGallery key={product.id} source={product.image.src} name={product.name} crop={entry.crop} imageAspect={product.image.width / product.image.height} detailLabel={entry.detailLabel} /><div className="kk-painting-info"><p className="kk-bj-eyebrow">{craft.district} · {page.title}</p><h1>{product.name}</h1><p className="kk-painting-description">{product.blurb}</p><dl><div><dt>Craft</dt><dd>{craft.name}</dd></div><div><dt>Size & material</dt><dd>{product.spec}</dd></div><div><dt>Origin</dt><dd>{craft.district}, {page.title}</dd></div></dl><MarketSelector /><ProductPurchase productId={product.id} /><Link className="kk-bj-text-link" href={`/state/${page.slug}/crafts/${craft.id}#process`}>Discover how it is made</Link></div></div>
-      <section className="kk-painting-story" aria-labelledby="product-story-title"><p className="kk-bj-eyebrow">Look a little closer</p><h2 id="product-story-title">The tradition behind {craft.name}.</h2><p>{craft.story}</p><Link className="kk-bj-text-link" href={`/state/${page.slug}/crafts/${craft.id}#about-craft`}>Explore {craft.name}</Link></section>
-      <section className="kk-product-related" aria-labelledby="related-products-title"><header className="kk-bj-heading"><p className="kk-bj-eyebrow">Continue discovering</p><h2 id="related-products-title">{related.length ? 'More from this collection.' : `Another piece of ${page.title}.`}</h2></header><div className="kk-bj-crafts">{otherWorks.map(work => <Link href={productHref(work.id)!} key={work.id} className="kk-bj-craft kk-bj-collection-link">{work.image && <div className="kk-bj-craft-image"><Image src={work.image.src} alt={work.name} fill sizes="(min-width: 901px) 370px, (min-width: 641px) 45vw, 100vw" /></div>}<div className="kk-bj-craft-copy"><h3>{work.name}</h3><span className="kk-bj-craft-action">View details</span></div></Link>)}</div></section>
+  return <Article className={`${journalClassFor(page.slug)} kk-painting-page`} data-state={page.slug} style={stateThemeVars(page.state)}>
+    <div className="kk-bj-section"><LanguageNav className="kk-painting-breadcrumb" aria-label="Breadcrumb" enabled={local} hindiLabel={translate("Breadcrumb")}><Link href={`/state/${page.slug}`}>{text(page.title)}</Link><span aria-hidden="true">/</span><Link href={`/state/${page.slug}/crafts/${craft.id}#collection`}>{text(craft.name)}</Link><span aria-hidden="true">/</span><span aria-current="page">{text(product.name)}</span></LanguageNav>
+      <div className="kk-painting-product"><ProductGallery key={product.id} source={product.image.src} name={product.name} hindiName={local ? translate(product.name) : undefined} hindiDetailLabel={local ? translate(entry.detailLabel) : undefined} crop={entry.crop} imageAspect={product.image.width / product.image.height} detailLabel={entry.detailLabel} /><div className="kk-painting-info"><p className="kk-bj-eyebrow">{text(craft.district)} · {text(page.title)}</p><h1>{text(product.name)}</h1><p className="kk-painting-description">{text(product.blurb)}</p><dl><div><dt>{text("Craft")}</dt><dd>{text(craft.name)}</dd></div><div><dt>{text("Size & material")}</dt><dd>{text(product.spec)}</dd></div><div><dt>{text("Origin")}</dt><dd>{text(craft.district)}, {text(page.title)}</dd></div></dl><MarketSelector /><ProductPurchase productId={product.id} /><Link className="kk-bj-text-link" href={`/state/${page.slug}/crafts/${craft.id}#process`}>{text("Discover how it is made")}</Link></div></div>
+      <section className="kk-painting-story" aria-labelledby="product-story-title"><p className="kk-bj-eyebrow">{text("Look a little closer")}</p><h2 id="product-story-title">{phrase('The tradition behind {craft}.', { craft: craft.name })}</h2><p>{text(craft.story)}</p><Link className="kk-bj-text-link" href={`/state/${page.slug}/crafts/${craft.id}#about-craft`}>{phrase('Explore {craft}', { craft: craft.name })}</Link></section>
+      <section className="kk-product-related" aria-labelledby="related-products-title"><header className="kk-bj-heading"><p className="kk-bj-eyebrow">{text("Continue discovering")}</p><h2 id="related-products-title">{related.length ? text('More from this collection.') : phrase('Another piece of {region}.', { region: page.title })}</h2></header><div className="kk-bj-crafts">{otherWorks.map(work => <Link href={productHref(work.id)!} key={work.id} className="kk-bj-craft kk-bj-collection-link">{work.image && <div className="kk-bj-craft-image"><Image src={work.image.src} alt={work.name} hindiAlt={local ? translate(work.name) : undefined} fill sizes="(min-width: 901px) 370px, (min-width: 641px) 45vw, 100vw" /></div>}<div className="kk-bj-craft-copy"><h3>{text(work.name)}</h3><span className="kk-bj-craft-action">{text("View details")}</span></div></Link>)}</div></section>
     </div>
-  </article>;
+  </Article>;
 }

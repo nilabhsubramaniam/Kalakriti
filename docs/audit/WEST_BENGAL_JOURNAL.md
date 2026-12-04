@@ -58,3 +58,9 @@ The prior Jammu & Kashmir journey checks and Bihar’s 12-product regression che
 These checks are local browser checks, not physical-device performance, screen-reader certification or verification of sellable inventory.
 
 **21 November 2026 — content refinement:** Removed the decorative slogan ribbon between the hero and craft collections at the user’s request. The sections now flow directly with compact spacing; no replacement slogan was added.
+
+## Hindi batch — 2026-12-04
+
+All 16 West Bengal pages now support the existing English/Hindi selector without URL changes. The overview, six collection pages, six products and three articles translate body copy, district/craft/product names, techniques, article paragraphs, tourism, image alternatives and accessible labels. The original Bengali শিল্পের দেশ line remains with a Hindi explanation. Typed server-only copy and strict missing-key guards keep regional data and IDs in their canonical registry.
+
+The Kantha/terracotta imagery, borders, palettes and target links remain. Scoped Devanagari typography and the shared Hindi lockup apply only when Hindi is selected. Product market/cart/gallery controls opt in through `regions.ts`; unrelated region content remains unchanged. All 16 routes passed 112 responsive checks, English restoration and original theme/link checks. Currency/cart feedback, retained live 3D view through language switches and unavailable-WebGL image fallback were verified. The [checklist](../HINDI_TRANSLATION_TODO.md) marks all 16 pages complete; fluent review and static-page title/metadata work remain separate tasks.

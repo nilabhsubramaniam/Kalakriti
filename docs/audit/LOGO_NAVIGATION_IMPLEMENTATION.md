@@ -24,3 +24,19 @@ The assets remain raster artwork; no vector master is claimed. The detailed embl
 - Detailed browser report: `/tmp/kalakriti-navigation-report.json`.
 
 Physical-device performance remains unverified. Compact logo uses the same approved emblem with a native serif wordmark; full lockups retain their generated typography and tagline.
+
+## Hindi landing-page lockup — 2026-12-04
+
+The landing page conditionally uses `HindiBrand` when Hindi is selected: the existing emblem plus the text name कलाकृति and tagline शिल्प · संस्कृति · समुदाय. Header and footer share the same wording. The footer emblem sits on a theme-paper disc for contrast against the mural. English mode and all non-homepage routes keep the existing assets. This is a text localization of the approved logo, not a new emblem design; no asset, font dependency or route changes.
+
+The page-by-page Hindi rollout now extends the existing Hindi brand lockup to the Bihar overview (`/state/bihar`) as well as the homepage. Other state/detail routes retain their previous branding until their own translation batch.
+
+The completed Bihar batch now uses the Hindi brand lockup on all `/state/bihar` routes, including collections, products/paintings and articles. Other regions remain outside that branding rollout.
+
+The next completed translation batch extends the existing Hindi brand lockup to all Jammu & Kashmir routes. Regional colour tokens and the emblem artwork remain unchanged. The scope registry now publishes Bihar and Jammu & Kashmir only.
+
+## Bilingual logo scale correction — 2026-12-04
+
+The Hindi lockup's previous 30px mobile and 58px desktop emblem sizes looked smaller than English. The header now uses the English lockup's responsive aspect ratio and proportional emblem/text sizing; on mobile its emblem matches the English 36px asset. Footer dimensions also follow the reverse-logo aspect ratio, including narrow grid columns. Container-relative text sizing prevents clipping as the available width changes. Larger image `sizes` values keep the emblem crisp. The English assets, styles, fixed header heights and approved emblem are preserved.
+
+Nine actual English/Hindi viewport comparisons verify matching header/footer dimensions (desktop/tablet), matched mobile emblem size, in-bounds glyph ranges, unchanged header heights and no overflow. Hindi branding also expands to the completed West Bengal batch.

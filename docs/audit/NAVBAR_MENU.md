@@ -56,3 +56,15 @@ A dedicated “Crafts” action now links to `/crafts` on all routes, independen
 Generic tilted `ArrowUpRight` icons are replaced across the interface using the existing Lucide library: `Map` for Explore/Discover India and account-page exploration, `MapPin` for state links, `Eye` for product details, `Box` for the detail/3D destination, `BookOpen` for regional stories, and `ArrowRight` for ordinary internal navigation and search results. This includes navbar/menu actions, homepage traditions, regional discovery, craft cards/zoom and the existing featured collection component. Real external visitor-information links retain Lucide's meaningful `ExternalLink` indicator. Labels, destinations, focus behaviour and target sizes are preserved. No new icon package, font, custom drawing or external origin is introduced.
 
 Icon validation: TypeScript, strict lint and the isolated production build pass. Actual Chrome checks cover home, crafts, Explore, login and Bihar at 320, 390, 768, 1024 and 1440px: no horizontal overflow, correct navbar map icon, no `ArrowUpRight` icons, preserved Explore target height, and correct product/state/story/3D icons. No runtime exceptions were reported.
+
+## Hindi homepage pilot — 2026-12-04
+
+The existing menu now includes English / हिन्दी selection without adding a header action or language routes. Its desktop trigger is labelled Menu. Selection updates shared navigation in place and returns focus to the trigger; state links keep their original hrefs and regional colours. The menu identifies the limited homepage/navigation scope. See [Hindi pilot](HINDI_PILOT.md).
+
+### Separate language dropdown — 2026-12-04
+
+Language selection now has its own Lucide Languages trigger beside search. It is removed from the state directory, whose desktop label is restored to States / राज्य. The language disclosure supports native Enter/Space opening, ArrowDown into choices, Escape/focus restoration and outside dismissal. Only one of the language, state and search disclosures stays open while moving focus among their triggers. The responsive discovery row keeps all four actions accessible on phones. This supersedes the pilot's initial Menu label and embedded selector placement.
+
+### Explicit language label — 2026-12-04
+
+The language trigger now displays English / हिन्दी with a Lucide chevron, replacing the mixed-script Languages icon. The selected label remains visible at every width; the current choice keeps its check and background highlight. English is the default until a saved manual choice exists. On 320px phones, Explore India retains its labelled map icon to leave room for the full language name and touch targets. Location-based selection has not been implemented.

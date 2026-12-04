@@ -59,3 +59,11 @@ Following the Bihar page-surround pattern, every `.kk-jk-journal` now uses `jk-p
 The mural refinement passed the existing regional journey checks and a focused 20-layout check covering landing, collection, article and product pages at 320/390/768/1024/1440px. Mobile text washes were strengthened after visual review of the floral border. The Bihar mural URL remains unchanged. Strict lint and the 83-output production build passed; no runtime exceptions or horizontal overflow were observed.
 
 **21 November 2026 — content refinement:** Removed the decorative slogan ribbon between the hero and craft collections at the user’s request. The sections now flow directly with compact spacing; no replacement slogan was added.
+
+## Hindi page batch — 2026-12-04
+
+The overview, six collections, six product pages and three journal articles now translate in place using the existing English/Hindi preference. Source regional data and all canonical URLs remain. Regional copy and image alternatives are in server-only `lib/language/jammu-kashmir.ts`, with strict copy helpers. The shared product/gallery/commerce controls opt in through the published regional-scope registry, and the existing Hindi brand lockup appears on these routes.
+
+The Urdu handwork line remains in its original script and direction; its accompanying explanation translates to Hindi. Basohli stays identified with Kathua/Jammu. All original lake-blue, rose and sage palette slots, paisley motifs/backgrounds and image sources remain, with local Devanagari typography only in Hindi mode.
+
+Validation: all 16 routes passed Hindi text scanning, English restoration, unchanged background/palette/link checks and 112 responsive checks. Hindi market selection, EUR previews, cart feedback, gallery-angle preservation during language switches and unsupported-WebGL fallback passed. Image alternatives and official tourism-link labels were checked; mobile/desktop screenshots reviewed. Bihar’s completed batch was rechecked for regressions. The [checklist](../HINDI_TRANSLATION_TODO.md) marks all 16 pages complete. Fluent editorial review and shared browser-title/search metadata work remain separately pending.

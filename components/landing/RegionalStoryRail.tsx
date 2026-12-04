@@ -1,9 +1,11 @@
 'use client';
 
+import { useLanguage } from '@/components/language/LanguageProvider';
 import { type ReactNode, useEffect, useId, useRef, useState } from 'react';
 
 /** Server-rendered stories remain available through native scrolling. */
 export default function RegionalStoryRail({ children, count }: { children: ReactNode; count: number }) {
+  const { t } = useLanguage();
   const track = useRef<HTMLDivElement>(null);
   const container = useRef<HTMLDivElement>(null);
   const id = useId();
@@ -45,9 +47,9 @@ export default function RegionalStoryRail({ children, count }: { children: React
   }, [paused]);
 
   return <div className="kk-regional-stories" ref={container}>
-    <div className="kk-story-rail-controls"><p>{count} regional stories <span>· Swipe or scroll to explore</span></p></div>
-    <p id={`${id}-help`} className="kk-sr-only">{paused ? 'Automatic movement is paused. Press Space to resume.' : 'Focus pauses movement while reading. Press Space to keep movement paused.'}</p>
-    <div className="kk-journal-story-grid kk-story-rail" ref={track} id={id} tabIndex={0} role="region" aria-label="Regional craft stories" aria-keyshortcuts="Space" aria-describedby={`${id}-help`} onKeyDown={event => {
+    <div className="kk-story-rail-controls"><p>{t('{count} regional stories', { count })} <span>{t('· Swipe or scroll to explore')}</span></p></div>
+    <p id={`${id}-help`} className="kk-sr-only">{t(paused ? 'Automatic movement is paused. Press Space to resume.' : 'Focus pauses movement while reading. Press Space to keep movement paused.')}</p>
+    <div className="kk-journal-story-grid kk-story-rail" ref={track} id={id} tabIndex={0} role="region" aria-label={t('Regional craft stories')} aria-keyshortcuts="Space" aria-describedby={`${id}-help`} onKeyDown={event => {
       if (event.target === event.currentTarget && event.key === ' ') { event.preventDefault(); setPaused(value => !value); }
     }}>{children}</div>
   </div>;

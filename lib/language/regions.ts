@@ -1,0 +1,8 @@
+/** Publish only region batches with translated page content and verified detail controls. */
+export const hindiRegions = ['bihar', 'jammu-and-kashmir', 'west-bengal'] as const;
+export function isHindiRegion(slug: string): slug is typeof hindiRegions[number] {
+  return hindiRegions.some(region => region === slug);
+}
+export function isHindiRegionPath(path: string): boolean {
+  return path.startsWith('/state/') && isHindiRegion(path.split('/')[2] ?? '');
+}

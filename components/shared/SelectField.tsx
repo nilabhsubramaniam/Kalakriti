@@ -1,5 +1,6 @@
 'use client';
 
+import { useRegionalLanguage } from '@/components/language/LanguageProvider';
 import { Children, isValidElement, useCallback, useEffect, useId, useMemo, useRef, useState, type ComponentPropsWithoutRef, type CSSProperties, type KeyboardEvent, type ReactNode } from 'react';
 import { createPortal } from 'react-dom';
 import { Check, ChevronDown, Search } from 'lucide-react';
@@ -21,6 +22,7 @@ function collect(children: ReactNode, group?: string, disabled = false): Omit<Op
 
 /** Shared heritage picker; the native control remains the form/value and SSR fallback. */
 export default function SelectField({ children, ...props }: ComponentPropsWithoutRef<'select'>) {
+  const { t, enabled: translated, language } = useRegionalLanguage();
   const uid = useId();
   const native = useRef<HTMLSelectElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);
@@ -155,16 +157,16 @@ export default function SelectField({ children, ...props }: ComponentPropsWithou
   return <span className="kk-select" ref={wrapper}>
     <select {...props} ref={native} hidden={enhanced} tabIndex={enhanced ? -1 : props.tabIndex} aria-hidden={enhanced ? true : props['aria-hidden']} onChange={event => { if (props.value === undefined) setInternal(event.target.value); props.onChange?.(event); }}>{children}</select>
     {!enhanced && <ChevronDown className="kk-select-icon" size={18} aria-hidden="true" />}
-    {enhanced && <button ref={trigger} className="kk-select-trigger" type="button" role="combobox" disabled={props.disabled} aria-label={`${label}: ${selected?.label ?? ''}`} aria-haspopup="listbox" aria-expanded={open} aria-controls={open ? listId : undefined} aria-describedby={props['aria-describedby']} aria-invalid={props['aria-invalid']} aria-activedescendant={open && !searchable ? `${uid}-option-${active}` : undefined} onClick={() => open ? close() : show()} onKeyDown={keyboard}><span>{selected?.label ?? 'Choose an option'}</span><ChevronDown size={18} aria-hidden="true" /></button>}
-    {open && position && createPortal(<div className="kk-select-menu" style={position} ref={popup}>
-      {searchable && <div className="kk-select-search"><Search size={17} aria-hidden="true" /><input ref={search} type="search" role="combobox" aria-label={`Filter ${label.toLocaleLowerCase()}`} aria-expanded="true" aria-controls={listId} aria-autocomplete="list" aria-activedescendant={enabled.some(item => item.index === active) ? `${uid}-option-${active}` : undefined} placeholder="Find a state or region…" value={query} onKeyDown={keyboard} onChange={event => { const term = event.target.value; setQuery(term); const first = options.find(item => !item.disabled && `${item.label} ${item.group ?? ''}`.toLocaleLowerCase().includes(term.trim().toLocaleLowerCase())); if (first) setActive(first.index); }} /></div>}
+    {enhanced && <button ref={trigger} className="kk-select-trigger" type="button" role="combobox" disabled={props.disabled} aria-label={`${label}: ${selected?.label ?? ''}`} aria-haspopup="listbox" aria-expanded={open} aria-controls={open ? listId : undefined} aria-describedby={props['aria-describedby']} aria-invalid={props['aria-invalid']} aria-activedescendant={open && !searchable ? `${uid}-option-${active}` : undefined} onClick={() => open ? close() : show()} onKeyDown={keyboard}><span>{selected?.label ?? t('Choose an option')}</span><ChevronDown size={18} aria-hidden="true" /></button>}
+    {open && position && createPortal(<div className="kk-select-menu" lang={translated ? language : undefined} style={position} ref={popup}>
+      {searchable && <div className="kk-select-search"><Search size={17} aria-hidden="true" /><input ref={search} type="search" role="combobox" aria-label={t('Filter {label}', { label })} aria-expanded="true" aria-controls={listId} aria-autocomplete="list" aria-activedescendant={enabled.some(item => item.index === active) ? `${uid}-option-${active}` : undefined} placeholder={t('Find a state or region…')} value={query} onKeyDown={keyboard} onChange={event => { const term = event.target.value; setQuery(term); const first = options.find(item => !item.disabled && `${item.label} ${item.group ?? ''}`.toLocaleLowerCase().includes(term.trim().toLocaleLowerCase())); if (first) setActive(first.index); }} /></div>}
       <div className="kk-select-options" role="listbox" id={listId} aria-label={label}>
         {filtered.map(option => {
           const heading = option.group && option.group !== lastGroup;
           lastGroup = option.group;
           return <div key={option.index} role="presentation">{heading && <p className="kk-select-group" role="presentation">{option.group}</p>}<button type="button" role="option" id={`${uid}-option-${option.index}`} tabIndex={-1} aria-selected={value === option.value} aria-disabled={option.disabled || undefined} disabled={option.disabled} data-active={active === option.index} onMouseDown={event => event.preventDefault()} onPointerMove={event => { if (event.pointerType !== 'touch') setActive(option.index); }} onKeyDown={keyboard} onClick={() => commit(option)}><span>{option.label}</span>{value === option.value && <Check size={17} aria-hidden="true" />}</button></div>;
         })}
-        {!filtered.length && <p className="kk-select-empty" role="status">No matching options.</p>}
+        {!filtered.length && <p className="kk-select-empty" role="status">{t('No matching options.')}</p>}
       </div>
     </div>, document.body)}
   </span>;

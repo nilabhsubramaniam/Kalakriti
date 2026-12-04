@@ -1,0 +1,1165 @@
+# Hindi translation — page-by-page checklist
+
+Updated 2026-12-04. This tracks **complete page content**, not merely translated navigation. Tick a page only after its text, dynamic data, image alternatives, interactive states and responsive layout have been checked. No language URLs or redirects are introduced.
+
+## Progress
+
+- Content pages completed: **59 / 564**.
+- General pages: **1 / 6**.
+- State pages: **58 / 558**, across **36** current registry regions.
+- 404 fallback: **0 / 1**, tracked separately.
+- Total page tasks including the fallback: **59 / 565**.
+
+Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
+
+## Shared foundation (not additional pages)
+
+- [x] English / हिन्दी dropdown, current choice, keyboard controls and saved manual preference.
+- [x] Shared navigation, state names, search and footer labels.
+- [x] Landing-page Hindi logo and शिल्प · संस्कृति · समुदाय tagline.
+- [x] In-place switching; original URLs and region/theme selection preserved.
+- [ ] Review browser titles and search metadata for Hindi on the existing static URLs.
+- [ ] Fluent editorial review of the Hindi wording before publication.
+- [ ] Later phase: location/browser-based initial language suggestion, with manual choice retained.
+
+## General pages
+
+- [x] `/`
+- [ ] `/cart`
+- [ ] `/crafts`
+- [ ] `/explore`
+- [ ] `/login`
+- [ ] `/signup`
+- [ ] 404 fallback — `app/not-found.tsx` (unknown URLs; not a new `/404` route).
+
+## State inventory
+
+| State / region | Overview | Crafts | Products / paintings | Journal | Total | Done |
+|---|---:|---:|---:|---:|---:|---:|
+| Bihar | 1 | 9 | 12 | 4 | 26 | 26 |
+| Andaman & Nicobar | 1 | 6 | 6 | 3 | 16 | 0 |
+| Andhra Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Arunachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Assam | 1 | 6 | 6 | 3 | 16 | 0 |
+| Chandigarh | 1 | 4 | 4 | 3 | 12 | 0 |
+| Chhattisgarh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Dadra & Nagar Haveli | 1 | 2 | 3 | 3 | 9 | 0 |
+| Daman & Diu | 1 | 1 | 3 | 2 | 7 | 0 |
+| Delhi | 1 | 6 | 6 | 3 | 16 | 0 |
+| Goa | 1 | 6 | 6 | 3 | 16 | 0 |
+| Gujarat | 1 | 6 | 6 | 3 | 16 | 0 |
+| Haryana | 1 | 6 | 6 | 3 | 16 | 0 |
+| Himachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Jammu & Kashmir | 1 | 6 | 6 | 3 | 16 | 16 |
+| Jharkhand | 1 | 6 | 6 | 3 | 16 | 0 |
+| Karnataka | 1 | 6 | 6 | 3 | 16 | 0 |
+| Kerala | 1 | 6 | 6 | 3 | 16 | 0 |
+| Lakshadweep | 1 | 3 | 6 | 3 | 13 | 0 |
+| Madhya Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Maharashtra | 1 | 6 | 6 | 3 | 16 | 0 |
+| Manipur | 1 | 5 | 6 | 3 | 15 | 0 |
+| Meghalaya | 1 | 5 | 6 | 3 | 15 | 0 |
+| Mizoram | 1 | 5 | 6 | 3 | 15 | 0 |
+| Nagaland | 1 | 6 | 6 | 3 | 16 | 0 |
+| Odisha | 1 | 6 | 6 | 3 | 16 | 0 |
+| Puducherry | 1 | 6 | 6 | 3 | 16 | 0 |
+| Punjab | 1 | 6 | 6 | 3 | 16 | 0 |
+| Rajasthan | 1 | 6 | 6 | 3 | 16 | 0 |
+| Sikkim | 1 | 5 | 6 | 3 | 15 | 0 |
+| Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 0 |
+| Telangana | 1 | 6 | 6 | 3 | 16 | 0 |
+| Tripura | 1 | 5 | 6 | 3 | 15 | 0 |
+| Uttar Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Uttarakhand | 1 | 6 | 6 | 3 | 16 | 0 |
+| West Bengal | 1 | 6 | 6 | 3 | 16 | 16 |
+
+## Per-page state checklist
+
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir and West Bengal batches are now checked. Next in the original regional rollout order: Odisha. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+
+### Bihar — 26 pages
+
+**Overview**
+
+- [x] `/state/bihar`
+
+**crafts**
+
+- [x] `/state/bihar/crafts/lac`
+- [x] `/state/bihar/crafts/madhubani`
+- [x] `/state/bihar/crafts/makhana`
+- [x] `/state/bihar/crafts/manjusha`
+- [x] `/state/bihar/crafts/sikki`
+- [x] `/state/bihar/crafts/stone`
+- [x] `/state/bihar/crafts/sujani`
+- [x] `/state/bihar/crafts/tikuli`
+- [x] `/state/bihar/crafts/tussar`
+
+**paintings**
+
+- [x] `/state/bihar/paintings/kohbar-wedding-panel`
+
+**products**
+
+- [x] `/state/bihar/products/bhagalpuri-tussar-stole`
+- [x] `/state/bihar/products/hand-painted-mithila-stole`
+- [x] `/state/bihar/products/kachni-line-study`
+- [x] `/state/bihar/products/lac-bangle-set`
+- [x] `/state/bihar/products/manjusha-scroll`
+- [x] `/state/bihar/products/mithila-makhana`
+- [x] `/state/bihar/products/patharkatti-stone-bowl`
+- [x] `/state/bihar/products/sikki-doll-pair`
+- [x] `/state/bihar/products/sikki-pauti-box`
+- [x] `/state/bihar/products/sujani-narrative-throw`
+- [x] `/state/bihar/products/tikuli-coasters`
+
+**journal**
+
+- [x] `/state/bihar/journal/a-drought-that-travelled`
+- [x] `/state/bihar/journal/four-hands-four-styles`
+- [x] `/state/bihar/journal/the-wall-came-first`
+- [x] `/state/bihar/journal/what-the-pigments-were`
+
+### Andaman & Nicobar — 16 pages
+
+**Overview**
+
+- [ ] `/state/andaman-and-nicobar`
+
+**crafts**
+
+- [ ] `/state/andaman-and-nicobar/crafts/bamboo`
+- [ ] `/state/andaman-and-nicobar/crafts/cane`
+- [ ] `/state/andaman-and-nicobar/crafts/coconut`
+- [ ] `/state/andaman-and-nicobar/crafts/coir`
+- [ ] `/state/andaman-and-nicobar/crafts/stitch`
+- [ ] `/state/andaman-and-nicobar/crafts/wood`
+
+**products**
+
+- [ ] `/state/andaman-and-nicobar/products/bound-rim-cane-basket`
+- [ ] `/state/andaman-and-nicobar/products/carved-woodland-bird`
+- [ ] `/state/andaman-and-nicobar/products/green-edge-bamboo-runner`
+- [ ] `/state/andaman-and-nicobar/products/island-coconut-trinket-box`
+- [ ] `/state/andaman-and-nicobar/products/leaf-embroidered-cushion-cover`
+- [ ] `/state/andaman-and-nicobar/products/oval-island-coir-mat`
+
+**journal**
+
+- [ ] `/state/andaman-and-nicobar/journal/a-curve-already-in-the-material`
+- [ ] `/state/andaman-and-nicobar/journal/reading-wood-through-its-grain`
+- [ ] `/state/andaman-and-nicobar/journal/two-ways-of-weaving-a-surface`
+
+### Andhra Pradesh — 16 pages
+
+**Overview**
+
+- [ ] `/state/andhra-pradesh`
+
+**crafts**
+
+- [ ] `/state/andhra-pradesh/crafts/block`
+- [ ] `/state/andhra-pradesh/crafts/lacquer`
+- [ ] `/state/andhra-pradesh/crafts/metal`
+- [ ] `/state/andhra-pradesh/crafts/pen`
+- [ ] `/state/andhra-pradesh/crafts/weave`
+- [ ] `/state/andhra-pradesh/crafts/wood`
+
+**products**
+
+- [ ] `/state/andhra-pradesh/products/floral-repeat-stole`
+- [ ] `/state/andhra-pradesh/products/green-woven-border-sari`
+- [ ] `/state/andhra-pradesh/products/ochre-lacquer-jar`
+- [ ] `/state/andhra-pradesh/products/peacock-floral-cloth-panel`
+- [ ] `/state/andhra-pradesh/products/rounded-metal-vase`
+- [ ] `/state/andhra-pradesh/products/village-bullock-cart`
+
+**journal**
+
+- [ ] `/state/andhra-pradesh/journal/a-line-and-a-repeat`
+- [ ] `/state/andhra-pradesh/journal/colour-around-a-curve`
+- [ ] `/state/andhra-pradesh/journal/the-space-beside-a-border`
+
+### Arunachal Pradesh — 16 pages
+
+**Overview**
+
+- [ ] `/state/arunachal-pradesh`
+
+**crafts**
+
+- [ ] `/state/arunachal-pradesh/crafts/adi`
+- [ ] `/state/arunachal-pradesh/crafts/basketry`
+- [ ] `/state/arunachal-pradesh/crafts/carpet`
+- [ ] `/state/arunachal-pradesh/crafts/mishmi`
+- [ ] `/state/arunachal-pradesh/crafts/paper`
+- [ ] `/state/arunachal-pradesh/crafts/wood`
+
+**products**
+
+- [ ] `/state/arunachal-pradesh/products/deckle-edge-handmade-paper-set`
+- [ ] `/state/arunachal-pradesh/products/geometric-carved-wooden-box`
+- [ ] `/state/arunachal-pradesh/products/indigo-geometric-woven-stole`
+- [ ] `/state/arunachal-pradesh/products/red-stripe-woven-wrap`
+- [ ] `/state/arunachal-pradesh/products/round-bound-rim-storage-basket`
+- [ ] `/state/arunachal-pradesh/products/rust-diamond-border-carpet`
+
+**journal**
+
+- [ ] `/state/arunachal-pradesh/journal/a-stripe-and-a-patterned-band`
+- [ ] `/state/arunachal-pradesh/journal/the-detail-of-a-blank-sheet`
+- [ ] `/state/arunachal-pradesh/journal/the-structure-beneath-the-weave`
+
+### Assam — 16 pages
+
+**Overview**
+
+- [ ] `/state/assam`
+
+**crafts**
+
+- [ ] `/state/assam/crafts/bamboo`
+- [ ] `/state/assam/crafts/eri`
+- [ ] `/state/assam/crafts/gamosa`
+- [ ] `/state/assam/crafts/metal`
+- [ ] `/state/assam/crafts/muga`
+- [ ] `/state/assam/crafts/sitalpati`
+
+**products**
+
+- [ ] `/state/assam/products/broad-rim-decorative-metal-bowl`
+- [ ] `/state/assam/products/fine-weave-green-edge-mat`
+- [ ] `/state/assam/products/golden-border-woven-textile`
+- [ ] `/state/assam/products/ivory-textured-woven-stole`
+- [ ] `/state/assam/products/oval-bound-rim-storage-basket`
+- [ ] `/state/assam/products/red-border-woven-gamosa`
+
+**journal**
+
+- [ ] `/state/assam/journal/a-form-worked-in-metal`
+- [ ] `/state/assam/journal/the-red-border-and-the-white-field`
+- [ ] `/state/assam/journal/two-yarns-two-surfaces`
+
+### Chandigarh — 12 pages
+
+**Overview**
+
+- [ ] `/state/chandigarh`
+
+**crafts**
+
+- [ ] `/state/chandigarh/crafts/cane`
+- [ ] `/state/chandigarh/crafts/mosaic`
+- [ ] `/state/chandigarh/crafts/phulkari`
+- [ ] `/state/chandigarh/crafts/pottery`
+
+**products**
+
+- [ ] `/state/chandigarh/products/cane-seat-wooden-footstool`
+- [ ] `/state/chandigarh/products/ivory-geometric-embroidered-stole`
+- [ ] `/state/chandigarh/products/kishangarh-terracotta-vessel`
+- [ ] `/state/chandigarh/products/lake-blue-mosaic-panel`
+
+**journal**
+
+- [ ] `/state/chandigarh/journal/a-surface-made-from-pieces`
+- [ ] `/state/chandigarh/journal/the-space-between-stitches`
+- [ ] `/state/chandigarh/journal/where-cane-meets-timber`
+
+### Chhattisgarh — 16 pages
+
+**Overview**
+
+- [ ] `/state/chhattisgarh`
+
+**crafts**
+
+- [ ] `/state/chhattisgarh/crafts/bamboo`
+- [ ] `/state/chhattisgarh/crafts/dhokra`
+- [ ] `/state/chhattisgarh/crafts/iron`
+- [ ] `/state/chhattisgarh/crafts/kosa`
+- [ ] `/state/chhattisgarh/crafts/terracotta`
+- [ ] `/state/chhattisgarh/crafts/wood`
+
+**products**
+
+- [ ] `/state/chhattisgarh/products/bamboo-lidded-basket`
+- [ ] `/state/chhattisgarh/products/carved-woodland-panel`
+- [ ] `/state/chhattisgarh/products/dhokra-elephant-ornament`
+- [ ] `/state/chhattisgarh/products/iron-tree-sculpture`
+- [ ] `/state/chhattisgarh/products/kosa-olive-border-stole`
+- [ ] `/state/chhattisgarh/products/terracotta-leaf-vase`
+
+**journal**
+
+- [ ] `/state/chhattisgarh/journal/a-basket-body-and-its-rim`
+- [ ] `/state/chhattisgarh/journal/from-wax-line-to-metal-surface`
+- [ ] `/state/chhattisgarh/journal/the-space-inside-ironwork`
+
+### Dadra & Nagar Haveli — 9 pages
+
+**Overview**
+
+- [ ] `/state/dadra-and-nagar-haveli`
+
+**crafts**
+
+- [ ] `/state/dadra-and-nagar-haveli/crafts/bamboo`
+- [ ] `/state/dadra-and-nagar-haveli/crafts/warli`
+
+**products**
+
+- [ ] `/state/dadra-and-nagar-haveli/products/bound-edge-bamboo-tray`
+- [ ] `/state/dadra-and-nagar-haveli/products/round-lidded-bamboo-basket`
+- [ ] `/state/dadra-and-nagar-haveli/products/trees-and-pathways-art-panel`
+
+**journal**
+
+- [ ] `/state/dadra-and-nagar-haveli/journal/a-figure-and-its-surroundings`
+- [ ] `/state/dadra-and-nagar-haveli/journal/a-flat-strip-a-curved-form`
+- [ ] `/state/dadra-and-nagar-haveli/journal/the-work-at-the-edge`
+
+### Daman & Diu — 7 pages
+
+**Overview**
+
+- [ ] `/state/daman-and-diu`
+
+**crafts**
+
+- [ ] `/state/daman-and-diu/crafts/mat-weaving`
+
+**products**
+
+- [ ] `/state/daman-and-diu/products/ochre-stripe-woven-runner`
+- [ ] `/state/daman-and-diu/products/teal-band-woven-placemats`
+- [ ] `/state/daman-and-diu/products/teal-edge-woven-floor-mat`
+
+**journal**
+
+- [ ] `/state/daman-and-diu/journal/one-weave-different-scales`
+- [ ] `/state/daman-and-diu/journal/the-rhythm-of-a-woven-surface`
+
+### Delhi — 16 pages
+
+**Overview**
+
+- [ ] `/state/delhi`
+
+**crafts**
+
+- [ ] `/state/delhi/crafts/chik`
+- [ ] `/state/delhi/crafts/engraving`
+- [ ] `/state/delhi/crafts/paper`
+- [ ] `/state/delhi/crafts/pottery`
+- [ ] `/state/delhi/crafts/wood`
+- [ ] `/state/delhi/crafts/zardozi`
+
+**products**
+
+- [ ] `/state/delhi/products/blue-floral-papier-mache-box`
+- [ ] `/state/delhi/products/carved-floral-keepsake-box`
+- [ ] `/state/delhi/products/engraved-floral-tray`
+- [ ] `/state/delhi/products/indigo-edge-reed-chik`
+- [ ] `/state/delhi/products/plum-floral-embroidered-stole`
+- [ ] `/state/delhi/products/terracotta-leaf-vase`
+
+**journal**
+
+- [ ] `/state/delhi/journal/a-cut-line-in-metal`
+- [ ] `/state/delhi/journal/the-height-of-a-thread`
+- [ ] `/state/delhi/journal/the-rhythm-of-a-reed-blind`
+
+### Goa — 16 pages
+
+**Overview**
+
+- [ ] `/state/goa`
+
+**crafts**
+
+- [ ] `/state/goa/crafts/bamboo`
+- [ ] `/state/goa/crafts/coconut`
+- [ ] `/state/goa/crafts/crochet`
+- [ ] `/state/goa/crafts/kunbi`
+- [ ] `/state/goa/crafts/pottery`
+- [ ] `/state/goa/crafts/tile`
+
+**products**
+
+- [ ] `/state/goa/products/blue-floral-decorative-tile`
+- [ ] `/state/goa/products/coconut-shell-trinket-bowl`
+- [ ] `/state/goa/products/cream-floral-crochet-runner`
+- [ ] `/state/goa/products/oval-bamboo-storage-basket`
+- [ ] `/state/goa/products/red-check-woven-textile`
+- [ ] `/state/goa/products/red-clay-decorative-vase`
+
+**journal**
+
+- [ ] `/state/goa/journal/a-check-and-its-border`
+- [ ] `/state/goa/journal/blue-lines-on-white`
+- [ ] `/state/goa/journal/pattern-in-the-open-space`
+
+### Gujarat — 16 pages
+
+**Overview**
+
+- [ ] `/state/gujarat`
+
+**crafts**
+
+- [ ] `/state/gujarat/crafts/ajrakh`
+- [ ] `/state/gujarat/crafts/embroidery`
+- [ ] `/state/gujarat/crafts/lippan`
+- [ ] `/state/gujarat/crafts/patola`
+- [ ] `/state/gujarat/crafts/rogan`
+- [ ] `/state/gujarat/crafts/tangaliya`
+
+**products**
+
+- [ ] `/state/gujarat/products/crimson-geometric-ikat-textile`
+- [ ] `/state/gujarat/products/geometric-mirror-cushion-cover`
+- [ ] `/state/gujarat/products/golden-floral-tree-cloth-panel`
+- [ ] `/state/gujarat/products/indigo-geometric-ajrakh-stole`
+- [ ] `/state/gujarat/products/ivory-dot-woven-stole`
+- [ ] `/state/gujarat/products/ivory-relief-mirror-panel`
+
+**journal**
+
+- [ ] `/state/gujarat/journal/a-repeat-built-in-layers`
+- [ ] `/state/gujarat/journal/light-across-a-raised-surface`
+- [ ] `/state/gujarat/journal/when-both-threads-carry-the-pattern`
+
+### Haryana — 16 pages
+
+**Overview**
+
+- [ ] `/state/haryana`
+
+**crafts**
+
+- [ ] `/state/haryana/crafts/brass`
+- [ ] `/state/haryana/crafts/durrie`
+- [ ] `/state/haryana/crafts/embroidery`
+- [ ] `/state/haryana/crafts/mudha`
+- [ ] `/state/haryana/crafts/peedha`
+- [ ] `/state/haryana/crafts/pottery`
+
+**products**
+
+- [ ] `/state/haryana/products/jhajjar-rosette-surahi`
+- [ ] `/state/haryana/products/ochre-embroidered-stole`
+- [ ] `/state/haryana/products/panipat-geometric-durrie`
+- [ ] `/state/haryana/products/rewari-hammered-bowl`
+- [ ] `/state/haryana/products/sarkanda-reed-mudha`
+- [ ] `/state/haryana/products/sonipat-diamond-peedha`
+
+**journal**
+
+- [ ] `/state/haryana/journal/follow-the-flat-weave`
+- [ ] `/state/haryana/journal/the-curve-of-a-surahi`
+- [ ] `/state/haryana/journal/two-ways-to-make-a-seat`
+
+### Himachal Pradesh — 16 pages
+
+**Overview**
+
+- [ ] `/state/himachal-pradesh`
+
+**crafts**
+
+- [ ] `/state/himachal-pradesh/crafts/chappal`
+- [ ] `/state/himachal-pradesh/crafts/kangra`
+- [ ] `/state/himachal-pradesh/crafts/kinnauri`
+- [ ] `/state/himachal-pradesh/crafts/kullu`
+- [ ] `/state/himachal-pradesh/crafts/rumal`
+- [ ] `/state/himachal-pradesh/crafts/wood`
+
+**products**
+
+- [ ] `/state/himachal-pradesh/products/carved-floral-keepsake-box`
+- [ ] `/state/himachal-pradesh/products/chamba-embroidered-sandals`
+- [ ] `/state/himachal-pradesh/products/chamba-garden-rumal`
+- [ ] `/state/himachal-pradesh/products/kangra-river-landscape`
+- [ ] `/state/himachal-pradesh/products/kinnauri-border-shawl`
+- [ ] `/state/himachal-pradesh/products/kullu-geometric-shawl`
+
+**journal**
+
+- [ ] `/state/himachal-pradesh/journal/a-landscape-in-small-details`
+- [ ] `/state/himachal-pradesh/journal/two-valleys-two-woven-identities`
+- [ ] `/state/himachal-pradesh/journal/when-a-drawing-becomes-embroidery`
+
+### Jammu & Kashmir — 16 pages
+
+**Overview**
+
+- [x] `/state/jammu-and-kashmir`
+
+**crafts**
+
+- [x] `/state/jammu-and-kashmir/crafts/basohli`
+- [x] `/state/jammu-and-kashmir/crafts/embroidery`
+- [x] `/state/jammu-and-kashmir/crafts/kani`
+- [x] `/state/jammu-and-kashmir/crafts/papier-mache`
+- [x] `/state/jammu-and-kashmir/crafts/pashmina`
+- [x] `/state/jammu-and-kashmir/crafts/walnut`
+
+**products**
+
+- [x] `/state/jammu-and-kashmir/products/basohli-garden-study`
+- [x] `/state/jammu-and-kashmir/products/chinar-carved-box`
+- [x] `/state/jammu-and-kashmir/products/floral-embroidered-wrap`
+- [x] `/state/jammu-and-kashmir/products/floral-keepsake-box`
+- [x] `/state/jammu-and-kashmir/products/kani-paisley-shawl`
+- [x] `/state/jammu-and-kashmir/products/valley-border-shawl`
+
+**journal**
+
+- [x] `/state/jammu-and-kashmir/journal/basohli-a-jammu-chapter`
+- [x] `/state/jammu-and-kashmir/journal/paper-form-painted-surface`
+- [x] `/state/jammu-and-kashmir/journal/woven-or-embroidered`
+
+### Jharkhand — 16 pages
+
+**Overview**
+
+- [ ] `/state/jharkhand`
+
+**crafts**
+
+- [ ] `/state/jharkhand/crafts/bamboo`
+- [ ] `/state/jharkhand/crafts/dhokra`
+- [ ] `/state/jharkhand/crafts/khovar`
+- [ ] `/state/jharkhand/crafts/paitkar`
+- [ ] `/state/jharkhand/crafts/sohrai`
+- [ ] `/state/jharkhand/crafts/tasar`
+
+**products**
+
+- [ ] `/state/jharkhand/products/dhokra-turtle-ornament`
+- [ ] `/state/jharkhand/products/everyday-bamboo-basket`
+- [ ] `/state/jharkhand/products/khovar-combed-panel`
+- [ ] `/state/jharkhand/products/paitkar-forest-scroll`
+- [ ] `/state/jharkhand/products/sohrai-woodland-panel`
+- [ ] `/state/jharkhand/products/tasar-rust-border-stole`
+
+**journal**
+
+- [ ] `/state/jharkhand/journal/reading-a-paitkar-scroll`
+- [ ] `/state/jharkhand/journal/sohrai-and-khovar`
+- [ ] `/state/jharkhand/journal/the-structure-of-a-basket`
+
+### Karnataka — 16 pages
+
+**Overview**
+
+- [ ] `/state/karnataka`
+
+**crafts**
+
+- [ ] `/state/karnataka/crafts/bidri`
+- [ ] `/state/karnataka/crafts/ilkal`
+- [ ] `/state/karnataka/crafts/kasuti`
+- [ ] `/state/karnataka/crafts/lacquer`
+- [ ] `/state/karnataka/crafts/lambani`
+- [ ] `/state/karnataka/crafts/silk`
+
+**products**
+
+- [ ] `/state/karnataka/products/crimson-patchwork-pouch`
+- [ ] `/state/karnataka/products/floral-inlay-black-vase`
+- [ ] `/state/karnataka/products/indigo-counted-stitch-stole`
+- [ ] `/state/karnataka/products/lacquered-wooden-bird-pair`
+- [ ] `/state/karnataka/products/plum-woven-border-sari`
+- [ ] `/state/karnataka/products/teal-check-ilkal-sari`
+
+**journal**
+
+- [ ] `/state/karnataka/journal/a-pale-line-in-a-dark-ground`
+- [ ] `/state/karnataka/journal/two-ways-to-work-a-textile`
+- [ ] `/state/karnataka/journal/where-the-cloth-changes`
+
+### Kerala — 16 pages
+
+**Overview**
+
+- [ ] `/state/kerala`
+
+**crafts**
+
+- [ ] `/state/kerala/crafts/coir`
+- [ ] `/state/kerala/crafts/kasavu`
+- [ ] `/state/kerala/crafts/metal`
+- [ ] `/state/kerala/crafts/mirror`
+- [ ] `/state/kerala/crafts/screwpine`
+- [ ] `/state/kerala/crafts/shell`
+
+**products**
+
+- [ ] `/state/kerala/products/coconut-shell-keepsake-container`
+- [ ] `/state/kerala/products/green-edge-coir-mat`
+- [ ] `/state/kerala/products/ivory-kasavu-border-sari`
+- [ ] `/state/kerala/products/leaf-frame-metal-mirror`
+- [ ] `/state/kerala/products/screw-pine-keepsake-box`
+- [ ] `/state/kerala/products/slender-metal-standing-lamp`
+
+**journal**
+
+- [ ] `/state/kerala/journal/a-reflection-in-metal`
+- [ ] `/state/kerala/journal/from-leaf-strip-to-woven-corner`
+- [ ] `/state/kerala/journal/where-the-border-meets-the-cloth`
+
+### Lakshadweep — 13 pages
+
+**Overview**
+
+- [ ] `/state/lakshadweep`
+
+**crafts**
+
+- [ ] `/state/lakshadweep/crafts/coconut`
+- [ ] `/state/lakshadweep/crafts/cordage`
+- [ ] `/state/lakshadweep/crafts/weave`
+
+**products**
+
+- [ ] `/state/lakshadweep/products/lagoon-coconut-keepsake-box`
+- [ ] `/state/lakshadweep/products/lagoon-coir-mat`
+- [ ] `/state/lakshadweep/products/oval-coconut-shell-pendant`
+- [ ] `/state/lakshadweep/products/round-coir-coaster-set`
+- [ ] `/state/lakshadweep/products/spiral-braided-coir-piece`
+- [ ] `/state/lakshadweep/products/twisted-coir-craft-cord`
+
+**journal**
+
+- [ ] `/state/lakshadweep/journal/following-the-twist`
+- [ ] `/state/lakshadweep/journal/from-husk-to-worked-surface`
+- [ ] `/state/lakshadweep/journal/two-scales-of-shell-work`
+
+### Madhya Pradesh — 16 pages
+
+**Overview**
+
+- [ ] `/state/madhya-pradesh`
+
+**crafts**
+
+- [ ] `/state/madhya-pradesh/crafts/bagh`
+- [ ] `/state/madhya-pradesh/crafts/batik`
+- [ ] `/state/madhya-pradesh/crafts/chanderi`
+- [ ] `/state/madhya-pradesh/crafts/gond`
+- [ ] `/state/madhya-pradesh/crafts/maheshwari`
+- [ ] `/state/madhya-pradesh/crafts/metal`
+
+**products**
+
+- [ ] `/state/madhya-pradesh/products/bagh-floral-stole`
+- [ ] `/state/madhya-pradesh/products/bell-metal-bird-ornament`
+- [ ] `/state/madhya-pradesh/products/chanderi-buti-sari`
+- [ ] `/state/madhya-pradesh/products/gond-woodland-panel`
+- [ ] `/state/madhya-pradesh/products/maheshwari-teal-sari`
+- [ ] `/state/madhya-pradesh/products/ujjain-indigo-batik-stole`
+
+**journal**
+
+- [ ] `/state/madhya-pradesh/journal/printed-or-resist-dyed`
+- [ ] `/state/madhya-pradesh/journal/the-rhythm-inside-a-painted-form`
+- [ ] `/state/madhya-pradesh/journal/two-towns-two-weaving-traditions`
+
+### Maharashtra — 16 pages
+
+**Overview**
+
+- [ ] `/state/maharashtra`
+
+**crafts**
+
+- [ ] `/state/maharashtra/crafts/himroo`
+- [ ] `/state/maharashtra/crafts/kolhapuri`
+- [ ] `/state/maharashtra/crafts/paithani`
+- [ ] `/state/maharashtra/crafts/sawantwadi`
+- [ ] `/state/maharashtra/crafts/solapur`
+- [ ] `/state/maharashtra/crafts/warli`
+
+**products**
+
+- [ ] `/state/maharashtra/products/everyday-landscape-art-panel`
+- [ ] `/state/maharashtra/products/midnight-floral-woven-stole`
+- [ ] `/state/maharashtra/products/plum-bird-border-woven-sari`
+- [ ] `/state/maharashtra/products/red-ochre-lacquered-wooden-box`
+- [ ] `/state/maharashtra/products/tan-braided-leather-sandals`
+- [ ] `/state/maharashtra/products/terracotta-diamond-woven-bedcover`
+
+**journal**
+
+- [ ] `/state/maharashtra/journal/a-line-on-an-earthen-ground`
+- [ ] `/state/maharashtra/journal/form-beneath-the-colour`
+- [ ] `/state/maharashtra/journal/where-the-border-changes`
+
+### Manipur — 15 pages
+
+**Overview**
+
+- [ ] `/state/manipur`
+
+**crafts**
+
+- [ ] `/state/manipur/crafts/bamboo`
+- [ ] `/state/manipur/crafts/kauna`
+- [ ] `/state/manipur/crafts/longpi`
+- [ ] `/state/manipur/crafts/moirang`
+- [ ] `/state/manipur/crafts/wangkhei`
+
+**products**
+
+- [ ] `/state/manipur/products/charcoal-burnished-decorative-vase`
+- [ ] `/state/manipur/products/ivory-floral-woven-textile`
+- [ ] `/state/manipur/products/ivory-red-border-woven-textile`
+- [ ] `/state/manipur/products/natural-kauna-woven-mat`
+- [ ] `/state/manipur/products/oval-bamboo-storage-basket`
+- [ ] `/state/manipur/products/rounded-kauna-tote-basket`
+
+**journal**
+
+- [ ] `/state/manipur/journal/a-border-and-its-pointed-repeat`
+- [ ] `/state/manipur/journal/light-on-a-dark-curve`
+- [ ] `/state/manipur/journal/two-materials-two-woven-surfaces`
+
+### Meghalaya — 15 pages
+
+**Overview**
+
+- [ ] `/state/meghalaya`
+
+**crafts**
+
+- [ ] `/state/meghalaya/crafts/basketry`
+- [ ] `/state/meghalaya/crafts/dakmanda`
+- [ ] `/state/meghalaya/crafts/khneng`
+- [ ] `/state/meghalaya/crafts/pottery`
+- [ ] `/state/meghalaya/crafts/ryndia`
+
+**products**
+
+- [ ] `/state/meghalaya/products/black-stitch-border-textile`
+- [ ] `/state/meghalaya/products/charcoal-hand-shaped-decorative-vase`
+- [ ] `/state/meghalaya/products/ivory-green-edge-woven-shawl`
+- [ ] `/state/meghalaya/products/ochre-border-woven-stole`
+- [ ] `/state/meghalaya/products/oval-cane-and-bamboo-basket`
+- [ ] `/state/meghalaya/products/red-geometric-woven-wrap`
+
+**journal**
+
+- [ ] `/state/meghalaya/journal/a-curve-shaped-by-hand`
+- [ ] `/state/meghalaya/journal/a-line-stitched-at-the-edge`
+- [ ] `/state/meghalaya/journal/the-texture-before-the-pattern`
+
+### Mizoram — 15 pages
+
+**Overview**
+
+- [ ] `/state/mizoram`
+
+**crafts**
+
+- [ ] `/state/mizoram/crafts/bamboo`
+- [ ] `/state/mizoram/crafts/hmaram`
+- [ ] `/state/mizoram/crafts/ngotekherh`
+- [ ] `/state/mizoram/crafts/pawndum`
+- [ ] `/state/mizoram/crafts/puanchei`
+
+**products**
+
+- [ ] `/state/mizoram/products/black-white-patterned-textile`
+- [ ] `/state/mizoram/products/bound-rim-bamboo-storage-basket`
+- [ ] `/state/mizoram/products/dark-multistripe-woven-textile`
+- [ ] `/state/mizoram/products/ivory-black-band-woven-textile`
+- [ ] `/state/mizoram/products/red-geometric-woven-textile`
+- [ ] `/state/mizoram/products/round-woven-bamboo-tray`
+
+**journal**
+
+- [ ] `/state/mizoram/journal/contrast-in-a-woven-field`
+- [ ] `/state/mizoram/journal/reading-the-patterned-bands`
+- [ ] `/state/mizoram/journal/the-finish-at-the-rim`
+
+### Nagaland — 16 pages
+
+**Overview**
+
+- [ ] `/state/nagaland`
+
+**crafts**
+
+- [ ] `/state/nagaland/crafts/basketry`
+- [ ] `/state/nagaland/crafts/beadwork`
+- [ ] `/state/nagaland/crafts/nettle`
+- [ ] `/state/nagaland/crafts/pottery`
+- [ ] `/state/nagaland/crafts/weave`
+- [ ] `/state/nagaland/crafts/wood`
+
+**products**
+
+- [ ] `/state/nagaland/products/carved-line-wooden-box`
+- [ ] `/state/nagaland/products/earth-brown-decorative-clay-vase`
+- [ ] `/state/nagaland/products/earth-tone-beaded-necklace`
+- [ ] `/state/nagaland/products/natural-charcoal-edge-woven-stole`
+- [ ] `/state/nagaland/products/oval-bound-rim-bamboo-basket`
+- [ ] `/state/nagaland/products/red-charcoal-stripe-woven-shawl`
+
+**journal**
+
+- [ ] `/state/nagaland/journal/a-pattern-built-from-small-pieces`
+- [ ] `/state/nagaland/journal/plant-fibre-to-woven-surface`
+- [ ] `/state/nagaland/journal/the-stripe-and-its-context`
+
+### Odisha — 16 pages
+
+**Overview**
+
+- [ ] `/state/odisha`
+
+**crafts**
+
+- [ ] `/state/odisha/crafts/dhokra`
+- [ ] `/state/odisha/crafts/kotpad`
+- [ ] `/state/odisha/crafts/pattachitra`
+- [ ] `/state/odisha/crafts/pipili`
+- [ ] `/state/odisha/crafts/sambalpuri`
+- [ ] `/state/odisha/crafts/tarakasi`
+
+**products**
+
+- [ ] `/state/odisha/products/dhokra-bird-sculpture`
+- [ ] `/state/odisha/products/kotpad-border-stole`
+- [ ] `/state/odisha/products/lotus-filigree-ornament`
+- [ ] `/state/odisha/products/lotus-garden-panel`
+- [ ] `/state/odisha/products/pipili-lotus-hanging`
+- [ ] `/state/odisha/products/sambalpuri-pattern-sari`
+
+**journal**
+
+- [ ] `/state/odisha/journal/a-pattern-before-the-loom`
+- [ ] `/state/odisha/journal/cloth-in-layers`
+- [ ] `/state/odisha/journal/inside-a-painted-border`
+
+### Puducherry — 16 pages
+
+**Overview**
+
+- [ ] `/state/puducherry`
+
+**crafts**
+
+- [ ] `/state/puducherry/crafts/ceramic`
+- [ ] `/state/puducherry/crafts/clay`
+- [ ] `/state/puducherry/crafts/mache`
+- [ ] `/state/puducherry/crafts/mat`
+- [ ] `/state/puducherry/crafts/paper`
+- [ ] `/state/puducherry/crafts/stitch`
+
+**products**
+
+- [ ] `/state/puducherry/products/coastal-border-grass-mat`
+- [ ] `/state/puducherry/products/deckle-edge-stitched-notebook`
+- [ ] `/state/puducherry/products/floral-embroidered-cushion-cover`
+- [ ] `/state/puducherry/products/incised-terracotta-horse`
+- [ ] `/state/puducherry/products/painted-floral-bird`
+- [ ] `/state/puducherry/products/sea-teal-studio-vase`
+
+**journal**
+
+- [ ] `/state/puducherry/journal/a-sheet-and-its-edges`
+- [ ] `/state/puducherry/journal/the-space-between-stitches`
+- [ ] `/state/puducherry/journal/the-warmth-of-fired-clay`
+
+### Punjab — 16 pages
+
+**Overview**
+
+- [ ] `/state/punjab`
+
+**crafts**
+
+- [ ] `/state/punjab/crafts/durrie`
+- [ ] `/state/punjab/crafts/inlay`
+- [ ] `/state/punjab/crafts/jutti`
+- [ ] `/state/punjab/crafts/metal`
+- [ ] `/state/punjab/crafts/paranda`
+- [ ] `/state/punjab/crafts/phulkari`
+
+**products**
+
+- [ ] `/state/punjab/products/burgundy-embroidered-jutti`
+- [ ] `/state/punjab/products/floral-inlay-keepsake-box`
+- [ ] `/state/punjab/products/hammered-copper-bowl`
+- [ ] `/state/punjab/products/indigo-stripe-durrie`
+- [ ] `/state/punjab/products/magenta-tassel-paranda`
+- [ ] `/state/punjab/products/phulkari-diamond-stole`
+
+**journal**
+
+- [ ] `/state/punjab/journal/a-line-set-into-wood`
+- [ ] `/state/punjab/journal/how-stitch-direction-catches-light`
+- [ ] `/state/punjab/journal/reading-the-hammered-surface`
+
+### Rajasthan — 16 pages
+
+**Overview**
+
+- [ ] `/state/rajasthan`
+
+**crafts**
+
+- [ ] `/state/rajasthan/crafts/bagru`
+- [ ] `/state/rajasthan/crafts/bandhani`
+- [ ] `/state/rajasthan/crafts/kota`
+- [ ] `/state/rajasthan/crafts/miniature`
+- [ ] `/state/rajasthan/crafts/pottery`
+- [ ] `/state/rajasthan/crafts/sanganer`
+
+**products**
+
+- [ ] `/state/rajasthan/products/blue-floral-decorative-vase`
+- [ ] `/state/rajasthan/products/garden-birds-miniature-panel`
+- [ ] `/state/rajasthan/products/indigo-sprig-printed-stole`
+- [ ] `/state/rajasthan/products/ivory-checked-doria-textile`
+- [ ] `/state/rajasthan/products/ivory-floral-printed-cloth`
+- [ ] `/state/rajasthan/products/red-dotted-bandhani-stole`
+
+**journal**
+
+- [ ] `/state/rajasthan/journal/a-garden-in-a-small-frame`
+- [ ] `/state/rajasthan/journal/one-dot-and-a-larger-pattern`
+- [ ] `/state/rajasthan/journal/the-colour-beneath-a-print`
+
+### Sikkim — 15 pages
+
+**Overview**
+
+- [ ] `/state/sikkim`
+
+**crafts**
+
+- [ ] `/state/sikkim/crafts/bamboo`
+- [ ] `/state/sikkim/crafts/carpet`
+- [ ] `/state/sikkim/crafts/lepcha`
+- [ ] `/state/sikkim/crafts/paper`
+- [ ] `/state/sikkim/crafts/wood`
+
+**products**
+
+- [ ] `/state/sikkim/products/blue-geometric-pile-carpet`
+- [ ] `/state/sikkim/products/deckle-edge-handmade-paper-set`
+- [ ] `/state/sikkim/products/fine-stripe-table-runner`
+- [ ] `/state/sikkim/products/fine-stripe-woven-stole`
+- [ ] `/state/sikkim/products/geometric-carved-keepsake-box`
+- [ ] `/state/sikkim/products/rounded-corner-bamboo-tray`
+
+**journal**
+
+- [ ] `/state/sikkim/journal/a-pattern-with-a-raised-surface`
+- [ ] `/state/sikkim/journal/a-sheet-and-its-fibres`
+- [ ] `/state/sikkim/journal/between-the-coloured-stripes`
+
+### Tamil Nadu — 16 pages
+
+**Overview**
+
+- [ ] `/state/tamil-nadu`
+
+**crafts**
+
+- [ ] `/state/tamil-nadu/crafts/bronze`
+- [ ] `/state/tamil-nadu/crafts/kanchi`
+- [ ] `/state/tamil-nadu/crafts/kottan`
+- [ ] `/state/tamil-nadu/crafts/mat`
+- [ ] `/state/tamil-nadu/crafts/painting`
+- [ ] `/state/tamil-nadu/crafts/toda`
+
+**products**
+
+- [ ] `/state/tamil-nadu/products/cast-peacock-ornament`
+- [ ] `/state/tamil-nadu/products/crimson-edge-korai-mat`
+- [ ] `/state/tamil-nadu/products/crimson-woven-border-sari`
+- [ ] `/state/tamil-nadu/products/ganesha-relief-painting`
+- [ ] `/state/tamil-nadu/products/geometric-palm-leaf-basket`
+- [ ] `/state/tamil-nadu/products/ivory-counted-stitch-stole`
+
+**journal**
+
+- [ ] `/state/tamil-nadu/journal/from-wax-model-to-cast-form`
+- [ ] `/state/tamil-nadu/journal/the-depth-of-a-painted-surface`
+- [ ] `/state/tamil-nadu/journal/the-work-at-a-woven-corner`
+
+### Telangana — 16 pages
+
+**Overview**
+
+- [ ] `/state/telangana`
+
+**crafts**
+
+- [ ] `/state/telangana/crafts/cheriyal`
+- [ ] `/state/telangana/crafts/gadwal`
+- [ ] `/state/telangana/crafts/ikat`
+- [ ] `/state/telangana/crafts/metal`
+- [ ] `/state/telangana/crafts/narayanpet`
+- [ ] `/state/telangana/crafts/nirmal`
+
+**products**
+
+- [ ] `/state/telangana/products/birds-and-blossoms-panel`
+- [ ] `/state/telangana/products/ochre-checked-sari`
+- [ ] `/state/telangana/products/plum-diamond-ikat-stole`
+- [ ] `/state/telangana/products/raised-floral-metal-plate`
+- [ ] `/state/telangana/products/teal-contrast-border-sari`
+- [ ] `/state/telangana/products/village-story-cloth-panel`
+
+**journal**
+
+- [ ] `/state/telangana/journal/before-the-cloth-is-woven`
+- [ ] `/state/telangana/journal/light-on-a-raised-surface`
+- [ ] `/state/telangana/journal/reading-a-painted-sequence`
+
+### Tripura — 15 pages
+
+**Overview**
+
+- [ ] `/state/tripura`
+
+**crafts**
+
+- [ ] `/state/tripura/crafts/basketry`
+- [ ] `/state/tripura/crafts/cane`
+- [ ] `/state/tripura/crafts/mat`
+- [ ] `/state/tripura/crafts/rignai`
+- [ ] `/state/tripura/crafts/risa`
+
+**products**
+
+- [ ] `/state/tripura/products/fine-bamboo-table-mat`
+- [ ] `/state/tripura/products/maroon-patterned-woven-textile`
+- [ ] `/state/tripura/products/oval-bamboo-storage-basket`
+- [ ] `/state/tripura/products/red-border-woven-textile`
+- [ ] `/state/tripura/products/round-bamboo-table-tray`
+- [ ] `/state/tripura/products/small-woven-cane-stool`
+
+**journal**
+
+- [ ] `/state/tripura/journal/a-mat-and-a-basket`
+- [ ] `/state/tripura/journal/a-narrow-cloth-a-patterned-edge`
+- [ ] `/state/tripura/journal/where-the-frame-meets-the-seat`
+
+### Uttar Pradesh — 16 pages
+
+**Overview**
+
+- [ ] `/state/uttar-pradesh`
+
+**crafts**
+
+- [ ] `/state/uttar-pradesh/crafts/banarasi`
+- [ ] `/state/uttar-pradesh/crafts/brass`
+- [ ] `/state/uttar-pradesh/crafts/carpet`
+- [ ] `/state/uttar-pradesh/crafts/chikankari`
+- [ ] `/state/uttar-pradesh/crafts/khurja`
+- [ ] `/state/uttar-pradesh/crafts/terracotta`
+
+**products**
+
+- [ ] `/state/uttar-pradesh/products/banarasi-floral-sari`
+- [ ] `/state/uttar-pradesh/products/bhadohi-floral-rug`
+- [ ] `/state/uttar-pradesh/products/chikankari-floral-stole`
+- [ ] `/state/uttar-pradesh/products/engraved-brass-vase`
+- [ ] `/state/uttar-pradesh/products/khurja-floral-bowl`
+- [ ] `/state/uttar-pradesh/products/terracotta-elephant`
+
+**journal**
+
+- [ ] `/state/uttar-pradesh/journal/from-clay-to-painted-surface`
+- [ ] `/state/uttar-pradesh/journal/looking-closely-at-chikankari`
+- [ ] `/state/uttar-pradesh/journal/understanding-a-banarasi-border`
+
+### Uttarakhand — 16 pages
+
+**Overview**
+
+- [ ] `/state/uttarakhand`
+
+**crafts**
+
+- [ ] `/state/uttarakhand/crafts/aipan`
+- [ ] `/state/uttarakhand/crafts/copper`
+- [ ] `/state/uttarakhand/crafts/likhai`
+- [ ] `/state/uttarakhand/crafts/nettle`
+- [ ] `/state/uttarakhand/crafts/ringal`
+- [ ] `/state/uttarakhand/crafts/thulma`
+
+**products**
+
+- [ ] `/state/uttarakhand/products/aipan-floral-panel`
+- [ ] `/state/uttarakhand/products/hammered-copper-vase`
+- [ ] `/state/uttarakhand/products/likhai-floral-panel`
+- [ ] `/state/uttarakhand/products/nettle-woven-stole`
+- [ ] `/state/uttarakhand/products/ringal-everyday-basket`
+- [ ] `/state/uttarakhand/products/thulma-wool-blanket`
+
+**journal**
+
+- [ ] `/state/uttarakhand/journal/how-a-ringal-basket-holds-its-shape`
+- [ ] `/state/uttarakhand/journal/looking-at-aipan`
+- [ ] `/state/uttarakhand/journal/reading-the-surface-of-wool`
+
+### West Bengal — 16 pages
+
+**Overview**
+
+- [x] `/state/west-bengal`
+
+**crafts**
+
+- [x] `/state/west-bengal/crafts/baluchari`
+- [x] `/state/west-bengal/crafts/dokra`
+- [x] `/state/west-bengal/crafts/jamdani`
+- [x] `/state/west-bengal/crafts/kantha`
+- [x] `/state/west-bengal/crafts/patachitra`
+- [x] `/state/west-bengal/crafts/terracotta`
+
+**products**
+
+- [x] `/state/west-bengal/products/dokra-bird-ornament`
+- [x] `/state/west-bengal/products/indigo-narrative-sari`
+- [x] `/state/west-bengal/products/jamdani-motif-stole`
+- [x] `/state/west-bengal/products/kantha-garden-throw`
+- [x] `/state/west-bengal/products/panchmura-horse`
+- [x] `/state/west-bengal/products/river-story-scroll`
+
+**journal**
+
+- [x] `/state/west-bengal/journal/a-story-in-running-stitch`
+- [x] `/state/west-bengal/journal/the-silhouette-of-bankura`
+- [x] `/state/west-bengal/journal/when-a-scroll-tells-a-story`
+
+## Verified batches
+
+- Landing page: complete Hindi copy, branding, shared navigation, responsive and keyboard checks.
+- Bihar overview: complete visible and accessible copy, nine craft cards, four reading previews, tourism/destinations and Hindi branding. Fourteen English/Hindi viewport checks passed; article identity, original artwork/palette, links and English restoration were preserved. All 25 linked detail pages are now complete as well; see the full Bihar batch below.
+
+Completed means translation plus technical verification; the separate fluent editorial review task remains open.
+
+- Bihar full batch: all 26 routes complete (1 overview, 9 craft collections, 12 products/paintings, 4 journal articles). Each page passed visible-copy, palette/link preservation, English restoration and seven viewport checks (182 checks total). Shopping preview, EUR selection, cart feedback, live 3D language switching and unsupported-WebGL fallback were also verified.
+
+- Jammu & Kashmir full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 journal articles). All passed Hindi copy/English restoration, original palette/background/link preservation and 112 viewport checks. Currency/cart preview and live-gallery/fallback flows passed; the original Urdu phrase and its Hindi explanation were verified. Bihar’s 26 pages also passed a fresh regression run.
+
+- West Bengal full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, English restoration, original palettes/link targets and gallery/cart flows passed. Bengali identity is retained with a Hindi explanation.
+
+## Definition of done
+
+- Main copy, data-driven names/descriptions and accessible labels translated; authentic regional phrases retain their language tags.
+- Empty/error/loading/validation states checked where applicable.
+- English remains available; language changes retain the page URL, anchors and user state.
+- Original artwork, regional palette and responsive layout checked at 320, 390, 768, 1024 and 1440 px, including long Hindi text.
+- Coverage, strict TypeScript, zero-warning lint and isolated production build pass.
+- Mark only the verified route above, then update the progress totals and state table. A translated overview does not complete its linked detail pages.

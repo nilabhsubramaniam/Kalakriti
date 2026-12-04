@@ -17,3 +17,7 @@ Farewells retain the existing footer design with readable regional text colours,
 ## Validation
 
 TypeScript, strict ESLint and isolated static production build pass. The localization was checked across all 36 regional pages, including Urdu RTL and narrow layouts. Following removal of the verse, browser checks cover public, regional and account routes at 320, 390, 768, 1024 and 1440px for absent verse content, retained farewells and no horizontal overflow. No dependencies, external resources, account submission, cart or map implementation changes are introduced.
+
+## Hindi homepage/navigation pilot — 2026-12-04
+
+When Hindi is explicitly selected, shared footer labels and the farewell use Hindi. English mode retains the original regional farewell behaviour. Footer palette slots, art and original-script regional identity remain unchanged; the selected-language styling is local to the footer. See [Hindi pilot](HINDI_PILOT.md).
