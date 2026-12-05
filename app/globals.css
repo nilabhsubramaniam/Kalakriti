@@ -4989,3 +4989,11 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Uttar Pradesh Hindi copy — retain regional artwork and theme slots. */
 .kk-up-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-up-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Uttarakhand Hindi copy — retain Aipan artwork and regional theme slots. */
+.kk-uk-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-uk-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Himachal Pradesh Hindi copy — retain regional embroidery/weave artwork and theme slots. */
+.kk-hp-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-hp-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

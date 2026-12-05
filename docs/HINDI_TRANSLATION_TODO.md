@@ -1,14 +1,14 @@
 # Hindi translation — page-by-page checklist
 
-Updated 2026-12-04. This tracks **complete page content**, not merely translated navigation. Tick a page only after its text, dynamic data, image alternatives, interactive states and responsive layout have been checked. No language URLs or redirects are introduced.
+Updated 2026-12-05. This tracks **complete page content**, not merely translated navigation. Tick a page only after its text, dynamic data, image alternatives, interactive states and responsive layout have been checked. No language URLs or redirects are introduced.
 
 ## Progress
 
-- Content pages completed: **107 / 564**.
+- Content pages completed: **139 / 564**.
 - General pages: **1 / 6**.
-- State pages: **106 / 558**, across **36** current registry regions.
+- State pages: **138 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **107 / 565**.
+- Total page tasks including the fallback: **139 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -49,7 +49,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Goa | 1 | 6 | 6 | 3 | 16 | 0 |
 | Gujarat | 1 | 6 | 6 | 3 | 16 | 0 |
 | Haryana | 1 | 6 | 6 | 3 | 16 | 0 |
-| Himachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Himachal Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Jammu & Kashmir | 1 | 6 | 6 | 3 | 16 | 16 |
 | Jharkhand | 1 | 6 | 6 | 3 | 16 | 16 |
 | Karnataka | 1 | 6 | 6 | 3 | 16 | 0 |
@@ -70,12 +70,12 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Telangana | 1 | 6 | 6 | 3 | 16 | 0 |
 | Tripura | 1 | 5 | 6 | 3 | 15 | 0 |
 | Uttar Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
-| Uttarakhand | 1 | 6 | 6 | 3 | 16 | 0 |
+| Uttarakhand | 1 | 6 | 6 | 3 | 16 | 16 |
 | West Bengal | 1 | 6 | 6 | 3 | 16 | 16 |
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand and Uttar Pradesh batches are now checked. Next in the original regional rollout order: Uttarakhand. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand and Himachal Pradesh batches are now checked. Next in the original regional rollout order: Madhya Pradesh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -464,31 +464,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/himachal-pradesh`
+- [x] `/state/himachal-pradesh`
 
 **crafts**
 
-- [ ] `/state/himachal-pradesh/crafts/chappal`
-- [ ] `/state/himachal-pradesh/crafts/kangra`
-- [ ] `/state/himachal-pradesh/crafts/kinnauri`
-- [ ] `/state/himachal-pradesh/crafts/kullu`
-- [ ] `/state/himachal-pradesh/crafts/rumal`
-- [ ] `/state/himachal-pradesh/crafts/wood`
+- [x] `/state/himachal-pradesh/crafts/chappal`
+- [x] `/state/himachal-pradesh/crafts/kangra`
+- [x] `/state/himachal-pradesh/crafts/kinnauri`
+- [x] `/state/himachal-pradesh/crafts/kullu`
+- [x] `/state/himachal-pradesh/crafts/rumal`
+- [x] `/state/himachal-pradesh/crafts/wood`
 
 **products**
 
-- [ ] `/state/himachal-pradesh/products/carved-floral-keepsake-box`
-- [ ] `/state/himachal-pradesh/products/chamba-embroidered-sandals`
-- [ ] `/state/himachal-pradesh/products/chamba-garden-rumal`
-- [ ] `/state/himachal-pradesh/products/kangra-river-landscape`
-- [ ] `/state/himachal-pradesh/products/kinnauri-border-shawl`
-- [ ] `/state/himachal-pradesh/products/kullu-geometric-shawl`
+- [x] `/state/himachal-pradesh/products/carved-floral-keepsake-box`
+- [x] `/state/himachal-pradesh/products/chamba-embroidered-sandals`
+- [x] `/state/himachal-pradesh/products/chamba-garden-rumal`
+- [x] `/state/himachal-pradesh/products/kangra-river-landscape`
+- [x] `/state/himachal-pradesh/products/kinnauri-border-shawl`
+- [x] `/state/himachal-pradesh/products/kullu-geometric-shawl`
 
 **journal**
 
-- [ ] `/state/himachal-pradesh/journal/a-landscape-in-small-details`
-- [ ] `/state/himachal-pradesh/journal/two-valleys-two-woven-identities`
-- [ ] `/state/himachal-pradesh/journal/when-a-drawing-becomes-embroidery`
+- [x] `/state/himachal-pradesh/journal/a-landscape-in-small-details`
+- [x] `/state/himachal-pradesh/journal/two-valleys-two-woven-identities`
+- [x] `/state/himachal-pradesh/journal/when-a-drawing-becomes-embroidery`
 
 ### Jammu & Kashmir — 16 pages
 
@@ -1086,31 +1086,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/uttarakhand`
+- [x] `/state/uttarakhand`
 
 **crafts**
 
-- [ ] `/state/uttarakhand/crafts/aipan`
-- [ ] `/state/uttarakhand/crafts/copper`
-- [ ] `/state/uttarakhand/crafts/likhai`
-- [ ] `/state/uttarakhand/crafts/nettle`
-- [ ] `/state/uttarakhand/crafts/ringal`
-- [ ] `/state/uttarakhand/crafts/thulma`
+- [x] `/state/uttarakhand/crafts/aipan`
+- [x] `/state/uttarakhand/crafts/copper`
+- [x] `/state/uttarakhand/crafts/likhai`
+- [x] `/state/uttarakhand/crafts/nettle`
+- [x] `/state/uttarakhand/crafts/ringal`
+- [x] `/state/uttarakhand/crafts/thulma`
 
 **products**
 
-- [ ] `/state/uttarakhand/products/aipan-floral-panel`
-- [ ] `/state/uttarakhand/products/hammered-copper-vase`
-- [ ] `/state/uttarakhand/products/likhai-floral-panel`
-- [ ] `/state/uttarakhand/products/nettle-woven-stole`
-- [ ] `/state/uttarakhand/products/ringal-everyday-basket`
-- [ ] `/state/uttarakhand/products/thulma-wool-blanket`
+- [x] `/state/uttarakhand/products/aipan-floral-panel`
+- [x] `/state/uttarakhand/products/hammered-copper-vase`
+- [x] `/state/uttarakhand/products/likhai-floral-panel`
+- [x] `/state/uttarakhand/products/nettle-woven-stole`
+- [x] `/state/uttarakhand/products/ringal-everyday-basket`
+- [x] `/state/uttarakhand/products/thulma-wool-blanket`
 
 **journal**
 
-- [ ] `/state/uttarakhand/journal/how-a-ringal-basket-holds-its-shape`
-- [ ] `/state/uttarakhand/journal/looking-at-aipan`
-- [ ] `/state/uttarakhand/journal/reading-the-surface-of-wool`
+- [x] `/state/uttarakhand/journal/how-a-ringal-basket-holds-its-shape`
+- [x] `/state/uttarakhand/journal/looking-at-aipan`
+- [x] `/state/uttarakhand/journal/reading-the-surface-of-wool`
 
 ### West Bengal — 16 pages
 
@@ -1155,11 +1155,15 @@ Completed means translation plus technical verification; the separate fluent edi
 
 - West Bengal full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, English restoration, original palettes/link targets and gallery/cart flows passed. Bengali identity is retained with a Hindi explanation.
 
-- Odisha full batch:all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/tourism labels, English restoration, original palettes/link targets and gallery/cart flows passed. The Odia identity line remains, with its explanation translated.
+- Odisha full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/tourism labels, English restoration, original palettes/link targets and gallery/cart flows passed. The Odia identity line remains, with its explanation translated.
 
 - Jharkhand full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, theme/link preservation and live-gallery/cart flows passed. The native सोहराय line is retained; Sohrai and Khovar keep their separate source contexts.
 
 - Uttar Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, theme/link preservation and live-gallery/cart flows passed. The original उत्तर प्रदेश की कारीगरी identity remains.
+
+- Uttarakhand full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native ऐपण identity remains.
+
+- Himachal Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native चम्बा रुमाल identity remains, and Kullu/Kinnauri source distinctions are preserved.
 
 ## Definition of done
 

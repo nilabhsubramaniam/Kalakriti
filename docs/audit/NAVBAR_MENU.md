@@ -74,3 +74,7 @@ The completed Odisha Hindi batch now opts into the existing in-place language co
 The completed Jharkhand Hindi batch now opts into the existing language controls and Hindi brand via the published-region registry; destinations, native footer farewell and regional artwork remain unchanged. The selector scope note includes Jharkhand.
 
 The completed Uttar Pradesh Hindi batch opts into the existing language controls and Hindi brand through `lib/language/regions.ts`. The selector scope note includes Uttar Pradesh; menu destinations, regional footer artwork and native farewell remain unchanged.
+
+The completed Uttarakhand Hindi batch opts into the existing language controls and Hindi brand via `lib/language/regions.ts`. The selector scope note includes Uttarakhand; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Himachal Pradesh Hindi batch opts into the existing language controls and Hindi brand via `lib/language/regions.ts`. The selector scope note includes Himachal Pradesh; menu destinations, regional footer artwork and native farewell remain unchanged.
