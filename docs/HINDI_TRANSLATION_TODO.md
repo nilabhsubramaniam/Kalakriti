@@ -4,11 +4,11 @@ Updated 2026-12-05. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **171 / 564**.
+- Content pages completed: **187 / 564**.
 - General pages: **1 / 6**.
-- State pages: **170 / 558**, across **36** current registry regions.
+- State pages: **186 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **171 / 565**.
+- Total page tasks including the fallback: **187 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -63,7 +63,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Nagaland | 1 | 6 | 6 | 3 | 16 | 0 |
 | Odisha | 1 | 6 | 6 | 3 | 16 | 16 |
 | Puducherry | 1 | 6 | 6 | 3 | 16 | 0 |
-| Punjab | 1 | 6 | 6 | 3 | 16 | 0 |
+| Punjab | 1 | 6 | 6 | 3 | 16 | 16 |
 | Rajasthan | 1 | 6 | 6 | 3 | 16 | 0 |
 | Sikkim | 1 | 5 | 6 | 3 | 15 | 0 |
 | Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh and Chhattisgarh batches are now checked. Next in the original regional rollout order: Punjab. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh and Punjab batches are now checked. Next in the original regional rollout order: Haryana. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -878,31 +878,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/punjab`
+- [x] `/state/punjab`
 
 **crafts**
 
-- [ ] `/state/punjab/crafts/durrie`
-- [ ] `/state/punjab/crafts/inlay`
-- [ ] `/state/punjab/crafts/jutti`
-- [ ] `/state/punjab/crafts/metal`
-- [ ] `/state/punjab/crafts/paranda`
-- [ ] `/state/punjab/crafts/phulkari`
+- [x] `/state/punjab/crafts/durrie`
+- [x] `/state/punjab/crafts/inlay`
+- [x] `/state/punjab/crafts/jutti`
+- [x] `/state/punjab/crafts/metal`
+- [x] `/state/punjab/crafts/paranda`
+- [x] `/state/punjab/crafts/phulkari`
 
 **products**
 
-- [ ] `/state/punjab/products/burgundy-embroidered-jutti`
-- [ ] `/state/punjab/products/floral-inlay-keepsake-box`
-- [ ] `/state/punjab/products/hammered-copper-bowl`
-- [ ] `/state/punjab/products/indigo-stripe-durrie`
-- [ ] `/state/punjab/products/magenta-tassel-paranda`
-- [ ] `/state/punjab/products/phulkari-diamond-stole`
+- [x] `/state/punjab/products/burgundy-embroidered-jutti`
+- [x] `/state/punjab/products/floral-inlay-keepsake-box`
+- [x] `/state/punjab/products/hammered-copper-bowl`
+- [x] `/state/punjab/products/indigo-stripe-durrie`
+- [x] `/state/punjab/products/magenta-tassel-paranda`
+- [x] `/state/punjab/products/phulkari-diamond-stole`
 
 **journal**
 
-- [ ] `/state/punjab/journal/a-line-set-into-wood`
-- [ ] `/state/punjab/journal/how-stitch-direction-catches-light`
-- [ ] `/state/punjab/journal/reading-the-hammered-surface`
+- [x] `/state/punjab/journal/a-line-set-into-wood`
+- [x] `/state/punjab/journal/how-stitch-direction-catches-light`
+- [x] `/state/punjab/journal/reading-the-hammered-surface`
 
 ### Rajasthan — 16 pages
 
@@ -1168,6 +1168,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Madhya Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native गोंड कला identity remains; Chanderi/Maheshwari and Bagh/batik source distinctions are retained.
 
 - Chhattisgarh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Bastar identity and regional source descriptions remain.
+
+- Punjab full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The original Punjabi identity remains, with a Hindi explanation.
 
 ## Definition of done
 
