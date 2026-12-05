@@ -5013,3 +5013,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Haryana Hindi copy — retain regional textile artwork and theme slots. */
 .kk-hr-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-hr-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Delhi Hindi copy — retain regional embroidery artwork and theme slots. */
+.kk-dl-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-dl-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

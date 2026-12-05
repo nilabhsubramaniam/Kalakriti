@@ -4,11 +4,11 @@ Updated 2026-12-05. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **203 / 564**.
+- Content pages completed: **219 / 564**.
 - General pages: **1 / 6**.
-- State pages: **202 / 558**, across **36** current registry regions.
+- State pages: **218 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **203 / 565**.
+- Total page tasks including the fallback: **219 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -45,7 +45,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Chhattisgarh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Dadra & Nagar Haveli | 1 | 2 | 3 | 3 | 9 | 0 |
 | Daman & Diu | 1 | 1 | 3 | 2 | 7 | 0 |
-| Delhi | 1 | 6 | 6 | 3 | 16 | 0 |
+| Delhi | 1 | 6 | 6 | 3 | 16 | 16 |
 | Goa | 1 | 6 | 6 | 3 | 16 | 0 |
 | Gujarat | 1 | 6 | 6 | 3 | 16 | 0 |
 | Haryana | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab and Haryana batches are now checked. Next in the original regional rollout order: Delhi. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana and Delhi batches are now checked. Next in the original regional rollout order: Chandigarh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -344,31 +344,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/delhi`
+- [x] `/state/delhi`
 
 **crafts**
 
-- [ ] `/state/delhi/crafts/chik`
-- [ ] `/state/delhi/crafts/engraving`
-- [ ] `/state/delhi/crafts/paper`
-- [ ] `/state/delhi/crafts/pottery`
-- [ ] `/state/delhi/crafts/wood`
-- [ ] `/state/delhi/crafts/zardozi`
+- [x] `/state/delhi/crafts/chik`
+- [x] `/state/delhi/crafts/engraving`
+- [x] `/state/delhi/crafts/paper`
+- [x] `/state/delhi/crafts/pottery`
+- [x] `/state/delhi/crafts/wood`
+- [x] `/state/delhi/crafts/zardozi`
 
 **products**
 
-- [ ] `/state/delhi/products/blue-floral-papier-mache-box`
-- [ ] `/state/delhi/products/carved-floral-keepsake-box`
-- [ ] `/state/delhi/products/engraved-floral-tray`
-- [ ] `/state/delhi/products/indigo-edge-reed-chik`
-- [ ] `/state/delhi/products/plum-floral-embroidered-stole`
-- [ ] `/state/delhi/products/terracotta-leaf-vase`
+- [x] `/state/delhi/products/blue-floral-papier-mache-box`
+- [x] `/state/delhi/products/carved-floral-keepsake-box`
+- [x] `/state/delhi/products/engraved-floral-tray`
+- [x] `/state/delhi/products/indigo-edge-reed-chik`
+- [x] `/state/delhi/products/plum-floral-embroidered-stole`
+- [x] `/state/delhi/products/terracotta-leaf-vase`
 
 **journal**
 
-- [ ] `/state/delhi/journal/a-cut-line-in-metal`
-- [ ] `/state/delhi/journal/the-height-of-a-thread`
-- [ ] `/state/delhi/journal/the-rhythm-of-a-reed-blind`
+- [x] `/state/delhi/journal/a-cut-line-in-metal`
+- [x] `/state/delhi/journal/the-height-of-a-thread`
+- [x] `/state/delhi/journal/the-rhythm-of-a-reed-blind`
 
 ### Goa — 16 pages
 
@@ -1172,6 +1172,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Punjab full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The original Punjabi identity remains, with a Hindi explanation.
 
 - Haryana full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Haryana identity remains; mudha and peedha retain their separate source descriptions.
+
+- Delhi full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Delhi identity and canonical NCT theme selection remain.
 
 ## Definition of done
 
