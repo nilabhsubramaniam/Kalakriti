@@ -62,3 +62,11 @@ Additional checks confirmed the native text treatment, expected sample prices in
 After the background refinement, the final production build and targeted layout/currency/WebGL-fallback checks passed again. Updated mobile hero, desktop crafts and footer screenshots were visually reviewed with the v2 background.
 
 The existing Himachal Pradesh journey regression also passed after the shared theme/catalogue expansion, including six viewers, responsive layouts, search, regional navigation/footer and mixed-region cart totals. Existing Bihar, Jammu & Kashmir, Rajasthan and homepage theme checks passed.
+
+## Hindi localization — 2026-12-05
+
+The overview and all 15 child routes now support in-place English/Hindi switching through `lib/language/madhya-pradesh.ts` and its strict server copy helper. Complete craft histories/processes, article bodies, product names/specifications, image alternatives and visitor-link labels are paired. The native गोंड कला identity, Chanderi/Maheshwari and Bagh/batik distinctions, canonical data, regional artwork, theme slots, prices, links and 3D lifecycle remain unchanged. The published-region registry enables existing Hindi branding and shared market/cart/gallery controls, including print, resist and border detail labels. Typography is scoped to Madhya Pradesh Hindi articles; no language routes, redirects, dependencies or fonts were added.
+
+All 16 pages passed Hindi scans and English restoration, stable article identity, original theme/link comparisons, console-error checks and 112 responsive checks at 320/390/641/650/768/1024/1440px. Hindi image alternatives, tourism labels, EUR/cart previews, live 3D canvas/angle continuity and unavailable-WebGL fallback passed. Actual primary-button contrast remains at least 4.5:1 and touch height at least 44px, with headings fitting at five widths in both languages. Coverage, TypeScript, zero-warning lint and the 568-item isolated production build pass. Local checks do not replace fluent editorial review or a full accessibility audit; translated metadata remains separately pending.
+
+Final regression checks passed on 32 representative pages from the eight earlier regional batches (224 viewport checks); untranslated Kerala/Gujarat product bodies remain unchanged when shared navigation language switches.

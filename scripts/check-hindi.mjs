@@ -28,12 +28,14 @@ const jh = new Map([...home, ...dictionary('lib/language/jharkhand.ts')]);
 const up = new Map([...home, ...dictionary('lib/language/uttar-pradesh.ts')]);
 const uk = new Map([...home, ...dictionary('lib/language/uttarakhand.ts')]);
 const hp = new Map([...home, ...dictionary('lib/language/himachal-pradesh.ts')]);
-for (const filename of ['components/state/HimachalPradeshJournal.tsx', 'app/state/himachal-pradesh/crafts/[craft]/page.tsx', 'app/state/himachal-pradesh/journal/[article]/page.tsx', 'components/state/UttarakhandJournal.tsx', 'app/state/uttarakhand/crafts/[craft]/page.tsx', 'app/state/uttarakhand/journal/[article]/page.tsx', 'components/state/UttarPradeshJournal.tsx', 'app/state/uttar-pradesh/crafts/[craft]/page.tsx', 'app/state/uttar-pradesh/journal/[article]/page.tsx', 'components/state/JharkhandJournal.tsx', 'app/state/jharkhand/crafts/[craft]/page.tsx', 'app/state/jharkhand/journal/[article]/page.tsx', 'components/state/OdishaJournal.tsx', 'app/state/odisha/crafts/[craft]/page.tsx', 'app/state/odisha/journal/[article]/page.tsx', 'app/page.tsx', 'components/state/WestBengalJournal.tsx', 'app/state/west-bengal/crafts/[craft]/page.tsx', 'app/state/west-bengal/journal/[article]/page.tsx', 'components/state/JammuKashmirJournal.tsx', 'app/state/jammu-and-kashmir/crafts/[craft]/page.tsx', 'app/state/jammu-and-kashmir/journal/[article]/page.tsx', 'components/state/BiharJournal.tsx', 'app/state/bihar/crafts/[craft]/page.tsx', 'app/state/bihar/journal/[article]/page.tsx', 'components/product/ProductDetail.tsx', 'components/product/ProductGallery.tsx', 'components/shared/SelectField.tsx', 'components/layout/TopNav.tsx', 'components/language/LanguageDropdown.tsx', 'components/layout/CraftSearch.tsx', 'components/layout/SiteFooter.tsx', 'components/landing/RegionalStoryRail.tsx', 'components/commerce/ShopControls.tsx']) {
+const mp = new Map([...home, ...dictionary('lib/language/madhya-pradesh.ts')]);
+for (const filename of ['components/state/MadhyaPradeshJournal.tsx', 'app/state/madhya-pradesh/crafts/[craft]/page.tsx', 'app/state/madhya-pradesh/journal/[article]/page.tsx', 'components/state/HimachalPradeshJournal.tsx', 'app/state/himachal-pradesh/crafts/[craft]/page.tsx', 'app/state/himachal-pradesh/journal/[article]/page.tsx', 'components/state/UttarakhandJournal.tsx', 'app/state/uttarakhand/crafts/[craft]/page.tsx', 'app/state/uttarakhand/journal/[article]/page.tsx', 'components/state/UttarPradeshJournal.tsx', 'app/state/uttar-pradesh/crafts/[craft]/page.tsx', 'app/state/uttar-pradesh/journal/[article]/page.tsx', 'components/state/JharkhandJournal.tsx', 'app/state/jharkhand/crafts/[craft]/page.tsx', 'app/state/jharkhand/journal/[article]/page.tsx', 'components/state/OdishaJournal.tsx', 'app/state/odisha/crafts/[craft]/page.tsx', 'app/state/odisha/journal/[article]/page.tsx', 'app/page.tsx', 'components/state/WestBengalJournal.tsx', 'app/state/west-bengal/crafts/[craft]/page.tsx', 'app/state/west-bengal/journal/[article]/page.tsx', 'components/state/JammuKashmirJournal.tsx', 'app/state/jammu-and-kashmir/crafts/[craft]/page.tsx', 'app/state/jammu-and-kashmir/journal/[article]/page.tsx', 'components/state/BiharJournal.tsx', 'app/state/bihar/crafts/[craft]/page.tsx', 'app/state/bihar/journal/[article]/page.tsx', 'components/product/ProductDetail.tsx', 'components/product/ProductGallery.tsx', 'components/shared/SelectField.tsx', 'components/layout/TopNav.tsx', 'components/language/LanguageDropdown.tsx', 'components/layout/CraftSearch.tsx', 'components/layout/SiteFooter.tsx', 'components/landing/RegionalStoryRail.tsx', 'components/commerce/ShopControls.tsx']) {
   const source = read(filename);
   const visit = node => {
     if (ts.isCallExpression(node) && ['copy', 'hindi', 't', 'sentence', 'phrase', 'text', 'translate'].includes(node.expression.getText(source))) {
       const first = node.arguments[0];
-      const keys = filename === 'components/state/HimachalPradeshJournal.tsx' || filename.startsWith('app/state/himachal-pradesh/') ? hp
+      const keys = filename === 'components/state/MadhyaPradeshJournal.tsx' || filename.startsWith('app/state/madhya-pradesh/') ? mp
+        : filename === 'components/state/HimachalPradeshJournal.tsx' || filename.startsWith('app/state/himachal-pradesh/') ? hp
         : filename === 'components/state/UttarakhandJournal.tsx' || filename.startsWith('app/state/uttarakhand/') ? uk
         : filename === 'components/state/UttarPradeshJournal.tsx' || filename.startsWith('app/state/uttar-pradesh/') ? up
         : filename === 'components/state/JharkhandJournal.tsx' || filename.startsWith('app/state/jharkhand/') ? jh
@@ -42,7 +44,7 @@ for (const filename of ['components/state/HimachalPradeshJournal.tsx', 'app/stat
         : filename === 'components/state/JammuKashmirJournal.tsx' || filename.startsWith('app/state/jammu-and-kashmir/') ? jk
         : filename === 'components/state/BiharJournal.tsx' || filename.startsWith('app/state/bihar/') ? bihar
         : filename === 'app/page.tsx' ? home : shared;
-      const namespaces = filename === 'components/product/ProductDetail.tsx' ? [bihar, jk, wb, od, jh, up, uk, hp] : [keys];
+      const namespaces = filename === 'components/product/ProductDetail.tsx' ? [bihar, jk, wb, od, jh, up, uk, hp, mp] : [keys];
       if (first && ts.isStringLiteral(first) && namespaces.some(entries => !entries.has(first.text))) errors.push(`${filename}: missing ${first.text}`);
     }
     ts.forEachChild(node, visit);
@@ -50,7 +52,7 @@ for (const filename of ['components/state/HimachalPradeshJournal.tsx', 'app/stat
   visit(source);
 }
 // Gallery labels come from catalogue entries, rather than literal component copy calls.
-const regionalKeys = new Map([['bihar', bihar], ['jammu-and-kashmir', jk], ['west-bengal', wb], ['odisha', od], ['jharkhand', jh], ['uttar-pradesh', up], ['uttarakhand', uk], ['himachal-pradesh', hp]]);
+const regionalKeys = new Map([['bihar', bihar], ['jammu-and-kashmir', jk], ['west-bengal', wb], ['odisha', od], ['jharkhand', jh], ['uttar-pradesh', up], ['uttarakhand', uk], ['himachal-pradesh', hp], ['madhya-pradesh', mp]]);
 function checkGalleryLabel(node) {
   if (ts.isObjectLiteralExpression(node)) {
     const fields = new Map(node.properties.flatMap(property => ts.isPropertyAssignment(property) && ts.isStringLiteral(property.initializer)
@@ -62,4 +64,4 @@ function checkGalleryLabel(node) {
 }
 checkGalleryLabel(read('lib/commerce/productDetails.ts'));
 if (errors.length) { console.error(errors.join('\n')); process.exitCode = 1; }
-else console.log(`Hindi pilot coverage passed: ${shared.size} shared keys, ${home.size - shared.size} homepage-only keys, ${bihar.size - home.size} Bihar keys, ${jk.size - home.size} Jammu/Kashmir keys, ${wb.size - home.size} West Bengal keys, ${od.size - home.size} Odisha keys, ${jh.size - home.size} Jharkhand keys, ${up.size - home.size} Uttar Pradesh keys, ${uk.size - home.size} Uttarakhand keys, ${hp.size - home.size} Himachal Pradesh keys; matching placeholders.`);
+else console.log(`Hindi pilot coverage passed: ${shared.size} shared keys, ${home.size - shared.size} homepage-only keys, ${bihar.size - home.size} Bihar keys, ${jk.size - home.size} Jammu/Kashmir keys, ${wb.size - home.size} West Bengal keys, ${od.size - home.size} Odisha keys, ${jh.size - home.size} Jharkhand keys, ${up.size - home.size} Uttar Pradesh keys, ${uk.size - home.size} Uttarakhand keys, ${hp.size - home.size} Himachal Pradesh keys, ${mp.size - home.size} Madhya Pradesh keys; matching placeholders.`);

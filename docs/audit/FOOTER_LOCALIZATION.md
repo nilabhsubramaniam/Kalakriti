@@ -31,3 +31,5 @@ The completed Uttar Pradesh Hindi batch opts into the existing language controls
 The completed Uttarakhand Hindi batch opts into the existing language controls and Hindi brand via `lib/language/regions.ts`. The selector scope note includes Uttarakhand; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Himachal Pradesh Hindi batch opts into the existing language controls and Hindi brand via `lib/language/regions.ts`. The selector scope note includes Himachal Pradesh; menu destinations, regional footer artwork and native farewell remain unchanged.
+
+The completed Madhya Pradesh Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Madhya Pradesh; menu destinations, regional footer artwork and native farewell remain unchanged.

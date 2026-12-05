@@ -4,11 +4,11 @@ Updated 2026-12-05. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **139 / 564**.
+- Content pages completed: **155 / 564**.
 - General pages: **1 / 6**.
-- State pages: **138 / 558**, across **36** current registry regions.
+- State pages: **154 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **139 / 565**.
+- Total page tasks including the fallback: **155 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -55,7 +55,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Karnataka | 1 | 6 | 6 | 3 | 16 | 0 |
 | Kerala | 1 | 6 | 6 | 3 | 16 | 0 |
 | Lakshadweep | 1 | 3 | 6 | 3 | 13 | 0 |
-| Madhya Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Madhya Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Maharashtra | 1 | 6 | 6 | 3 | 16 | 0 |
 | Manipur | 1 | 5 | 6 | 3 | 15 | 0 |
 | Meghalaya | 1 | 5 | 6 | 3 | 15 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand and Himachal Pradesh batches are now checked. Next in the original regional rollout order: Madhya Pradesh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh and Madhya Pradesh batches are now checked. Next in the original regional rollout order: Chhattisgarh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -641,31 +641,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/madhya-pradesh`
+- [x] `/state/madhya-pradesh`
 
 **crafts**
 
-- [ ] `/state/madhya-pradesh/crafts/bagh`
-- [ ] `/state/madhya-pradesh/crafts/batik`
-- [ ] `/state/madhya-pradesh/crafts/chanderi`
-- [ ] `/state/madhya-pradesh/crafts/gond`
-- [ ] `/state/madhya-pradesh/crafts/maheshwari`
-- [ ] `/state/madhya-pradesh/crafts/metal`
+- [x] `/state/madhya-pradesh/crafts/bagh`
+- [x] `/state/madhya-pradesh/crafts/batik`
+- [x] `/state/madhya-pradesh/crafts/chanderi`
+- [x] `/state/madhya-pradesh/crafts/gond`
+- [x] `/state/madhya-pradesh/crafts/maheshwari`
+- [x] `/state/madhya-pradesh/crafts/metal`
 
 **products**
 
-- [ ] `/state/madhya-pradesh/products/bagh-floral-stole`
-- [ ] `/state/madhya-pradesh/products/bell-metal-bird-ornament`
-- [ ] `/state/madhya-pradesh/products/chanderi-buti-sari`
-- [ ] `/state/madhya-pradesh/products/gond-woodland-panel`
-- [ ] `/state/madhya-pradesh/products/maheshwari-teal-sari`
-- [ ] `/state/madhya-pradesh/products/ujjain-indigo-batik-stole`
+- [x] `/state/madhya-pradesh/products/bagh-floral-stole`
+- [x] `/state/madhya-pradesh/products/bell-metal-bird-ornament`
+- [x] `/state/madhya-pradesh/products/chanderi-buti-sari`
+- [x] `/state/madhya-pradesh/products/gond-woodland-panel`
+- [x] `/state/madhya-pradesh/products/maheshwari-teal-sari`
+- [x] `/state/madhya-pradesh/products/ujjain-indigo-batik-stole`
 
 **journal**
 
-- [ ] `/state/madhya-pradesh/journal/printed-or-resist-dyed`
-- [ ] `/state/madhya-pradesh/journal/the-rhythm-inside-a-painted-form`
-- [ ] `/state/madhya-pradesh/journal/two-towns-two-weaving-traditions`
+- [x] `/state/madhya-pradesh/journal/printed-or-resist-dyed`
+- [x] `/state/madhya-pradesh/journal/the-rhythm-inside-a-painted-form`
+- [x] `/state/madhya-pradesh/journal/two-towns-two-weaving-traditions`
 
 ### Maharashtra — 16 pages
 
@@ -1164,6 +1164,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Uttarakhand full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native ऐपण identity remains.
 
 - Himachal Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native चम्बा रुमाल identity remains, and Kullu/Kinnauri source distinctions are preserved.
+
+- Madhya Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native गोंड कला identity remains; Chanderi/Maheshwari and Bagh/batik source distinctions are retained.
 
 ## Definition of done
 
