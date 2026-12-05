@@ -5001,3 +5001,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Madhya Pradesh Hindi copy — retain Gond artwork and regional theme slots. */
 .kk-mp-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-mp-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Chhattisgarh Hindi copy — retain Bastar artwork and regional theme slots. */
+.kk-cg-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-cg-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

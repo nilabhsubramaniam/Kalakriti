@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { HomeImage as Image } from '@/components/language/HomeCopy';
 import { TranslatedArticle, LanguageNav } from '@/components/language/TranslatedArticle';
 import * as biharCopy from '@/lib/language/bihar';
+import * as chhattisgarhCopy from '@/lib/language/chhattisgarh-copy';
 import * as madhyaPradeshCopy from '@/lib/language/madhya-pradesh-copy';
 import * as himachalPradeshCopy from '@/lib/language/himachal-pradesh-copy';
 import * as uttarakhandCopy from '@/lib/language/uttarakhand-copy';
@@ -35,7 +36,7 @@ export default function ProductDetail({ productId }: { productId?: string }) {
   const craft = page?.crafts?.find(item => item.id === product?.craft);
   if (!entry || !product?.image || !craft || !page) notFound();
   const local = isHindiRegion(page.slug);
-  const { copy, hindi, sentence } = page.slug === 'madhya-pradesh' ? madhyaPradeshCopy : page.slug === 'himachal-pradesh' ? himachalPradeshCopy : page.slug === 'uttarakhand' ? uttarakhandCopy : page.slug === 'uttar-pradesh' ? uttarPradeshCopy : page.slug === 'jharkhand' ? jharkhandCopy : page.slug === 'odisha' ? odishaCopy : page.slug === 'west-bengal' ? westBengalCopy : page.slug === 'jammu-and-kashmir' ? jammuKashmirCopy : biharCopy;
+  const { copy, hindi, sentence } = page.slug === 'chhattisgarh' ? chhattisgarhCopy : page.slug === 'madhya-pradesh' ? madhyaPradeshCopy : page.slug === 'himachal-pradesh' ? himachalPradeshCopy : page.slug === 'uttarakhand' ? uttarakhandCopy : page.slug === 'uttar-pradesh' ? uttarPradeshCopy : page.slug === 'jharkhand' ? jharkhandCopy : page.slug === 'odisha' ? odishaCopy : page.slug === 'west-bengal' ? westBengalCopy : page.slug === 'jammu-and-kashmir' ? jammuKashmirCopy : biharCopy;
   const text = (source: string) => local ? copy(source) : source;
   const translate = (source: string) => local ? hindi(source) : source;
   const phrase = (source: string, values: Record<string, string>) => local ? sentence(source, values) : Object.entries(values).reduce((result, [key, value]) => result.replaceAll(`{${key}}`, value), source);

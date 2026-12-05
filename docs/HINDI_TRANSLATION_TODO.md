@@ -4,11 +4,11 @@ Updated 2026-12-05. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **155 / 564**.
+- Content pages completed: **171 / 564**.
 - General pages: **1 / 6**.
-- State pages: **154 / 558**, across **36** current registry regions.
+- State pages: **170 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **155 / 565**.
+- Total page tasks including the fallback: **171 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -42,7 +42,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Arunachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
 | Assam | 1 | 6 | 6 | 3 | 16 | 0 |
 | Chandigarh | 1 | 4 | 4 | 3 | 12 | 0 |
-| Chhattisgarh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Chhattisgarh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Dadra & Nagar Haveli | 1 | 2 | 3 | 3 | 9 | 0 |
 | Daman & Diu | 1 | 1 | 3 | 2 | 7 | 0 |
 | Delhi | 1 | 6 | 6 | 3 | 16 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh and Madhya Pradesh batches are now checked. Next in the original regional rollout order: Chhattisgarh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh and Chhattisgarh batches are now checked. Next in the original regional rollout order: Punjab. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -270,31 +270,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/chhattisgarh`
+- [x] `/state/chhattisgarh`
 
 **crafts**
 
-- [ ] `/state/chhattisgarh/crafts/bamboo`
-- [ ] `/state/chhattisgarh/crafts/dhokra`
-- [ ] `/state/chhattisgarh/crafts/iron`
-- [ ] `/state/chhattisgarh/crafts/kosa`
-- [ ] `/state/chhattisgarh/crafts/terracotta`
-- [ ] `/state/chhattisgarh/crafts/wood`
+- [x] `/state/chhattisgarh/crafts/bamboo`
+- [x] `/state/chhattisgarh/crafts/dhokra`
+- [x] `/state/chhattisgarh/crafts/iron`
+- [x] `/state/chhattisgarh/crafts/kosa`
+- [x] `/state/chhattisgarh/crafts/terracotta`
+- [x] `/state/chhattisgarh/crafts/wood`
 
 **products**
 
-- [ ] `/state/chhattisgarh/products/bamboo-lidded-basket`
-- [ ] `/state/chhattisgarh/products/carved-woodland-panel`
-- [ ] `/state/chhattisgarh/products/dhokra-elephant-ornament`
-- [ ] `/state/chhattisgarh/products/iron-tree-sculpture`
-- [ ] `/state/chhattisgarh/products/kosa-olive-border-stole`
-- [ ] `/state/chhattisgarh/products/terracotta-leaf-vase`
+- [x] `/state/chhattisgarh/products/bamboo-lidded-basket`
+- [x] `/state/chhattisgarh/products/carved-woodland-panel`
+- [x] `/state/chhattisgarh/products/dhokra-elephant-ornament`
+- [x] `/state/chhattisgarh/products/iron-tree-sculpture`
+- [x] `/state/chhattisgarh/products/kosa-olive-border-stole`
+- [x] `/state/chhattisgarh/products/terracotta-leaf-vase`
 
 **journal**
 
-- [ ] `/state/chhattisgarh/journal/a-basket-body-and-its-rim`
-- [ ] `/state/chhattisgarh/journal/from-wax-line-to-metal-surface`
-- [ ] `/state/chhattisgarh/journal/the-space-inside-ironwork`
+- [x] `/state/chhattisgarh/journal/a-basket-body-and-its-rim`
+- [x] `/state/chhattisgarh/journal/from-wax-line-to-metal-surface`
+- [x] `/state/chhattisgarh/journal/the-space-inside-ironwork`
 
 ### Dadra & Nagar Haveli — 9 pages
 
@@ -1166,6 +1166,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Himachal Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native चम्बा रुमाल identity remains, and Kullu/Kinnauri source distinctions are preserved.
 
 - Madhya Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native गोंड कला identity remains; Chanderi/Maheshwari and Bagh/batik source distinctions are retained.
+
+- Chhattisgarh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Bastar identity and regional source descriptions remain.
 
 ## Definition of done
 

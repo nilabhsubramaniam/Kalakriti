@@ -118,7 +118,7 @@ export const navigationHindi: Readonly<Record<string, string>> = {
   "Himachal Pradesh": "हिमाचल प्रदेश",
   "Himachali wood carving": "हिमाचली काष्ठ नक्काशी",
   "Himroo weaving": "हिमरू बुनाई",
-  "Hindi is available for the homepage, Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh and navigation.": "हिन्दी अभी मुखपृष्ठ, बिहार, जम्मू और कश्मीर, पश्चिम बंगाल, ओडिशा, झारखंड, उत्तर प्रदेश, उत्तराखंड, हिमाचल प्रदेश, मध्य प्रदेश के पृष्ठों तथा मेनू में उपलब्ध है।",
+  "Hindi is available for the homepage, Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh and navigation.": "हिन्दी अभी मुखपृष्ठ, बिहार, जम्मू और कश्मीर, पश्चिम बंगाल, ओडिशा, झारखंड, उत्तर प्रदेश, उत्तराखंड, हिमाचल प्रदेश, मध्य प्रदेश, छत्तीसगढ़ के पृष्ठों तथा मेनू में उपलब्ध है।",
   "Hmaram weaving": "ह्मारम बुनाई",
   "Home": "मुखपृष्ठ",
   "Hoshiarpur wood inlay": "होशियारपुर काष्ठ जड़ाई",
