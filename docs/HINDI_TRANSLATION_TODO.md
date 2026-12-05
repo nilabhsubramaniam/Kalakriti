@@ -4,11 +4,11 @@ Updated 2026-12-05. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **187 / 564**.
+- Content pages completed: **203 / 564**.
 - General pages: **1 / 6**.
-- State pages: **186 / 558**, across **36** current registry regions.
+- State pages: **202 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **187 / 565**.
+- Total page tasks including the fallback: **203 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -48,7 +48,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Delhi | 1 | 6 | 6 | 3 | 16 | 0 |
 | Goa | 1 | 6 | 6 | 3 | 16 | 0 |
 | Gujarat | 1 | 6 | 6 | 3 | 16 | 0 |
-| Haryana | 1 | 6 | 6 | 3 | 16 | 0 |
+| Haryana | 1 | 6 | 6 | 3 | 16 | 16 |
 | Himachal Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Jammu & Kashmir | 1 | 6 | 6 | 3 | 16 | 16 |
 | Jharkhand | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh and Punjab batches are now checked. Next in the original regional rollout order: Haryana. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab and Haryana batches are now checked. Next in the original regional rollout order: Delhi. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -434,31 +434,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/haryana`
+- [x] `/state/haryana`
 
 **crafts**
 
-- [ ] `/state/haryana/crafts/brass`
-- [ ] `/state/haryana/crafts/durrie`
-- [ ] `/state/haryana/crafts/embroidery`
-- [ ] `/state/haryana/crafts/mudha`
-- [ ] `/state/haryana/crafts/peedha`
-- [ ] `/state/haryana/crafts/pottery`
+- [x] `/state/haryana/crafts/brass`
+- [x] `/state/haryana/crafts/durrie`
+- [x] `/state/haryana/crafts/embroidery`
+- [x] `/state/haryana/crafts/mudha`
+- [x] `/state/haryana/crafts/peedha`
+- [x] `/state/haryana/crafts/pottery`
 
 **products**
 
-- [ ] `/state/haryana/products/jhajjar-rosette-surahi`
-- [ ] `/state/haryana/products/ochre-embroidered-stole`
-- [ ] `/state/haryana/products/panipat-geometric-durrie`
-- [ ] `/state/haryana/products/rewari-hammered-bowl`
-- [ ] `/state/haryana/products/sarkanda-reed-mudha`
-- [ ] `/state/haryana/products/sonipat-diamond-peedha`
+- [x] `/state/haryana/products/jhajjar-rosette-surahi`
+- [x] `/state/haryana/products/ochre-embroidered-stole`
+- [x] `/state/haryana/products/panipat-geometric-durrie`
+- [x] `/state/haryana/products/rewari-hammered-bowl`
+- [x] `/state/haryana/products/sarkanda-reed-mudha`
+- [x] `/state/haryana/products/sonipat-diamond-peedha`
 
 **journal**
 
-- [ ] `/state/haryana/journal/follow-the-flat-weave`
-- [ ] `/state/haryana/journal/the-curve-of-a-surahi`
-- [ ] `/state/haryana/journal/two-ways-to-make-a-seat`
+- [x] `/state/haryana/journal/follow-the-flat-weave`
+- [x] `/state/haryana/journal/the-curve-of-a-surahi`
+- [x] `/state/haryana/journal/two-ways-to-make-a-seat`
 
 ### Himachal Pradesh — 16 pages
 
@@ -1170,6 +1170,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Chhattisgarh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Bastar identity and regional source descriptions remain.
 
 - Punjab full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The original Punjabi identity remains, with a Hindi explanation.
+
+- Haryana full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Haryana identity remains; mudha and peedha retain their separate source descriptions.
 
 ## Definition of done
 

@@ -84,3 +84,5 @@ The completed Madhya Pradesh Hindi batch opts into existing language controls an
 The completed Chhattisgarh Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Chhattisgarh; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Punjab Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Punjab; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Haryana Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Haryana; menu destinations, native farewell and regional footer artwork remain unchanged.
