@@ -10,6 +10,7 @@ import {
 import { useRegionStore, tourLength } from '@/lib/store/useRegionStore';
 import { slugForState } from '@/lib/states/slugs';
 import Link from 'next/link';
+import { useExploreLanguage } from '@/components/language/useExploreLanguage';
 import { Motif, Chakra, Trishul, BorderPatti } from '@/components/ornament/Motifs';
 
 const LABEL_ABBR: Record<string, string> = {
@@ -140,6 +141,12 @@ export default function IndiaMap({ embedded = false, managed = false, onPreview 
   const selectFromTour = useRegionStore(s => s.selectFromTour);
   const setTour        = useRegionStore(s => s.setTour);
   const stopTour       = useRegionStore(s => s.stopTour);
+
+  const { language, t } = useExploreLanguage();
+  const languageRef = useRef({ language, t });
+  languageRef.current = { language, t };
+  const relabelRef = useRef<(() => void) | null>(null);
+  useEffect(() => { relabelRef.current?.(); }, [language]);
 
   const [hoverState, setHoverState] = useState<string | null>(null);
   const [loading,    setLoading]    = useState(true);
@@ -491,7 +498,7 @@ export default function IndiaMap({ embedded = false, managed = false, onPreview 
         .style('transition', 'fill 0.45s ease, stroke 0.45s ease')
         .attr('tabindex', 0)
         .attr('role', 'button')
-        .attr('aria-label', d => `Explore ${displayName(sName(d))}`)
+        .attr('aria-label', d => languageRef.current.t('Explore {region}', { region: languageRef.current.t(displayName(sName(d))) }))
         .attr('aria-pressed', d => isSelected(sName(d)))
         .on('keydown', (ev: KeyboardEvent, d) => {
           if (ev.key === 'Enter' || ev.key === ' ') {
@@ -537,7 +544,15 @@ export default function IndiaMap({ embedded = false, managed = false, onPreview 
         .attr('letter-spacing', '0.3')
         .style('font-family', 'var(--font-sans-stack)')
         .style('transition', 'fill 0.45s ease')
-        .text((d: any) => LABEL_ABBR[sName(d)] ?? sName(d));
+        .text((d: any) => languageRef.current.language === 'hi' ? languageRef.current.t(displayName(sName(d))) : LABEL_ABBR[sName(d)] ?? sName(d));
+
+      // Update existing SVG nodes; language changes must not reset d3's camera or handlers.
+      relabelRef.current = () => {
+        paths.attr('aria-label', d => languageRef.current.t('Explore {region}', { region: languageRef.current.t(displayName(sName(d))) }));
+        labels.text((d: any) => languageRef.current.language === 'hi' ? languageRef.current.t(displayName(sName(d))) : LABEL_ABBR[sName(d)] ?? sName(d))
+          .style('font-family', languageRef.current.language === 'hi' ? 'var(--font-deva-stack)' : 'var(--font-sans-stack)');
+      };
+      relabelRef.current();
 
       /* Ring radius for an island cluster, in projected pixels. */
       const rippleRadius = (geom: any) => Math.max(3.5, Math.sqrt(path.area(geom)) * 1.5);
@@ -899,6 +914,7 @@ export default function IndiaMap({ embedded = false, managed = false, onPreview 
       zoomRef.current.hideTrain();
       zoomRef.current = { toIndia: () => {}, toState: () => {}, runLeg: () => {}, hideTrain: () => {} };
       restyleRef.current = null;
+      relabelRef.current = null;
       removeResize();
       stopTransitions();
     };
@@ -1056,11 +1072,11 @@ export default function IndiaMap({ embedded = false, managed = false, onPreview 
         strokeWidth={1.1}
       />
 
-      {failed && <div className="kk-map-error" role="alert"><p>The map couldn’t load. You can still explore every region from the header.</p><button className="kk-home-button" type="button" onClick={() => setAttempt(v => v + 1)}>Try again</button></div>}
+      {failed && <div className="kk-map-error" role="alert"><p>{t('The map couldn’t load. You can still explore every region from the header.')}</p><button className="kk-home-button" type="button" onClick={() => setAttempt(v => v + 1)}>{t('Try again')}</button></div>}
       {loading && (
         <div style={{ position: 'absolute', inset: 0, display: 'flex', alignItems: 'center', justifyContent: 'center', zIndex: 3, pointerEvents: 'none' }}>
           <span className="kk-label" style={{ color: 'var(--kk-accent)', animation: 'pulse-glow 1.4s ease-in-out infinite' }}>
-            प्रतीक्षा · Loading
+            {t('प्रतीक्षा · Loading')}
           </span>
         </div>
       )}
@@ -1087,7 +1103,7 @@ export default function IndiaMap({ embedded = false, managed = false, onPreview 
         ref={svgRef}
         className="kk-map"
         role="group"
-        aria-label="Map of India — select a state to see its craft traditions"
+        aria-label={t('Map of India — select a state to see its craft traditions')}
         style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', zIndex: 1 }}
       />
 
@@ -1118,8 +1134,8 @@ export default function IndiaMap({ embedded = false, managed = false, onPreview 
       {/* Hover readout */}
       {hoverState && !activeState && hoverTheme && (
         <div className="kk-hoverlabel">
-          <span className="kk-hoverlabel-name">{hoverName}</span>
-          <span className="kk-hoverlabel-art">{hoverTheme.art}</span>
+          <span className="kk-hoverlabel-name">{t(hoverName ?? '')}</span>
+          <span className="kk-hoverlabel-art">{t(hoverTheme.art)}</span>
         </div>
       )}
 

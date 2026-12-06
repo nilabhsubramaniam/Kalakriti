@@ -116,7 +116,7 @@ export default function TopNav() {
   return (
     <nav lang={language} className="nav" aria-label={t("Main navigation")} style={routeState ? stateThemeVars(routeState) : undefined}>
       <Link href="/" className="nav-logo" aria-label={t("Kalakriti — home")} onClick={() => { choose(null); setHash(''); }}>
-        {(pathname === '/' || isHindiRegionPath(pathname)) && language === 'hi' ? <HindiBrand /> : <>
+        {(pathname === '/' || pathname === '/explore' || isHindiRegionPath(pathname)) && language === 'hi' ? <HindiBrand /> : <>
         <Image className="nav-brand-lockup" src="/brand/kalakriti-logo.webp" alt={t("Kalakriti — Craft, Culture, Community")} width={2149} height={732} priority sizes="(min-width: 1200px) 236px, 195px" />
         <span className="nav-brand-compact" aria-hidden="true"><Image src="/brand/kalakriti-emblem.webp" alt="" width={1254} height={1254} sizes="44px" /><span>{t("Kalakriti")}</span></span>
         </>}

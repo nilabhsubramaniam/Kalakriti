@@ -87,3 +87,5 @@ The completed Mizoram Hindi batch opts into existing language controls and Hindi
 The completed Tripura Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Tripura; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Sikkim Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Sikkim; menu destinations, native farewell and regional footer artwork remain unchanged. All 36 regional entries now support Hindi page bodies; remaining general pages are tracked separately.
+
+The completed Explore India Hindi batch adds `/explore` to the existing Hindi-brand scope and selector availability note. Original menu destinations, regional footer artwork and native farewell remain unchanged.

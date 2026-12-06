@@ -5109,3 +5109,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Sikkim Hindi copy — preserve regional artwork and theme slots. */
 .kk-sk-journal[lang='hi'], .kk-sk-journal[lang='hi'] .kk-rj-native { font-family: var(--font-deva-stack); }
 .kk-sk-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Explore India Hindi copy — retain map geometry and regional colour slots. */
+.kk-explore-page[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-explore-page[lang='hi'] :is(h1,h2), .kk-explore-page[lang='hi'] .kk-select-trigger { font-family: var(--font-deva-stack); line-height: 1.45; }

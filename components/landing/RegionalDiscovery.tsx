@@ -11,6 +11,7 @@ import { stateThemeVars } from '@/lib/states/theme';
 import { useRegionStore } from '@/lib/store/useRegionStore';
 import { useCulturalShowcase } from '@/lib/store/useCulturalShowcase';
 import { type IndiaScene } from '@/lib/three/types';
+import { useExploreLanguage } from '@/components/language/useExploreLanguage';
 import { Motif } from '@/components/ornament/Motifs';
 import SelectField from '@/components/shared/SelectField';
 import RegionPreview from '@/components/landing/RegionPreview';
@@ -18,12 +19,17 @@ import RegionPreview from '@/components/landing/RegionPreview';
 const MapThreeView = dynamic(() => import('@/components/landing/MapThreeView'), { ssr: false });
 const IndiaMap = dynamic(() => import('@/components/landing/IndiaMap'), {
   ssr: false,
-  loading: () => <p className="kk-relief-loading" role="status">Opening the cultural map…</p>,
+  loading: CulturalMapLoading,
 });
+function CulturalMapLoading() {
+  const { t } = useExploreLanguage();
+  return <p className="kk-relief-loading" role="status">{t('Opening the cultural map…')}</p>;
+}
 const quickStates = ['Bihar', 'Rajasthan', 'West Bengal', 'Kerala'];
 
 /** Both renderers share one selection, one theme preview and one tour clock. */
 export default function RegionalDiscovery() {
+  const { language, t } = useExploreLanguage();
   const selected = useRegionStore(s => s.selected);
   const select = useRegionStore(s => s.select);
   const [hovered, setHovered] = useState<string | null>(null);
@@ -110,43 +116,43 @@ export default function RegionalDiscovery() {
     showcase.stop(); setHovered(null); setReady(false); setFailure(false); setMode(next);
   };
 
-  return <section ref={section} className="kk-discovery-hero kk-explore-page" id="heritage" aria-labelledby="heritage-title" style={stateThemeVars(region)} data-map-mode={mode}>
+  return <section ref={section} className="kk-discovery-hero kk-explore-page" lang={language} id="heritage" aria-labelledby="heritage-title" style={stateThemeVars(region)} data-map-mode={mode}>
     <header className="kk-discovery-intro">
-      <div><Link className="kk-explore-back" href="/"><ArrowLeft className="kk-ui-icon" size={16} aria-hidden="true" /> Back to Kalakriti</Link><p className="kk-home-eyebrow">Explore India · One region at a time</p><h1 id="heritage-title">An atlas of <em>living traditions.</em></h1></div>
-      <p>Follow the map to the people,<br />materials and traditions behind the craft.</p>
+      <div><Link className="kk-explore-back" href="/"><ArrowLeft className="kk-ui-icon" size={16} aria-hidden="true" />{t("Back to Kalakriti")}</Link><p className="kk-home-eyebrow">{t("Explore India · One region at a time")}</p><h1 id="heritage-title">{t("An atlas of")}{' '}<em>{t("living traditions.")}</em></h1></div>
+      <p>{t("Follow the map to the people,")}<br />{t("materials and traditions behind the craft.")}</p>
     </header>
     <div className="kk-discovery-workspace">
       <div className="kk-discovery-controls">
-        <div className="kk-region-picker"><label htmlFor="map-region">Choose a state</label><SelectField aria-label="Choose a state" id="map-region" value={selected ?? ''} onChange={e => e.target.value ? choose(e.target.value) : reset()}><option value="">All of India</option>{REGIONS.map(group => <optgroup key={group.label} label={group.label}>{group.states.map(state => <option key={state} value={state}>{displayName(state)}</option>)}</optgroup>)}</SelectField></div>
+        <div className="kk-region-picker"><label htmlFor="map-region">{t("Choose a state")}</label><SelectField aria-label={t("Choose a state")} id="map-region" value={selected ?? ''} onChange={e => e.target.value ? choose(e.target.value) : reset()}><option value="">{t("All of India")}</option>{REGIONS.map(group => <optgroup key={group.label} label={t(group.label)}>{group.states.map(state => <option key={state} value={state}>{t(displayName(state))}</option>)}</optgroup>)}</SelectField></div>
         <div className="kk-showcase" data-showcase-control>
-          <button type="button" className="kk-showcase-step" aria-label="Previous showcase state" onClick={() => showcase.step(-1)}><ChevronLeft className="kk-ui-icon" size={16} aria-hidden="true" /></button>
-          <button type="button" className="kk-showcase-play" onClick={showcase.toggle} aria-pressed={showcase.running}>{showcase.running ? <Pause className="kk-ui-icon" size={16} aria-hidden="true" /> : <Play className="kk-ui-icon" size={16} aria-hidden="true" />}{showcase.running ? 'Pause showcase' : 'Cultural showcase'}</button>
-          <button type="button" className="kk-showcase-step" aria-label="Next showcase state" onClick={() => showcase.step(1)}><ChevronRight className="kk-ui-icon" size={16} aria-hidden="true" /></button>
-          <span className="kk-showcase-progress" aria-label="Showcase progress">{Math.max(showcase.index + 1, 1)} / {TOUR_ORDER.length}</span>
+          <button type="button" className="kk-showcase-step" aria-label={t("Previous showcase state")} onClick={() => showcase.step(-1)}><ChevronLeft className="kk-ui-icon" size={16} aria-hidden="true" /></button>
+          <button type="button" className="kk-showcase-play" onClick={showcase.toggle} aria-pressed={showcase.running}>{showcase.running ? <Pause className="kk-ui-icon" size={16} aria-hidden="true" /> : <Play className="kk-ui-icon" size={16} aria-hidden="true" />}{showcase.running ? t('Pause showcase') : t('Cultural showcase')}</button>
+          <button type="button" className="kk-showcase-step" aria-label={t("Next showcase state")} onClick={() => showcase.step(1)}><ChevronRight className="kk-ui-icon" size={16} aria-hidden="true" /></button>
+          <span className="kk-showcase-progress" aria-label={t("Showcase progress")}>{Math.max(showcase.index + 1, 1)} / {TOUR_ORDER.length}</span>
         </div>
       </div>
       <div className="kk-discovery-body">
-        <div className="kk-discovery-map" aria-label="Interactive regional discovery">
-          <div className="kk-map-topline"><span><span className="kk-map-live-dot" />{hovered ? 'Previewing' : selected ? 'Exploring' : 'Our first chapter'} <strong>{displayName(region)}</strong></span><button type="button" onClick={reset} aria-label="Reset to all of India"><RotateCcw className="kk-ui-icon" size={16} aria-hidden="true" /> <span>All India</span></button></div>
+        <div className="kk-discovery-map" aria-label={t("Interactive regional discovery")}>
+          <div className="kk-map-topline"><span><span className="kk-map-live-dot" />{hovered ? t('Previewing') : selected ? t('Exploring') : t('Our first chapter')} <strong>{t(displayName(region))}</strong></span><button type="button" onClick={reset} aria-label={t("Reset to all of India")}><RotateCcw className="kk-ui-icon" size={16} aria-hidden="true" /> <span>{t("All India")}</span></button></div>
           <div className="kk-relief-stage">
             {mode === '3d' && <>
               {/* eslint-disable-next-line @next/next/no-img-element */}
               {!ready && <img className="kk-relief-poster" src="/maps/india-poster.svg" width="720" height="740" alt="" aria-hidden="true" />}
               {activated && <MapThreeView preview={region} selected={selected} touring={showcase.running} onHover={preview} onSelect={choose} onFailure={fallback} onController={controller} onReady={onReady} motif={motif} />}
-              {!ready && <p className="kk-relief-loading" role="status">Preparing your journey…</p>}
-              <div className="kk-relief-zoom" aria-label="3D map zoom"><button type="button" onClick={() => scene.current?.zoom(1)} disabled={!ready} aria-label="Zoom in"><Plus className="kk-ui-icon" size={16} aria-hidden="true" /></button><button type="button" onClick={() => scene.current?.zoom(-1)} disabled={!ready} aria-label="Zoom out"><Minus className="kk-ui-icon" size={16} aria-hidden="true" /></button></div>
-              <span className="kk-relief-hint">Hover to discover · Tap or click to select<br /><small>Drag gently to change your view</small></span>
+              {!ready && <p className="kk-relief-loading" role="status">{t("Preparing your journey…")}</p>}
+              <div className="kk-relief-zoom" aria-label={t("3D map zoom")}><button type="button" onClick={() => scene.current?.zoom(1)} disabled={!ready} aria-label={t("Zoom in")}><Plus className="kk-ui-icon" size={16} aria-hidden="true" /></button><button type="button" onClick={() => scene.current?.zoom(-1)} disabled={!ready} aria-label={t("Zoom out")}><Minus className="kk-ui-icon" size={16} aria-hidden="true" /></button></div>
+              <span className="kk-relief-hint">{t("Hover to discover · Tap or click to select")}<br /><small>{t("Drag gently to change your view")}</small></span>
             </>}
             {mode === '2d' && <IndiaMap embedded managed onPreview={preview} />}
           </div>
-          <div className="kk-map-bottomline"><p><span /> State colours follow their regional craft palettes</p><div className="kk-map-modes" aria-label="Map display"><button type="button" aria-pressed={mode === '3d'} onClick={() => changeMode('3d')}>3D map</button><button type="button" aria-pressed={mode === '2d'} onClick={() => changeMode('2d')}>2D map</button></div></div>
-          <div className="kk-quick-regions" aria-label="Featured regions">{quickStates.map(state => <button key={state} type="button" onClick={() => choose(state)} aria-pressed={selected === state}>{displayName(state)}</button>)}</div>
-          {failure && <p className="kk-map-fallback" role="status">The 3D view isn’t available right now. The interactive 2D map and region selector remain available.</p>}
+          <div className="kk-map-bottomline"><p><span />{t("State colours follow their regional craft palettes")}</p><div className="kk-map-modes" aria-label={t("Map display")}><button type="button" aria-pressed={mode === '3d'} onClick={() => changeMode('3d')}>{t("3D map")}</button><button type="button" aria-pressed={mode === '2d'} onClick={() => changeMode('2d')}>{t("2D map")}</button></div></div>
+          <div className="kk-quick-regions" aria-label={t("Featured regions")}>{quickStates.map(state => <button key={state} type="button" onClick={() => choose(state)} aria-pressed={selected === state}>{t(displayName(state))}</button>)}</div>
+          {failure && <p className="kk-map-fallback" role="status">{t("The 3D view isn’t available right now. The interactive 2D map and region selector remain available.")}</p>}
         </div>
         <div ref={previewCard} className="kk-discovery-preview" onPointerEnter={keepPreview} onPointerLeave={() => preview(null)} onFocusCapture={keepPreview} onBlur={event => { if (!event.currentTarget.contains(event.relatedTarget)) preview(null); }}><RegionPreview region={region} previewing={Boolean(hovered && hovered !== selected)} touring={showcase.running} onSelect={() => choose(region)} /></div>
       </div>
-      <p className="kk-sr-only" role="status" aria-live="polite">{selected ? `${displayName(selected)} selected. Explore its traditions in the state preview.` : 'All of India. Bihar is our featured first chapter.'}</p>
-      <div className="kk-discovery-caption"><span><Motif name={theme.motif} size={19} />{theme.script.roman} <span aria-hidden="true">·</span> {theme.script.meaning}</span><Link href={`/state/${slugForState(region)}`}>The stories of {displayName(region)} <BookOpen className="kk-ui-icon" size={16} aria-hidden="true" /></Link></div>
+      <p className="kk-sr-only" role="status" aria-live="polite">{selected ? t('{region} selected. Explore its traditions in the state preview.', { region: t(displayName(selected)) }) : t('All of India. Bihar is our featured first chapter.')}</p>
+      <div className="kk-discovery-caption"><span><Motif name={theme.motif} size={19} />{t(theme.script.roman)} <span aria-hidden="true">·</span> {t(theme.script.meaning)}</span><Link href={`/state/${slugForState(region)}`}>{t('The stories of {region}', { region: t(displayName(region)) })} <BookOpen className="kk-ui-icon" size={16} aria-hidden="true" /></Link></div>
     </div>
   </section>;
 }

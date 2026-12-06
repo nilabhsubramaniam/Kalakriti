@@ -22,7 +22,7 @@ function collect(children: ReactNode, group?: string, disabled = false): Omit<Op
 
 /** Shared heritage picker; the native control remains the form/value and SSR fallback. */
 export default function SelectField({ children, ...props }: ComponentPropsWithoutRef<'select'>) {
-  const { t, enabled: translated, language } = useRegionalLanguage();
+  const { t, enabled: translated, language } = useRegionalLanguage(true);
   const uid = useId();
   const native = useRef<HTMLSelectElement>(null);
   const trigger = useRef<HTMLButtonElement>(null);

@@ -30,10 +30,10 @@ export function useLanguage() {
   } };
 }
 
-/** Detail controls opt into Hindi only within published regional batches. */
-export function useRegionalLanguage() {
+/** Detail controls use published regional scope; the picker can also opt into Explore. */
+export function useRegionalLanguage(includeExplore = false) {
   const context = useLanguage();
-  const enabled = isHindiRegionPath(context.path);
+  const enabled = isHindiRegionPath(context.path) || (includeExplore && context.path === '/explore');
   return { ...context, enabled, t: (source: string, values?: Record<string, string | number>) => {
     if (enabled) return context.t(source, values);
     let text = source;

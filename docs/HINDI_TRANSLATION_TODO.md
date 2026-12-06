@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **559 / 564**.
-- General pages: **1 / 6**.
+- Content pages completed: **560 / 564**.
+- General pages: **2 / 6**.
 - State pages: **558 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **559 / 565**.
+- Total page tasks including the fallback: **560 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -27,7 +27,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 - [x] `/`
 - [ ] `/cart`
 - [ ] `/crafts`
-- [ ] `/explore`
+- [x] `/explore`
 - [ ] `/login`
 - [ ] `/signup`
 - [ ] 404 fallback — `app/not-found.tsx` (unknown URLs; not a new `/404` route).
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura and Sikkim batches are now checked. All 36 regional batches are complete. Next: the general craft directory (`/crafts`), followed by the remaining general pages and 404 fallback. Their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura and Sikkim batches are now checked. All 36 regional batches are complete. Explore India (`/explore`) is also complete. Next: the general craft directory (`/crafts`), followed by the remaining general pages and 404 fallback. Their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -1220,6 +1220,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Tripura full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; Risa/Rignai cultural contexts, material distinctions and artwork remain.
 
 - Sikkim full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; named-tradition limits, material distinctions and artwork remain.
+
+- Explore India: complete in-place Hindi interface, all 36 regional previews, state names/groups, craft highlights, captions, image alternatives, D3 labels and accessibility text. 3D/D3 state, selection and original URLs are retained. Responsive and fallback checks are recorded in `docs/audit/EXPLORE_ATLAS.md`.
 
 ## Definition of done
 

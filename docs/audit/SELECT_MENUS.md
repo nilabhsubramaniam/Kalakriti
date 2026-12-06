@@ -18,3 +18,7 @@ Arrow keys, Home/End, Enter/Space, type-ahead, Escape and Tab are supported. The
 ## Validation
 
 TypeScript, strict ESLint and an isolated production build pass. Browser checks cover Explore, account country codes and product shopping regions at 320, 390, 768, 1024 and 1440px, plus filtering and propagation of selections to the underlying controls. Native OS select popups are intentionally replaced only for hydrated single-select controls; multiple/size-based selects retain native rendering.
+
+## Explore Hindi interface — 2026-12-06
+
+The Explore state picker now passes translated state/group labels while retaining original option values. `SelectField` opts its existing portal interface into Hindi on `/explore` through the optional Explore scope of `useRegionalLanguage`; other consumers retain their previous scope. Search instructions, empty results and accessible labels translate without changing the selected region. No menu styling or dependencies changed.
