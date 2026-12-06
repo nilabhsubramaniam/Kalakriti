@@ -45,3 +45,5 @@ The completed Delhi Hindi batch opts into existing language controls and Hindi b
 The completed Chandigarh Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Chandigarh; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Kerala Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Kerala; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Karnataka Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Karnataka; menu destinations, native farewell and regional footer artwork remain unchanged.

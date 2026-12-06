@@ -5025,3 +5025,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Kerala Hindi copy — retain Kasavu artwork and regional theme slots. */
 .kk-kl-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-kl-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Karnataka Hindi copy — retain regional artwork and theme slots. */
+.kk-ka-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-ka-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

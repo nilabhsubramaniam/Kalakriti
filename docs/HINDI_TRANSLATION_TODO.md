@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **247 / 564**.
+- Content pages completed: **263 / 564**.
 - General pages: **1 / 6**.
-- State pages: **246 / 558**, across **36** current registry regions.
+- State pages: **262 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **247 / 565**.
+- Total page tasks including the fallback: **263 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -52,7 +52,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Himachal Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Jammu & Kashmir | 1 | 6 | 6 | 3 | 16 | 16 |
 | Jharkhand | 1 | 6 | 6 | 3 | 16 | 16 |
-| Karnataka | 1 | 6 | 6 | 3 | 16 | 0 |
+| Karnataka | 1 | 6 | 6 | 3 | 16 | 16 |
 | Kerala | 1 | 6 | 6 | 3 | 16 | 16 |
 | Lakshadweep | 1 | 3 | 6 | 3 | 13 | 0 |
 | Madhya Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh and Kerala batches are now checked. Next in the original regional rollout order: Karnataka. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala and Karnataka batches are now checked. Next in the original regional rollout order: Tamil Nadu. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -554,31 +554,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/karnataka`
+- [x] `/state/karnataka`
 
 **crafts**
 
-- [ ] `/state/karnataka/crafts/bidri`
-- [ ] `/state/karnataka/crafts/ilkal`
-- [ ] `/state/karnataka/crafts/kasuti`
-- [ ] `/state/karnataka/crafts/lacquer`
-- [ ] `/state/karnataka/crafts/lambani`
-- [ ] `/state/karnataka/crafts/silk`
+- [x] `/state/karnataka/crafts/bidri`
+- [x] `/state/karnataka/crafts/ilkal`
+- [x] `/state/karnataka/crafts/kasuti`
+- [x] `/state/karnataka/crafts/lacquer`
+- [x] `/state/karnataka/crafts/lambani`
+- [x] `/state/karnataka/crafts/silk`
 
 **products**
 
-- [ ] `/state/karnataka/products/crimson-patchwork-pouch`
-- [ ] `/state/karnataka/products/floral-inlay-black-vase`
-- [ ] `/state/karnataka/products/indigo-counted-stitch-stole`
-- [ ] `/state/karnataka/products/lacquered-wooden-bird-pair`
-- [ ] `/state/karnataka/products/plum-woven-border-sari`
-- [ ] `/state/karnataka/products/teal-check-ilkal-sari`
+- [x] `/state/karnataka/products/crimson-patchwork-pouch`
+- [x] `/state/karnataka/products/floral-inlay-black-vase`
+- [x] `/state/karnataka/products/indigo-counted-stitch-stole`
+- [x] `/state/karnataka/products/lacquered-wooden-bird-pair`
+- [x] `/state/karnataka/products/plum-woven-border-sari`
+- [x] `/state/karnataka/products/teal-check-ilkal-sari`
 
 **journal**
 
-- [ ] `/state/karnataka/journal/a-pale-line-in-a-dark-ground`
-- [ ] `/state/karnataka/journal/two-ways-to-work-a-textile`
-- [ ] `/state/karnataka/journal/where-the-cloth-changes`
+- [x] `/state/karnataka/journal/a-pale-line-in-a-dark-ground`
+- [x] `/state/karnataka/journal/two-ways-to-work-a-textile`
+- [x] `/state/karnataka/journal/where-the-cloth-changes`
 
 ### Kerala — 16 pages
 
@@ -1178,6 +1178,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Chandigarh full batch: all 12 routes complete (1 overview, 4 collections, 4 products, 3 articles); 84 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Punjabi identity, four-collection layout and original image sizes remain.
 
 - Kerala full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Malayalam identity, Kasavu artwork and native-script font rule remain.
+
+- Karnataka full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Kannada identity, regional artwork and distinct Kasuti/Lambani descriptions remain.
 
 ## Definition of done
 
