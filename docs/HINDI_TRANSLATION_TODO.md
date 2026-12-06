@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **436 / 564**.
+- Content pages completed: **452 / 564**.
 - General pages: **1 / 6**.
-- State pages: **435 / 558**, across **36** current registry regions.
+- State pages: **451 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **436 / 565**.
+- Total page tasks including the fallback: **452 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -40,7 +40,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Andaman & Nicobar | 1 | 6 | 6 | 3 | 16 | 16 |
 | Andhra Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Arunachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
-| Assam | 1 | 6 | 6 | 3 | 16 | 0 |
+| Assam | 1 | 6 | 6 | 3 | 16 | 16 |
 | Chandigarh | 1 | 4 | 4 | 3 | 12 | 12 |
 | Chhattisgarh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Dadra & Nagar Haveli | 1 | 2 | 3 | 3 | 9 | 9 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli and Daman & Diu batches are now checked. Next in the original regional rollout order: Assam. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu and Assam batches are now checked. Next in the original regional rollout order: Meghalaya. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -214,31 +214,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/assam`
+- [x] `/state/assam`
 
 **crafts**
 
-- [ ] `/state/assam/crafts/bamboo`
-- [ ] `/state/assam/crafts/eri`
-- [ ] `/state/assam/crafts/gamosa`
-- [ ] `/state/assam/crafts/metal`
-- [ ] `/state/assam/crafts/muga`
-- [ ] `/state/assam/crafts/sitalpati`
+- [x] `/state/assam/crafts/bamboo`
+- [x] `/state/assam/crafts/eri`
+- [x] `/state/assam/crafts/gamosa`
+- [x] `/state/assam/crafts/metal`
+- [x] `/state/assam/crafts/muga`
+- [x] `/state/assam/crafts/sitalpati`
 
 **products**
 
-- [ ] `/state/assam/products/broad-rim-decorative-metal-bowl`
-- [ ] `/state/assam/products/fine-weave-green-edge-mat`
-- [ ] `/state/assam/products/golden-border-woven-textile`
-- [ ] `/state/assam/products/ivory-textured-woven-stole`
-- [ ] `/state/assam/products/oval-bound-rim-storage-basket`
-- [ ] `/state/assam/products/red-border-woven-gamosa`
+- [x] `/state/assam/products/broad-rim-decorative-metal-bowl`
+- [x] `/state/assam/products/fine-weave-green-edge-mat`
+- [x] `/state/assam/products/golden-border-woven-textile`
+- [x] `/state/assam/products/ivory-textured-woven-stole`
+- [x] `/state/assam/products/oval-bound-rim-storage-basket`
+- [x] `/state/assam/products/red-border-woven-gamosa`
 
 **journal**
 
-- [ ] `/state/assam/journal/a-form-worked-in-metal`
-- [ ] `/state/assam/journal/the-red-border-and-the-white-field`
-- [ ] `/state/assam/journal/two-yarns-two-surfaces`
+- [x] `/state/assam/journal/a-form-worked-in-metal`
+- [x] `/state/assam/journal/the-red-border-and-the-white-field`
+- [x] `/state/assam/journal/two-yarns-two-surfaces`
 
 ### Chandigarh — 12 pages
 
@@ -1204,6 +1204,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Dadra & Nagar Haveli full batch: all 9 routes complete (1 overview, 2 collections, 3 products, 3 articles); 63 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Native identity, artwork, canonical identifiers and Daman & Diu companion links remain.
 
 - Daman & Diu full batch: all 7 routes complete (1 overview, 1 collection, 3 products, 2 articles); 49 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Gujarati identity, artwork, weave-specific labels and Dadra & Nagar Haveli companion links remain.
+
+- Assam full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Assamese identity, artwork, source craft contexts and attribution limits remain.
 
 ## Definition of done
 

@@ -71,3 +71,5 @@ The completed Goa Hindi batch opts into existing language controls and Hindi bra
 The completed Dadra & Nagar Haveli Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes the region; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Daman & Diu Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes the region; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Assam Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Assam; menu destinations, native farewell and regional footer artwork remain unchanged.
