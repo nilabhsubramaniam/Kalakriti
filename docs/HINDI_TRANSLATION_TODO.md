@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **327 / 564**.
+- Content pages completed: **343 / 564**.
 - General pages: **1 / 6**.
-- State pages: **326 / 558**, across **36** current registry regions.
+- State pages: **342 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **327 / 565**.
+- Total page tasks including the fallback: **343 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -37,7 +37,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | State / region | Overview | Crafts | Products / paintings | Journal | Total | Done |
 |---|---:|---:|---:|---:|---:|---:|
 | Bihar | 1 | 9 | 12 | 4 | 26 | 26 |
-| Andaman & Nicobar | 1 | 6 | 6 | 3 | 16 | 0 |
+| Andaman & Nicobar | 1 | 6 | 6 | 3 | 16 | 16 |
 | Andhra Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Arunachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
 | Assam | 1 | 6 | 6 | 3 | 16 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana and Puducherry batches are now checked. Next in the original regional rollout order: Andaman & Nicobar, then Lakshadweep. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry and Andaman & Nicobar batches are now checked. Next in the original regional rollout order: Lakshadweep. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -124,31 +124,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/andaman-and-nicobar`
+- [x] `/state/andaman-and-nicobar`
 
 **crafts**
 
-- [ ] `/state/andaman-and-nicobar/crafts/bamboo`
-- [ ] `/state/andaman-and-nicobar/crafts/cane`
-- [ ] `/state/andaman-and-nicobar/crafts/coconut`
-- [ ] `/state/andaman-and-nicobar/crafts/coir`
-- [ ] `/state/andaman-and-nicobar/crafts/stitch`
-- [ ] `/state/andaman-and-nicobar/crafts/wood`
+- [x] `/state/andaman-and-nicobar/crafts/bamboo`
+- [x] `/state/andaman-and-nicobar/crafts/cane`
+- [x] `/state/andaman-and-nicobar/crafts/coconut`
+- [x] `/state/andaman-and-nicobar/crafts/coir`
+- [x] `/state/andaman-and-nicobar/crafts/stitch`
+- [x] `/state/andaman-and-nicobar/crafts/wood`
 
 **products**
 
-- [ ] `/state/andaman-and-nicobar/products/bound-rim-cane-basket`
-- [ ] `/state/andaman-and-nicobar/products/carved-woodland-bird`
-- [ ] `/state/andaman-and-nicobar/products/green-edge-bamboo-runner`
-- [ ] `/state/andaman-and-nicobar/products/island-coconut-trinket-box`
-- [ ] `/state/andaman-and-nicobar/products/leaf-embroidered-cushion-cover`
-- [ ] `/state/andaman-and-nicobar/products/oval-island-coir-mat`
+- [x] `/state/andaman-and-nicobar/products/bound-rim-cane-basket`
+- [x] `/state/andaman-and-nicobar/products/carved-woodland-bird`
+- [x] `/state/andaman-and-nicobar/products/green-edge-bamboo-runner`
+- [x] `/state/andaman-and-nicobar/products/island-coconut-trinket-box`
+- [x] `/state/andaman-and-nicobar/products/leaf-embroidered-cushion-cover`
+- [x] `/state/andaman-and-nicobar/products/oval-island-coir-mat`
 
 **journal**
 
-- [ ] `/state/andaman-and-nicobar/journal/a-curve-already-in-the-material`
-- [ ] `/state/andaman-and-nicobar/journal/reading-wood-through-its-grain`
-- [ ] `/state/andaman-and-nicobar/journal/two-ways-of-weaving-a-surface`
+- [x] `/state/andaman-and-nicobar/journal/a-curve-already-in-the-material`
+- [x] `/state/andaman-and-nicobar/journal/reading-wood-through-its-grain`
+- [x] `/state/andaman-and-nicobar/journal/two-ways-of-weaving-a-surface`
 
 ### Andhra Pradesh — 16 pages
 
@@ -1188,6 +1188,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Telangana full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Telugu identity, artwork and distinct weaving/painting/metalwork descriptions remain.
 
 - Puducherry full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Tamil identity, coastal artwork and region label remain.
+
+- Andaman & Nicobar full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Hindi identity, island artwork, access-information link and material-led descriptions remain.
 
 ## Definition of done
 
