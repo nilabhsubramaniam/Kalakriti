@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **529 / 564**.
+- Content pages completed: **544 / 564**.
 - General pages: **1 / 6**.
-- State pages: **528 / 558**, across **36** current registry regions.
+- State pages: **543 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **529 / 565**.
+- Total page tasks including the fallback: **544 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -68,14 +68,14 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Sikkim | 1 | 5 | 6 | 3 | 15 | 0 |
 | Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 16 |
 | Telangana | 1 | 6 | 6 | 3 | 16 | 16 |
-| Tripura | 1 | 5 | 6 | 3 | 15 | 0 |
+| Tripura | 1 | 5 | 6 | 3 | 15 | 15 |
 | Uttar Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Uttarakhand | 1 | 6 | 6 | 3 | 16 | 16 |
 | West Bengal | 1 | 6 | 6 | 3 | 16 | 16 |
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur and Mizoram batches are now checked. Next in the original regional rollout order: Tripura. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur, Mizoram and Tripura batches are now checked. Next in the original regional rollout order: Sikkim. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -1027,30 +1027,30 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/tripura`
+- [x] `/state/tripura`
 
 **crafts**
 
-- [ ] `/state/tripura/crafts/basketry`
-- [ ] `/state/tripura/crafts/cane`
-- [ ] `/state/tripura/crafts/mat`
-- [ ] `/state/tripura/crafts/rignai`
-- [ ] `/state/tripura/crafts/risa`
+- [x] `/state/tripura/crafts/basketry`
+- [x] `/state/tripura/crafts/cane`
+- [x] `/state/tripura/crafts/mat`
+- [x] `/state/tripura/crafts/rignai`
+- [x] `/state/tripura/crafts/risa`
 
 **products**
 
-- [ ] `/state/tripura/products/fine-bamboo-table-mat`
-- [ ] `/state/tripura/products/maroon-patterned-woven-textile`
-- [ ] `/state/tripura/products/oval-bamboo-storage-basket`
-- [ ] `/state/tripura/products/red-border-woven-textile`
-- [ ] `/state/tripura/products/round-bamboo-table-tray`
-- [ ] `/state/tripura/products/small-woven-cane-stool`
+- [x] `/state/tripura/products/fine-bamboo-table-mat`
+- [x] `/state/tripura/products/maroon-patterned-woven-textile`
+- [x] `/state/tripura/products/oval-bamboo-storage-basket`
+- [x] `/state/tripura/products/red-border-woven-textile`
+- [x] `/state/tripura/products/round-bamboo-table-tray`
+- [x] `/state/tripura/products/small-woven-cane-stool`
 
 **journal**
 
-- [ ] `/state/tripura/journal/a-mat-and-a-basket`
-- [ ] `/state/tripura/journal/a-narrow-cloth-a-patterned-edge`
-- [ ] `/state/tripura/journal/where-the-frame-meets-the-seat`
+- [x] `/state/tripura/journal/a-mat-and-a-basket`
+- [x] `/state/tripura/journal/a-narrow-cloth-a-patterned-edge`
+- [x] `/state/tripura/journal/where-the-frame-meets-the-seat`
 
 ### Uttar Pradesh — 16 pages
 
@@ -1216,6 +1216,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Manipur full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; source community/material distinctions and artwork remain.
 
 - Mizoram full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; named textile contexts, attribution limits and artwork remain.
+
+- Tripura full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; Risa/Rignai cultural contexts, material distinctions and artwork remain.
 
 ## Definition of done
 

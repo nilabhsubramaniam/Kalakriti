@@ -83,3 +83,5 @@ The completed Nagaland Hindi batch opts into existing language controls and Hind
 The completed Manipur Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Manipur; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Mizoram Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Mizoram; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Tripura Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Tripura; menu destinations, native farewell and regional footer artwork remain unchanged.
