@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **420 / 564**.
+- Content pages completed: **429 / 564**.
 - General pages: **1 / 6**.
-- State pages: **419 / 558**, across **36** current registry regions.
+- State pages: **428 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **420 / 565**.
+- Total page tasks including the fallback: **429 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -43,7 +43,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Assam | 1 | 6 | 6 | 3 | 16 | 0 |
 | Chandigarh | 1 | 4 | 4 | 3 | 12 | 12 |
 | Chhattisgarh | 1 | 6 | 6 | 3 | 16 | 16 |
-| Dadra & Nagar Haveli | 1 | 2 | 3 | 3 | 9 | 0 |
+| Dadra & Nagar Haveli | 1 | 2 | 3 | 3 | 9 | 9 |
 | Daman & Diu | 1 | 1 | 3 | 2 | 7 | 0 |
 | Delhi | 1 | 6 | 6 | 3 | 16 | 16 |
 | Goa | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra and Goa batches are now checked. Next in the original regional rollout order: Dadra & Nagar Haveli, then Daman & Diu. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa and Dadra & Nagar Haveli batches are now checked. Next in the original regional rollout order: Daman & Diu. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -300,24 +300,24 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/dadra-and-nagar-haveli`
+- [x] `/state/dadra-and-nagar-haveli`
 
 **crafts**
 
-- [ ] `/state/dadra-and-nagar-haveli/crafts/bamboo`
-- [ ] `/state/dadra-and-nagar-haveli/crafts/warli`
+- [x] `/state/dadra-and-nagar-haveli/crafts/bamboo`
+- [x] `/state/dadra-and-nagar-haveli/crafts/warli`
 
 **products**
 
-- [ ] `/state/dadra-and-nagar-haveli/products/bound-edge-bamboo-tray`
-- [ ] `/state/dadra-and-nagar-haveli/products/round-lidded-bamboo-basket`
-- [ ] `/state/dadra-and-nagar-haveli/products/trees-and-pathways-art-panel`
+- [x] `/state/dadra-and-nagar-haveli/products/bound-edge-bamboo-tray`
+- [x] `/state/dadra-and-nagar-haveli/products/round-lidded-bamboo-basket`
+- [x] `/state/dadra-and-nagar-haveli/products/trees-and-pathways-art-panel`
 
 **journal**
 
-- [ ] `/state/dadra-and-nagar-haveli/journal/a-figure-and-its-surroundings`
-- [ ] `/state/dadra-and-nagar-haveli/journal/a-flat-strip-a-curved-form`
-- [ ] `/state/dadra-and-nagar-haveli/journal/the-work-at-the-edge`
+- [x] `/state/dadra-and-nagar-haveli/journal/a-figure-and-its-surroundings`
+- [x] `/state/dadra-and-nagar-haveli/journal/a-flat-strip-a-curved-form`
+- [x] `/state/dadra-and-nagar-haveli/journal/the-work-at-the-edge`
 
 ### Daman & Diu — 7 pages
 
@@ -1200,6 +1200,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Maharashtra full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Marathi identity, regional artwork, source craft contexts and attribution limits remain.
 
 - Goa full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Konkani identity, artwork, region labels and internal/external visitor-link handling remain.
+
+- Dadra & Nagar Haveli full batch: all 9 routes complete (1 overview, 2 collections, 3 products, 3 articles); 63 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Native identity, artwork, canonical identifiers and Daman & Diu companion links remain.
 
 ## Definition of done
 
