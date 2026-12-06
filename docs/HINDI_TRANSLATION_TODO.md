@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **388 / 564**.
+- Content pages completed: **404 / 564**.
 - General pages: **1 / 6**.
-- State pages: **387 / 558**, across **36** current registry regions.
+- State pages: **403 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **388 / 565**.
+- Total page tasks including the fallback: **404 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -56,7 +56,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Kerala | 1 | 6 | 6 | 3 | 16 | 16 |
 | Lakshadweep | 1 | 3 | 6 | 3 | 13 | 13 |
 | Madhya Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
-| Maharashtra | 1 | 6 | 6 | 3 | 16 | 0 |
+| Maharashtra | 1 | 6 | 6 | 3 | 16 | 16 |
 | Manipur | 1 | 5 | 6 | 3 | 15 | 0 |
 | Meghalaya | 1 | 5 | 6 | 3 | 15 | 0 |
 | Mizoram | 1 | 5 | 6 | 3 | 15 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan and Gujarat batches are now checked. Next in the original regional rollout order: Maharashtra. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat and Maharashtra batches are now checked. Next in the original regional rollout order: Goa. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -671,31 +671,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/maharashtra`
+- [x] `/state/maharashtra`
 
 **crafts**
 
-- [ ] `/state/maharashtra/crafts/himroo`
-- [ ] `/state/maharashtra/crafts/kolhapuri`
-- [ ] `/state/maharashtra/crafts/paithani`
-- [ ] `/state/maharashtra/crafts/sawantwadi`
-- [ ] `/state/maharashtra/crafts/solapur`
-- [ ] `/state/maharashtra/crafts/warli`
+- [x] `/state/maharashtra/crafts/himroo`
+- [x] `/state/maharashtra/crafts/kolhapuri`
+- [x] `/state/maharashtra/crafts/paithani`
+- [x] `/state/maharashtra/crafts/sawantwadi`
+- [x] `/state/maharashtra/crafts/solapur`
+- [x] `/state/maharashtra/crafts/warli`
 
 **products**
 
-- [ ] `/state/maharashtra/products/everyday-landscape-art-panel`
-- [ ] `/state/maharashtra/products/midnight-floral-woven-stole`
-- [ ] `/state/maharashtra/products/plum-bird-border-woven-sari`
-- [ ] `/state/maharashtra/products/red-ochre-lacquered-wooden-box`
-- [ ] `/state/maharashtra/products/tan-braided-leather-sandals`
-- [ ] `/state/maharashtra/products/terracotta-diamond-woven-bedcover`
+- [x] `/state/maharashtra/products/everyday-landscape-art-panel`
+- [x] `/state/maharashtra/products/midnight-floral-woven-stole`
+- [x] `/state/maharashtra/products/plum-bird-border-woven-sari`
+- [x] `/state/maharashtra/products/red-ochre-lacquered-wooden-box`
+- [x] `/state/maharashtra/products/tan-braided-leather-sandals`
+- [x] `/state/maharashtra/products/terracotta-diamond-woven-bedcover`
 
 **journal**
 
-- [ ] `/state/maharashtra/journal/a-line-on-an-earthen-ground`
-- [ ] `/state/maharashtra/journal/form-beneath-the-colour`
-- [ ] `/state/maharashtra/journal/where-the-border-changes`
+- [x] `/state/maharashtra/journal/a-line-on-an-earthen-ground`
+- [x] `/state/maharashtra/journal/form-beneath-the-colour`
+- [x] `/state/maharashtra/journal/where-the-border-changes`
 
 ### Manipur — 15 pages
 
@@ -1196,6 +1196,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Rajasthan full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Native Hindi identity, regional artwork and the distinct printing/weaving/painting processes remain.
 
 - Gujarat full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Gujarati identity, regional artwork and distinct craft processes/attribution limits remain.
+
+- Maharashtra full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Marathi identity, regional artwork, source craft contexts and attribution limits remain.
 
 ## Definition of done
 
