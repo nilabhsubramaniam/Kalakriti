@@ -124,3 +124,5 @@ The completed Assam Hindi batch opts into existing language controls and Hindi b
 The completed Meghalaya Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Meghalaya; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Arunachal Pradesh Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes the region; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Nagaland Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Nagaland; menu destinations, native farewell and regional footer artwork remain unchanged.

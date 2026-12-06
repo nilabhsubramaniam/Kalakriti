@@ -1,5 +1,5 @@
 /** Publish only region batches with translated page content and verified detail controls. */
-export const hindiRegions = ['bihar', 'jammu-and-kashmir', 'west-bengal', 'odisha', 'jharkhand', 'uttar-pradesh', 'uttarakhand', 'himachal-pradesh', 'madhya-pradesh', 'chhattisgarh', 'punjab', 'haryana', 'delhi', 'chandigarh', 'kerala', 'karnataka', 'tamil-nadu', 'andhra-pradesh', 'telangana', 'puducherry', 'andaman-and-nicobar', 'lakshadweep', 'rajasthan', 'gujarat', 'maharashtra', 'goa', 'dadra-and-nagar-haveli', 'daman-and-diu', 'assam', 'meghalaya', 'arunachal-pradesh'] as const;
+export const hindiRegions = ['bihar', 'jammu-and-kashmir', 'west-bengal', 'odisha', 'jharkhand', 'uttar-pradesh', 'uttarakhand', 'himachal-pradesh', 'madhya-pradesh', 'chhattisgarh', 'punjab', 'haryana', 'delhi', 'chandigarh', 'kerala', 'karnataka', 'tamil-nadu', 'andhra-pradesh', 'telangana', 'puducherry', 'andaman-and-nicobar', 'lakshadweep', 'rajasthan', 'gujarat', 'maharashtra', 'goa', 'dadra-and-nagar-haveli', 'daman-and-diu', 'assam', 'meghalaya', 'arunachal-pradesh', 'nagaland'] as const;
 export function isHindiRegion(slug: string): slug is typeof hindiRegions[number] {
   return hindiRegions.some(region => region === slug);
 }

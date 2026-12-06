@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **483 / 564**.
+- Content pages completed: **499 / 564**.
 - General pages: **1 / 6**.
-- State pages: **482 / 558**, across **36** current registry regions.
+- State pages: **498 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **483 / 565**.
+- Total page tasks including the fallback: **499 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -60,7 +60,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Manipur | 1 | 5 | 6 | 3 | 15 | 0 |
 | Meghalaya | 1 | 5 | 6 | 3 | 15 | 15 |
 | Mizoram | 1 | 5 | 6 | 3 | 15 | 0 |
-| Nagaland | 1 | 6 | 6 | 3 | 16 | 0 |
+| Nagaland | 1 | 6 | 6 | 3 | 16 | 16 |
 | Odisha | 1 | 6 | 6 | 3 | 16 | 16 |
 | Puducherry | 1 | 6 | 6 | 3 | 16 | 16 |
 | Punjab | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya and Arunachal Pradesh batches are now checked. Next in the original regional rollout order: Nagaland. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh and Nagaland batches are now checked. Next in the original regional rollout order: Manipur. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -788,31 +788,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/nagaland`
+- [x] `/state/nagaland`
 
 **crafts**
 
-- [ ] `/state/nagaland/crafts/basketry`
-- [ ] `/state/nagaland/crafts/beadwork`
-- [ ] `/state/nagaland/crafts/nettle`
-- [ ] `/state/nagaland/crafts/pottery`
-- [ ] `/state/nagaland/crafts/weave`
-- [ ] `/state/nagaland/crafts/wood`
+- [x] `/state/nagaland/crafts/basketry`
+- [x] `/state/nagaland/crafts/beadwork`
+- [x] `/state/nagaland/crafts/nettle`
+- [x] `/state/nagaland/crafts/pottery`
+- [x] `/state/nagaland/crafts/weave`
+- [x] `/state/nagaland/crafts/wood`
 
 **products**
 
-- [ ] `/state/nagaland/products/carved-line-wooden-box`
-- [ ] `/state/nagaland/products/earth-brown-decorative-clay-vase`
-- [ ] `/state/nagaland/products/earth-tone-beaded-necklace`
-- [ ] `/state/nagaland/products/natural-charcoal-edge-woven-stole`
-- [ ] `/state/nagaland/products/oval-bound-rim-bamboo-basket`
-- [ ] `/state/nagaland/products/red-charcoal-stripe-woven-shawl`
+- [x] `/state/nagaland/products/carved-line-wooden-box`
+- [x] `/state/nagaland/products/earth-brown-decorative-clay-vase`
+- [x] `/state/nagaland/products/earth-tone-beaded-necklace`
+- [x] `/state/nagaland/products/natural-charcoal-edge-woven-stole`
+- [x] `/state/nagaland/products/oval-bound-rim-bamboo-basket`
+- [x] `/state/nagaland/products/red-charcoal-stripe-woven-shawl`
 
 **journal**
 
-- [ ] `/state/nagaland/journal/a-pattern-built-from-small-pieces`
-- [ ] `/state/nagaland/journal/plant-fibre-to-woven-surface`
-- [ ] `/state/nagaland/journal/the-stripe-and-its-context`
+- [x] `/state/nagaland/journal/a-pattern-built-from-small-pieces`
+- [x] `/state/nagaland/journal/plant-fibre-to-woven-surface`
+- [x] `/state/nagaland/journal/the-stripe-and-its-context`
 
 ### Odisha — 16 pages
 
@@ -1210,6 +1210,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Meghalaya full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Khasi/Jaintia/Garo labels translate with the page; source cultural contexts and artwork remain.
 
 - Arunachal Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory identity text translates with the page; source community distinctions, canonical identifiers and artwork remain.
+
+- Nagaland full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; community contexts, contemporary-design attribution limits and artwork remain.
 
 ## Definition of done
 
