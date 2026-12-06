@@ -5037,3 +5037,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Andhra Pradesh Hindi copy — retain Kalamkari artwork and regional theme slots. */
 .kk-ap-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-ap-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Telangana Hindi copy — preserve regional artwork and theme slots. */
+.kk-tg-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-tg-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

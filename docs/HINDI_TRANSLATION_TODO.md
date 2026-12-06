@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **295 / 564**.
+- Content pages completed: **311 / 564**.
 - General pages: **1 / 6**.
-- State pages: **294 / 558**, across **36** current registry regions.
+- State pages: **310 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **295 / 565**.
+- Total page tasks including the fallback: **311 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -67,7 +67,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Rajasthan | 1 | 6 | 6 | 3 | 16 | 0 |
 | Sikkim | 1 | 5 | 6 | 3 | 15 | 0 |
 | Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 16 |
-| Telangana | 1 | 6 | 6 | 3 | 16 | 0 |
+| Telangana | 1 | 6 | 6 | 3 | 16 | 16 |
 | Tripura | 1 | 5 | 6 | 3 | 15 | 0 |
 | Uttar Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Uttarakhand | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu and Andhra Pradesh batches are now checked. Next in the original regional rollout order: Telangana. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh and Telangana batches are now checked. Next in the original regional rollout order: Puducherry. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -997,31 +997,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/telangana`
+- [x] `/state/telangana`
 
 **crafts**
 
-- [ ] `/state/telangana/crafts/cheriyal`
-- [ ] `/state/telangana/crafts/gadwal`
-- [ ] `/state/telangana/crafts/ikat`
-- [ ] `/state/telangana/crafts/metal`
-- [ ] `/state/telangana/crafts/narayanpet`
-- [ ] `/state/telangana/crafts/nirmal`
+- [x] `/state/telangana/crafts/cheriyal`
+- [x] `/state/telangana/crafts/gadwal`
+- [x] `/state/telangana/crafts/ikat`
+- [x] `/state/telangana/crafts/metal`
+- [x] `/state/telangana/crafts/narayanpet`
+- [x] `/state/telangana/crafts/nirmal`
 
 **products**
 
-- [ ] `/state/telangana/products/birds-and-blossoms-panel`
-- [ ] `/state/telangana/products/ochre-checked-sari`
-- [ ] `/state/telangana/products/plum-diamond-ikat-stole`
-- [ ] `/state/telangana/products/raised-floral-metal-plate`
-- [ ] `/state/telangana/products/teal-contrast-border-sari`
-- [ ] `/state/telangana/products/village-story-cloth-panel`
+- [x] `/state/telangana/products/birds-and-blossoms-panel`
+- [x] `/state/telangana/products/ochre-checked-sari`
+- [x] `/state/telangana/products/plum-diamond-ikat-stole`
+- [x] `/state/telangana/products/raised-floral-metal-plate`
+- [x] `/state/telangana/products/teal-contrast-border-sari`
+- [x] `/state/telangana/products/village-story-cloth-panel`
 
 **journal**
 
-- [ ] `/state/telangana/journal/before-the-cloth-is-woven`
-- [ ] `/state/telangana/journal/light-on-a-raised-surface`
-- [ ] `/state/telangana/journal/reading-a-painted-sequence`
+- [x] `/state/telangana/journal/before-the-cloth-is-woven`
+- [x] `/state/telangana/journal/light-on-a-raised-surface`
+- [x] `/state/telangana/journal/reading-a-painted-sequence`
 
 ### Tripura — 15 pages
 
@@ -1184,6 +1184,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Tamil Nadu full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Tamil identity, regional artwork and distinct craft contexts remain.
 
 - Andhra Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Telugu identity, Kalamkari artwork and pen/block tradition distinctions remain.
+
+- Telangana full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Telugu identity, artwork and distinct weaving/painting/metalwork descriptions remain.
 
 ## Definition of done
 
