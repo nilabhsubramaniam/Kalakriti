@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **356 / 564**.
+- Content pages completed: **372 / 564**.
 - General pages: **1 / 6**.
-- State pages: **355 / 558**, across **36** current registry regions.
+- State pages: **371 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **356 / 565**.
+- Total page tasks including the fallback: **372 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -64,7 +64,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Odisha | 1 | 6 | 6 | 3 | 16 | 16 |
 | Puducherry | 1 | 6 | 6 | 3 | 16 | 16 |
 | Punjab | 1 | 6 | 6 | 3 | 16 | 16 |
-| Rajasthan | 1 | 6 | 6 | 3 | 16 | 0 |
+| Rajasthan | 1 | 6 | 6 | 3 | 16 | 16 |
 | Sikkim | 1 | 5 | 6 | 3 | 15 | 0 |
 | Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 16 |
 | Telangana | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar and Lakshadweep batches are now checked. Next in the original regional rollout order: Rajasthan. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep and Rajasthan batches are now checked. Next in the original regional rollout order: Gujarat. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -908,31 +908,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/rajasthan`
+- [x] `/state/rajasthan`
 
 **crafts**
 
-- [ ] `/state/rajasthan/crafts/bagru`
-- [ ] `/state/rajasthan/crafts/bandhani`
-- [ ] `/state/rajasthan/crafts/kota`
-- [ ] `/state/rajasthan/crafts/miniature`
-- [ ] `/state/rajasthan/crafts/pottery`
-- [ ] `/state/rajasthan/crafts/sanganer`
+- [x] `/state/rajasthan/crafts/bagru`
+- [x] `/state/rajasthan/crafts/bandhani`
+- [x] `/state/rajasthan/crafts/kota`
+- [x] `/state/rajasthan/crafts/miniature`
+- [x] `/state/rajasthan/crafts/pottery`
+- [x] `/state/rajasthan/crafts/sanganer`
 
 **products**
 
-- [ ] `/state/rajasthan/products/blue-floral-decorative-vase`
-- [ ] `/state/rajasthan/products/garden-birds-miniature-panel`
-- [ ] `/state/rajasthan/products/indigo-sprig-printed-stole`
-- [ ] `/state/rajasthan/products/ivory-checked-doria-textile`
-- [ ] `/state/rajasthan/products/ivory-floral-printed-cloth`
-- [ ] `/state/rajasthan/products/red-dotted-bandhani-stole`
+- [x] `/state/rajasthan/products/blue-floral-decorative-vase`
+- [x] `/state/rajasthan/products/garden-birds-miniature-panel`
+- [x] `/state/rajasthan/products/indigo-sprig-printed-stole`
+- [x] `/state/rajasthan/products/ivory-checked-doria-textile`
+- [x] `/state/rajasthan/products/ivory-floral-printed-cloth`
+- [x] `/state/rajasthan/products/red-dotted-bandhani-stole`
 
 **journal**
 
-- [ ] `/state/rajasthan/journal/a-garden-in-a-small-frame`
-- [ ] `/state/rajasthan/journal/one-dot-and-a-larger-pattern`
-- [ ] `/state/rajasthan/journal/the-colour-beneath-a-print`
+- [x] `/state/rajasthan/journal/a-garden-in-a-small-frame`
+- [x] `/state/rajasthan/journal/one-dot-and-a-larger-pattern`
+- [x] `/state/rajasthan/journal/the-colour-beneath-a-print`
 
 ### Sikkim — 15 pages
 
@@ -1192,6 +1192,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Andaman & Nicobar full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Hindi identity, island artwork, access-information link and material-led descriptions remain.
 
 - Lakshadweep full batch: all 13 routes complete (1 overview, 3 collections, 6 products, 3 articles); 91 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Malayalam identity, island artwork, permit-information link and coir/shell material distinctions remain.
+
+- Rajasthan full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Native Hindi identity, regional artwork and the distinct printing/weaving/painting processes remain.
 
 ## Definition of done
 
