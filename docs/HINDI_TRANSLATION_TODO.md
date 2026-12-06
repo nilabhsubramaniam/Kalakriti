@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **372 / 564**.
+- Content pages completed: **388 / 564**.
 - General pages: **1 / 6**.
-- State pages: **371 / 558**, across **36** current registry regions.
+- State pages: **387 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **372 / 565**.
+- Total page tasks including the fallback: **388 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -47,7 +47,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Daman & Diu | 1 | 1 | 3 | 2 | 7 | 0 |
 | Delhi | 1 | 6 | 6 | 3 | 16 | 16 |
 | Goa | 1 | 6 | 6 | 3 | 16 | 0 |
-| Gujarat | 1 | 6 | 6 | 3 | 16 | 0 |
+| Gujarat | 1 | 6 | 6 | 3 | 16 | 16 |
 | Haryana | 1 | 6 | 6 | 3 | 16 | 16 |
 | Himachal Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Jammu & Kashmir | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep and Rajasthan batches are now checked. Next in the original regional rollout order: Gujarat. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan and Gujarat batches are now checked. Next in the original regional rollout order: Maharashtra. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -404,31 +404,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/gujarat`
+- [x] `/state/gujarat`
 
 **crafts**
 
-- [ ] `/state/gujarat/crafts/ajrakh`
-- [ ] `/state/gujarat/crafts/embroidery`
-- [ ] `/state/gujarat/crafts/lippan`
-- [ ] `/state/gujarat/crafts/patola`
-- [ ] `/state/gujarat/crafts/rogan`
-- [ ] `/state/gujarat/crafts/tangaliya`
+- [x] `/state/gujarat/crafts/ajrakh`
+- [x] `/state/gujarat/crafts/embroidery`
+- [x] `/state/gujarat/crafts/lippan`
+- [x] `/state/gujarat/crafts/patola`
+- [x] `/state/gujarat/crafts/rogan`
+- [x] `/state/gujarat/crafts/tangaliya`
 
 **products**
 
-- [ ] `/state/gujarat/products/crimson-geometric-ikat-textile`
-- [ ] `/state/gujarat/products/geometric-mirror-cushion-cover`
-- [ ] `/state/gujarat/products/golden-floral-tree-cloth-panel`
-- [ ] `/state/gujarat/products/indigo-geometric-ajrakh-stole`
-- [ ] `/state/gujarat/products/ivory-dot-woven-stole`
-- [ ] `/state/gujarat/products/ivory-relief-mirror-panel`
+- [x] `/state/gujarat/products/crimson-geometric-ikat-textile`
+- [x] `/state/gujarat/products/geometric-mirror-cushion-cover`
+- [x] `/state/gujarat/products/golden-floral-tree-cloth-panel`
+- [x] `/state/gujarat/products/indigo-geometric-ajrakh-stole`
+- [x] `/state/gujarat/products/ivory-dot-woven-stole`
+- [x] `/state/gujarat/products/ivory-relief-mirror-panel`
 
 **journal**
 
-- [ ] `/state/gujarat/journal/a-repeat-built-in-layers`
-- [ ] `/state/gujarat/journal/light-across-a-raised-surface`
-- [ ] `/state/gujarat/journal/when-both-threads-carry-the-pattern`
+- [x] `/state/gujarat/journal/a-repeat-built-in-layers`
+- [x] `/state/gujarat/journal/light-across-a-raised-surface`
+- [x] `/state/gujarat/journal/when-both-threads-carry-the-pattern`
 
 ### Haryana — 16 pages
 
@@ -1194,6 +1194,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Lakshadweep full batch: all 13 routes complete (1 overview, 3 collections, 6 products, 3 articles); 91 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Malayalam identity, island artwork, permit-information link and coir/shell material distinctions remain.
 
 - Rajasthan full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Native Hindi identity, regional artwork and the distinct printing/weaving/painting processes remain.
+
+- Gujarat full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Gujarati identity, regional artwork and distinct craft processes/attribution limits remain.
 
 ## Definition of done
 
