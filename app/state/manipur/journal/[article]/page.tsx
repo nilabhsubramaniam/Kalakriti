@@ -1,5 +1,7 @@
-import { type Metadata } from 'next';
-import Image from 'next/image';
+import type { Metadata } from 'next';
+import { HomeImage as Image } from '@/components/language/HomeCopy';
+import { TranslatedArticle } from '@/components/language/TranslatedArticle';
+import { copy, hindi, sentence } from '@/lib/language/manipur-copy';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { manipur as page, mnBase, mnArticles } from '@/lib/states/manipur';
@@ -14,5 +16,5 @@ export default function RegionalArticlePage({ params }: { params: { article: str
   const article = mnArticles.find(item => item.slug === params.article);
   const craft = page.crafts!.find(item => item.id === article?.craft);
   if (!article || !craft) notFound();
-  return <article className="kk-region-journal kk-mn-journal kk-rj-detail" style={stateThemeVars(page.state)}><div className="kk-rj-section kk-rj-article"><Link className="kk-rj-text-link" href={`${mnBase}#culture`}>The Manipur journal</Link><header><p className="kk-rj-eyebrow">{craft.district} · {craft.name}</p><h1>{article.title}</h1><p className="kk-rj-lede">{article.excerpt}</p></header><figure><Image src={craft.image!.src} alt={craft.image!.alt} width={craft.image!.width} height={craft.image!.height} priority sizes="(min-width: 901px) 780px, 100vw" /></figure><div className="kk-rj-prose">{article.paragraphs.map(paragraph => <p key={paragraph}>{paragraph}</p>)}</div><Link className="kk-rj-button" href={`${mnBase}/crafts/${craft.id}`}>Explore {craft.name}</Link></div></article>;
+  return <TranslatedArticle className="kk-region-journal kk-mn-journal kk-rj-detail" style={stateThemeVars(page.state)}><div className="kk-rj-section kk-rj-article"><Link className="kk-rj-text-link" href={`${mnBase}#culture`}>{copy("The Manipur journal")}</Link><header><p className="kk-rj-eyebrow">{copy(craft.district)} · {copy(craft.name)}</p><h1>{copy(article.title)}</h1><p className="kk-rj-lede">{copy(article.excerpt)}</p></header><figure><Image src={craft.image!.src} alt={craft.image!.alt} hindiAlt={hindi(craft.image!.alt)} width={craft.image!.width} height={craft.image!.height} priority sizes="(min-width: 901px) 780px, 100vw" /></figure><div className="kk-rj-prose">{article.paragraphs.map(paragraph => <p key={paragraph}>{copy(paragraph)}</p>)}</div><Link className="kk-rj-button" href={`${mnBase}/crafts/${craft.id}`}>{sentence('Explore {craft}', { craft: craft.name })}</Link></div></TranslatedArticle>;
 }

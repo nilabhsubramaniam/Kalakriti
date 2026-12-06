@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **499 / 564**.
+- Content pages completed: **514 / 564**.
 - General pages: **1 / 6**.
-- State pages: **498 / 558**, across **36** current registry regions.
+- State pages: **513 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **499 / 565**.
+- Total page tasks including the fallback: **514 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -57,7 +57,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Lakshadweep | 1 | 3 | 6 | 3 | 13 | 13 |
 | Madhya Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Maharashtra | 1 | 6 | 6 | 3 | 16 | 16 |
-| Manipur | 1 | 5 | 6 | 3 | 15 | 0 |
+| Manipur | 1 | 5 | 6 | 3 | 15 | 15 |
 | Meghalaya | 1 | 5 | 6 | 3 | 15 | 15 |
 | Mizoram | 1 | 5 | 6 | 3 | 15 | 0 |
 | Nagaland | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh and Nagaland batches are now checked. Next in the original regional rollout order: Manipur. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland and Manipur batches are now checked. Next in the original regional rollout order: Mizoram. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -701,30 +701,30 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/manipur`
+- [x] `/state/manipur`
 
 **crafts**
 
-- [ ] `/state/manipur/crafts/bamboo`
-- [ ] `/state/manipur/crafts/kauna`
-- [ ] `/state/manipur/crafts/longpi`
-- [ ] `/state/manipur/crafts/moirang`
-- [ ] `/state/manipur/crafts/wangkhei`
+- [x] `/state/manipur/crafts/bamboo`
+- [x] `/state/manipur/crafts/kauna`
+- [x] `/state/manipur/crafts/longpi`
+- [x] `/state/manipur/crafts/moirang`
+- [x] `/state/manipur/crafts/wangkhei`
 
 **products**
 
-- [ ] `/state/manipur/products/charcoal-burnished-decorative-vase`
-- [ ] `/state/manipur/products/ivory-floral-woven-textile`
-- [ ] `/state/manipur/products/ivory-red-border-woven-textile`
-- [ ] `/state/manipur/products/natural-kauna-woven-mat`
-- [ ] `/state/manipur/products/oval-bamboo-storage-basket`
-- [ ] `/state/manipur/products/rounded-kauna-tote-basket`
+- [x] `/state/manipur/products/charcoal-burnished-decorative-vase`
+- [x] `/state/manipur/products/ivory-floral-woven-textile`
+- [x] `/state/manipur/products/ivory-red-border-woven-textile`
+- [x] `/state/manipur/products/natural-kauna-woven-mat`
+- [x] `/state/manipur/products/oval-bamboo-storage-basket`
+- [x] `/state/manipur/products/rounded-kauna-tote-basket`
 
 **journal**
 
-- [ ] `/state/manipur/journal/a-border-and-its-pointed-repeat`
-- [ ] `/state/manipur/journal/light-on-a-dark-curve`
-- [ ] `/state/manipur/journal/two-materials-two-woven-surfaces`
+- [x] `/state/manipur/journal/a-border-and-its-pointed-repeat`
+- [x] `/state/manipur/journal/light-on-a-dark-curve`
+- [x] `/state/manipur/journal/two-materials-two-woven-surfaces`
 
 ### Meghalaya — 15 pages
 
@@ -1212,6 +1212,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Arunachal Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory identity text translates with the page; source community distinctions, canonical identifiers and artwork remain.
 
 - Nagaland full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; community contexts, contemporary-design attribution limits and artwork remain.
+
+- Manipur full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; source community/material distinctions and artwork remain.
 
 ## Definition of done
 

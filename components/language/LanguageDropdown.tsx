@@ -27,7 +27,7 @@ export default function LanguageDropdown() {
     <section id={id} className="kk-language-options" aria-label={t('Language')}>
       <h2>{t('Language')}</h2>
       {(['en', 'hi'] as const).map(code => <button type="button" key={code} lang={code} aria-pressed={language === code} onClick={() => { selectLanguage(code); setOpen(false); trigger.current?.focus({ preventScroll: true }); }}><span>{code === 'en' ? 'English' : 'हिन्दी'}</span>{language === code && <Check size={18} aria-hidden="true" />}</button>)}
-      <p>{t('Hindi is available for the homepage, Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland and navigation.')}</p>
+      <p>{t('Hindi is available for the homepage, Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur and navigation.')}</p>
     </section>
   </details>;
 }

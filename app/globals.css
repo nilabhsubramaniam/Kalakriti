@@ -5093,3 +5093,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Nagaland Hindi copy — preserve regional artwork and theme slots. */
 .kk-nl-journal[lang='hi'], .kk-nl-journal[lang='hi'] .kk-rj-native { font-family: var(--font-deva-stack); }
 .kk-nl-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Manipur Hindi copy — preserve regional artwork and theme slots. */
+.kk-mn-journal[lang='hi'], .kk-mn-journal[lang='hi'] .kk-rj-native { font-family: var(--font-deva-stack); }
+.kk-mn-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
