@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **514 / 564**.
+- Content pages completed: **529 / 564**.
 - General pages: **1 / 6**.
-- State pages: **513 / 558**, across **36** current registry regions.
+- State pages: **528 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **514 / 565**.
+- Total page tasks including the fallback: **529 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -59,7 +59,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Maharashtra | 1 | 6 | 6 | 3 | 16 | 16 |
 | Manipur | 1 | 5 | 6 | 3 | 15 | 15 |
 | Meghalaya | 1 | 5 | 6 | 3 | 15 | 15 |
-| Mizoram | 1 | 5 | 6 | 3 | 15 | 0 |
+| Mizoram | 1 | 5 | 6 | 3 | 15 | 15 |
 | Nagaland | 1 | 6 | 6 | 3 | 16 | 16 |
 | Odisha | 1 | 6 | 6 | 3 | 16 | 16 |
 | Puducherry | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland and Manipur batches are now checked. Next in the original regional rollout order: Mizoram. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur and Mizoram batches are now checked. Next in the original regional rollout order: Tripura. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -759,30 +759,30 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/mizoram`
+- [x] `/state/mizoram`
 
 **crafts**
 
-- [ ] `/state/mizoram/crafts/bamboo`
-- [ ] `/state/mizoram/crafts/hmaram`
-- [ ] `/state/mizoram/crafts/ngotekherh`
-- [ ] `/state/mizoram/crafts/pawndum`
-- [ ] `/state/mizoram/crafts/puanchei`
+- [x] `/state/mizoram/crafts/bamboo`
+- [x] `/state/mizoram/crafts/hmaram`
+- [x] `/state/mizoram/crafts/ngotekherh`
+- [x] `/state/mizoram/crafts/pawndum`
+- [x] `/state/mizoram/crafts/puanchei`
 
 **products**
 
-- [ ] `/state/mizoram/products/black-white-patterned-textile`
-- [ ] `/state/mizoram/products/bound-rim-bamboo-storage-basket`
-- [ ] `/state/mizoram/products/dark-multistripe-woven-textile`
-- [ ] `/state/mizoram/products/ivory-black-band-woven-textile`
-- [ ] `/state/mizoram/products/red-geometric-woven-textile`
-- [ ] `/state/mizoram/products/round-woven-bamboo-tray`
+- [x] `/state/mizoram/products/black-white-patterned-textile`
+- [x] `/state/mizoram/products/bound-rim-bamboo-storage-basket`
+- [x] `/state/mizoram/products/dark-multistripe-woven-textile`
+- [x] `/state/mizoram/products/ivory-black-band-woven-textile`
+- [x] `/state/mizoram/products/red-geometric-woven-textile`
+- [x] `/state/mizoram/products/round-woven-bamboo-tray`
 
 **journal**
 
-- [ ] `/state/mizoram/journal/contrast-in-a-woven-field`
-- [ ] `/state/mizoram/journal/reading-the-patterned-bands`
-- [ ] `/state/mizoram/journal/the-finish-at-the-rim`
+- [x] `/state/mizoram/journal/contrast-in-a-woven-field`
+- [x] `/state/mizoram/journal/reading-the-patterned-bands`
+- [x] `/state/mizoram/journal/the-finish-at-the-rim`
 
 ### Nagaland — 16 pages
 
@@ -1214,6 +1214,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Nagaland full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; community contexts, contemporary-design attribution limits and artwork remain.
 
 - Manipur full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; source community/material distinctions and artwork remain.
+
+- Mizoram full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; named textile contexts, attribution limits and artwork remain.
 
 ## Definition of done
 
