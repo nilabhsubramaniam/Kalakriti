@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **467 / 564**.
+- Content pages completed: **483 / 564**.
 - General pages: **1 / 6**.
-- State pages: **466 / 558**, across **36** current registry regions.
+- State pages: **482 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **467 / 565**.
+- Total page tasks including the fallback: **483 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -39,7 +39,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Bihar | 1 | 9 | 12 | 4 | 26 | 26 |
 | Andaman & Nicobar | 1 | 6 | 6 | 3 | 16 | 16 |
 | Andhra Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
-| Arunachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Arunachal Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Assam | 1 | 6 | 6 | 3 | 16 | 16 |
 | Chandigarh | 1 | 4 | 4 | 3 | 12 | 12 |
 | Chhattisgarh | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam and Meghalaya batches are now checked. Next in the original regional rollout order: Arunachal Pradesh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya and Arunachal Pradesh batches are now checked. Next in the original regional rollout order: Nagaland. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -184,31 +184,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/arunachal-pradesh`
+- [x] `/state/arunachal-pradesh`
 
 **crafts**
 
-- [ ] `/state/arunachal-pradesh/crafts/adi`
-- [ ] `/state/arunachal-pradesh/crafts/basketry`
-- [ ] `/state/arunachal-pradesh/crafts/carpet`
-- [ ] `/state/arunachal-pradesh/crafts/mishmi`
-- [ ] `/state/arunachal-pradesh/crafts/paper`
-- [ ] `/state/arunachal-pradesh/crafts/wood`
+- [x] `/state/arunachal-pradesh/crafts/adi`
+- [x] `/state/arunachal-pradesh/crafts/basketry`
+- [x] `/state/arunachal-pradesh/crafts/carpet`
+- [x] `/state/arunachal-pradesh/crafts/mishmi`
+- [x] `/state/arunachal-pradesh/crafts/paper`
+- [x] `/state/arunachal-pradesh/crafts/wood`
 
 **products**
 
-- [ ] `/state/arunachal-pradesh/products/deckle-edge-handmade-paper-set`
-- [ ] `/state/arunachal-pradesh/products/geometric-carved-wooden-box`
-- [ ] `/state/arunachal-pradesh/products/indigo-geometric-woven-stole`
-- [ ] `/state/arunachal-pradesh/products/red-stripe-woven-wrap`
-- [ ] `/state/arunachal-pradesh/products/round-bound-rim-storage-basket`
-- [ ] `/state/arunachal-pradesh/products/rust-diamond-border-carpet`
+- [x] `/state/arunachal-pradesh/products/deckle-edge-handmade-paper-set`
+- [x] `/state/arunachal-pradesh/products/geometric-carved-wooden-box`
+- [x] `/state/arunachal-pradesh/products/indigo-geometric-woven-stole`
+- [x] `/state/arunachal-pradesh/products/red-stripe-woven-wrap`
+- [x] `/state/arunachal-pradesh/products/round-bound-rim-storage-basket`
+- [x] `/state/arunachal-pradesh/products/rust-diamond-border-carpet`
 
 **journal**
 
-- [ ] `/state/arunachal-pradesh/journal/a-stripe-and-a-patterned-band`
-- [ ] `/state/arunachal-pradesh/journal/the-detail-of-a-blank-sheet`
-- [ ] `/state/arunachal-pradesh/journal/the-structure-beneath-the-weave`
+- [x] `/state/arunachal-pradesh/journal/a-stripe-and-a-patterned-band`
+- [x] `/state/arunachal-pradesh/journal/the-detail-of-a-blank-sheet`
+- [x] `/state/arunachal-pradesh/journal/the-structure-beneath-the-weave`
 
 ### Assam — 16 pages
 
@@ -1208,6 +1208,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Assam full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Assamese identity, artwork, source craft contexts and attribution limits remain.
 
 - Meghalaya full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Khasi/Jaintia/Garo labels translate with the page; source cultural contexts and artwork remain.
+
+- Arunachal Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory identity text translates with the page; source community distinctions, canonical identifiers and artwork remain.
 
 ## Definition of done
 
