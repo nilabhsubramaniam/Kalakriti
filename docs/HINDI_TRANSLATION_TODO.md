@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **279 / 564**.
+- Content pages completed: **295 / 564**.
 - General pages: **1 / 6**.
-- State pages: **278 / 558**, across **36** current registry regions.
+- State pages: **294 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **279 / 565**.
+- Total page tasks including the fallback: **295 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -38,7 +38,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 |---|---:|---:|---:|---:|---:|---:|
 | Bihar | 1 | 9 | 12 | 4 | 26 | 26 |
 | Andaman & Nicobar | 1 | 6 | 6 | 3 | 16 | 0 |
-| Andhra Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
+| Andhra Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Arunachal Pradesh | 1 | 6 | 6 | 3 | 16 | 0 |
 | Assam | 1 | 6 | 6 | 3 | 16 | 0 |
 | Chandigarh | 1 | 4 | 4 | 3 | 12 | 12 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka and Tamil Nadu batches are now checked. Next in the original regional rollout order: Andhra Pradesh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu and Andhra Pradesh batches are now checked. Next in the original regional rollout order: Telangana. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -154,31 +154,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/andhra-pradesh`
+- [x] `/state/andhra-pradesh`
 
 **crafts**
 
-- [ ] `/state/andhra-pradesh/crafts/block`
-- [ ] `/state/andhra-pradesh/crafts/lacquer`
-- [ ] `/state/andhra-pradesh/crafts/metal`
-- [ ] `/state/andhra-pradesh/crafts/pen`
-- [ ] `/state/andhra-pradesh/crafts/weave`
-- [ ] `/state/andhra-pradesh/crafts/wood`
+- [x] `/state/andhra-pradesh/crafts/block`
+- [x] `/state/andhra-pradesh/crafts/lacquer`
+- [x] `/state/andhra-pradesh/crafts/metal`
+- [x] `/state/andhra-pradesh/crafts/pen`
+- [x] `/state/andhra-pradesh/crafts/weave`
+- [x] `/state/andhra-pradesh/crafts/wood`
 
 **products**
 
-- [ ] `/state/andhra-pradesh/products/floral-repeat-stole`
-- [ ] `/state/andhra-pradesh/products/green-woven-border-sari`
-- [ ] `/state/andhra-pradesh/products/ochre-lacquer-jar`
-- [ ] `/state/andhra-pradesh/products/peacock-floral-cloth-panel`
-- [ ] `/state/andhra-pradesh/products/rounded-metal-vase`
-- [ ] `/state/andhra-pradesh/products/village-bullock-cart`
+- [x] `/state/andhra-pradesh/products/floral-repeat-stole`
+- [x] `/state/andhra-pradesh/products/green-woven-border-sari`
+- [x] `/state/andhra-pradesh/products/ochre-lacquer-jar`
+- [x] `/state/andhra-pradesh/products/peacock-floral-cloth-panel`
+- [x] `/state/andhra-pradesh/products/rounded-metal-vase`
+- [x] `/state/andhra-pradesh/products/village-bullock-cart`
 
 **journal**
 
-- [ ] `/state/andhra-pradesh/journal/a-line-and-a-repeat`
-- [ ] `/state/andhra-pradesh/journal/colour-around-a-curve`
-- [ ] `/state/andhra-pradesh/journal/the-space-beside-a-border`
+- [x] `/state/andhra-pradesh/journal/a-line-and-a-repeat`
+- [x] `/state/andhra-pradesh/journal/colour-around-a-curve`
+- [x] `/state/andhra-pradesh/journal/the-space-beside-a-border`
 
 ### Arunachal Pradesh — 16 pages
 
@@ -1182,6 +1182,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Karnataka full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Kannada identity, regional artwork and distinct Kasuti/Lambani descriptions remain.
 
 - Tamil Nadu full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Tamil identity, regional artwork and distinct craft contexts remain.
+
+- Andhra Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Telugu identity, Kalamkari artwork and pen/block tradition distinctions remain.
 
 ## Definition of done
 

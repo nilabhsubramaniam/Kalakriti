@@ -49,3 +49,5 @@ The completed Kerala Hindi batch opts into existing language controls and Hindi 
 The completed Karnataka Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Karnataka; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Tamil Nadu Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Tamil Nadu; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Andhra Pradesh Hindi batch opts into existing language controls and Hindi branding via `lib/language/regions.ts`. The selector scope note includes Andhra Pradesh; menu destinations, native farewell and regional footer artwork remain unchanged.
