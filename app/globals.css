@@ -5049,3 +5049,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Andaman & Nicobar Hindi copy — preserve island artwork and theme slots. */
 .kk-an-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-an-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Lakshadweep Hindi copy — preserve island artwork and regional theme slots. */
+.kk-ld-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-ld-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **343 / 564**.
+- Content pages completed: **356 / 564**.
 - General pages: **1 / 6**.
-- State pages: **342 / 558**, across **36** current registry regions.
+- State pages: **355 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **343 / 565**.
+- Total page tasks including the fallback: **356 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -54,7 +54,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Jharkhand | 1 | 6 | 6 | 3 | 16 | 16 |
 | Karnataka | 1 | 6 | 6 | 3 | 16 | 16 |
 | Kerala | 1 | 6 | 6 | 3 | 16 | 16 |
-| Lakshadweep | 1 | 3 | 6 | 3 | 13 | 0 |
+| Lakshadweep | 1 | 3 | 6 | 3 | 13 | 13 |
 | Madhya Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Maharashtra | 1 | 6 | 6 | 3 | 16 | 0 |
 | Manipur | 1 | 5 | 6 | 3 | 15 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry and Andaman & Nicobar batches are now checked. Next in the original regional rollout order: Lakshadweep. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar and Lakshadweep batches are now checked. Next in the original regional rollout order: Rajasthan. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -614,28 +614,28 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/lakshadweep`
+- [x] `/state/lakshadweep`
 
 **crafts**
 
-- [ ] `/state/lakshadweep/crafts/coconut`
-- [ ] `/state/lakshadweep/crafts/cordage`
-- [ ] `/state/lakshadweep/crafts/weave`
+- [x] `/state/lakshadweep/crafts/coconut`
+- [x] `/state/lakshadweep/crafts/cordage`
+- [x] `/state/lakshadweep/crafts/weave`
 
 **products**
 
-- [ ] `/state/lakshadweep/products/lagoon-coconut-keepsake-box`
-- [ ] `/state/lakshadweep/products/lagoon-coir-mat`
-- [ ] `/state/lakshadweep/products/oval-coconut-shell-pendant`
-- [ ] `/state/lakshadweep/products/round-coir-coaster-set`
-- [ ] `/state/lakshadweep/products/spiral-braided-coir-piece`
-- [ ] `/state/lakshadweep/products/twisted-coir-craft-cord`
+- [x] `/state/lakshadweep/products/lagoon-coconut-keepsake-box`
+- [x] `/state/lakshadweep/products/lagoon-coir-mat`
+- [x] `/state/lakshadweep/products/oval-coconut-shell-pendant`
+- [x] `/state/lakshadweep/products/round-coir-coaster-set`
+- [x] `/state/lakshadweep/products/spiral-braided-coir-piece`
+- [x] `/state/lakshadweep/products/twisted-coir-craft-cord`
 
 **journal**
 
-- [ ] `/state/lakshadweep/journal/following-the-twist`
-- [ ] `/state/lakshadweep/journal/from-husk-to-worked-surface`
-- [ ] `/state/lakshadweep/journal/two-scales-of-shell-work`
+- [x] `/state/lakshadweep/journal/following-the-twist`
+- [x] `/state/lakshadweep/journal/from-husk-to-worked-surface`
+- [x] `/state/lakshadweep/journal/two-scales-of-shell-work`
 
 ### Madhya Pradesh — 16 pages
 
@@ -1190,6 +1190,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Puducherry full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Tamil identity, coastal artwork and region label remain.
 
 - Andaman & Nicobar full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The native Hindi identity, island artwork, access-information link and material-led descriptions remain.
+
+- Lakshadweep full batch: all 13 routes complete (1 overview, 3 collections, 6 products, 3 articles); 91 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Malayalam identity, island artwork, permit-information link and coir/shell material distinctions remain.
 
 ## Definition of done
 

@@ -57,3 +57,5 @@ The completed Telangana Hindi batch opts into existing language controls and Hin
 The completed Puducherry Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Puducherry; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Andaman & Nicobar Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes the islands; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Lakshadweep Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Lakshadweep; menu destinations, native farewell and regional footer artwork remain unchanged.
