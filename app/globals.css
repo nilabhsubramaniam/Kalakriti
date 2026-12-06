@@ -5081,3 +5081,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Assam Hindi copy — preserve regional artwork and theme slots. */
 .kk-as-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-as-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Meghalaya Hindi copy — preserve regional artwork and theme slots. */
+.kk-ml-journal[lang='hi'], .kk-ml-journal[lang='hi'] .kk-rj-native { font-family: var(--font-deva-stack); }
+.kk-ml-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

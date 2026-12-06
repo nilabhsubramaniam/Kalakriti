@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **452 / 564**.
+- Content pages completed: **467 / 564**.
 - General pages: **1 / 6**.
-- State pages: **451 / 558**, across **36** current registry regions.
+- State pages: **466 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **452 / 565**.
+- Total page tasks including the fallback: **467 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -58,7 +58,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Madhya Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
 | Maharashtra | 1 | 6 | 6 | 3 | 16 | 16 |
 | Manipur | 1 | 5 | 6 | 3 | 15 | 0 |
-| Meghalaya | 1 | 5 | 6 | 3 | 15 | 0 |
+| Meghalaya | 1 | 5 | 6 | 3 | 15 | 15 |
 | Mizoram | 1 | 5 | 6 | 3 | 15 | 0 |
 | Nagaland | 1 | 6 | 6 | 3 | 16 | 0 |
 | Odisha | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu and Assam batches are now checked. Next in the original regional rollout order: Meghalaya. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam and Meghalaya batches are now checked. Next in the original regional rollout order: Arunachal Pradesh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -730,30 +730,30 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/meghalaya`
+- [x] `/state/meghalaya`
 
 **crafts**
 
-- [ ] `/state/meghalaya/crafts/basketry`
-- [ ] `/state/meghalaya/crafts/dakmanda`
-- [ ] `/state/meghalaya/crafts/khneng`
-- [ ] `/state/meghalaya/crafts/pottery`
-- [ ] `/state/meghalaya/crafts/ryndia`
+- [x] `/state/meghalaya/crafts/basketry`
+- [x] `/state/meghalaya/crafts/dakmanda`
+- [x] `/state/meghalaya/crafts/khneng`
+- [x] `/state/meghalaya/crafts/pottery`
+- [x] `/state/meghalaya/crafts/ryndia`
 
 **products**
 
-- [ ] `/state/meghalaya/products/black-stitch-border-textile`
-- [ ] `/state/meghalaya/products/charcoal-hand-shaped-decorative-vase`
-- [ ] `/state/meghalaya/products/ivory-green-edge-woven-shawl`
-- [ ] `/state/meghalaya/products/ochre-border-woven-stole`
-- [ ] `/state/meghalaya/products/oval-cane-and-bamboo-basket`
-- [ ] `/state/meghalaya/products/red-geometric-woven-wrap`
+- [x] `/state/meghalaya/products/black-stitch-border-textile`
+- [x] `/state/meghalaya/products/charcoal-hand-shaped-decorative-vase`
+- [x] `/state/meghalaya/products/ivory-green-edge-woven-shawl`
+- [x] `/state/meghalaya/products/ochre-border-woven-stole`
+- [x] `/state/meghalaya/products/oval-cane-and-bamboo-basket`
+- [x] `/state/meghalaya/products/red-geometric-woven-wrap`
 
 **journal**
 
-- [ ] `/state/meghalaya/journal/a-curve-shaped-by-hand`
-- [ ] `/state/meghalaya/journal/a-line-stitched-at-the-edge`
-- [ ] `/state/meghalaya/journal/the-texture-before-the-pattern`
+- [x] `/state/meghalaya/journal/a-curve-shaped-by-hand`
+- [x] `/state/meghalaya/journal/a-line-stitched-at-the-edge`
+- [x] `/state/meghalaya/journal/the-texture-before-the-pattern`
 
 ### Mizoram — 15 pages
 
@@ -1206,6 +1206,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Daman & Diu full batch: all 7 routes complete (1 overview, 1 collection, 3 products, 2 articles); 49 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Gujarati identity, artwork, weave-specific labels and Dadra & Nagar Haveli companion links remain.
 
 - Assam full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Assamese identity, artwork, source craft contexts and attribution limits remain.
+
+- Meghalaya full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Khasi/Jaintia/Garo labels translate with the page; source cultural contexts and artwork remain.
 
 ## Definition of done
 
