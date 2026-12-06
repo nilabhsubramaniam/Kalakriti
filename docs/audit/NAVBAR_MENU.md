@@ -112,3 +112,5 @@ The completed Rajasthan Hindi batch opts into existing language controls and Hin
 The completed Gujarat Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Gujarat; menu destinations, native farewell and regional footer artwork remain unchanged.
 
 The completed Maharashtra Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Maharashtra; menu destinations, native farewell and regional footer artwork remain unchanged.
+
+The completed Goa Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Goa; menu destinations, native farewell and regional footer artwork remain unchanged.

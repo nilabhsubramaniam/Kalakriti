@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **404 / 564**.
+- Content pages completed: **420 / 564**.
 - General pages: **1 / 6**.
-- State pages: **403 / 558**, across **36** current registry regions.
+- State pages: **419 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **404 / 565**.
+- Total page tasks including the fallback: **420 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -46,7 +46,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Dadra & Nagar Haveli | 1 | 2 | 3 | 3 | 9 | 0 |
 | Daman & Diu | 1 | 1 | 3 | 2 | 7 | 0 |
 | Delhi | 1 | 6 | 6 | 3 | 16 | 16 |
-| Goa | 1 | 6 | 6 | 3 | 16 | 0 |
+| Goa | 1 | 6 | 6 | 3 | 16 | 16 |
 | Gujarat | 1 | 6 | 6 | 3 | 16 | 16 |
 | Haryana | 1 | 6 | 6 | 3 | 16 | 16 |
 | Himachal Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat and Maharashtra batches are now checked. Next in the original regional rollout order: Goa. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra and Goa batches are now checked. Next in the original regional rollout order: Dadra & Nagar Haveli, then Daman & Diu. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -374,31 +374,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/goa`
+- [x] `/state/goa`
 
 **crafts**
 
-- [ ] `/state/goa/crafts/bamboo`
-- [ ] `/state/goa/crafts/coconut`
-- [ ] `/state/goa/crafts/crochet`
-- [ ] `/state/goa/crafts/kunbi`
-- [ ] `/state/goa/crafts/pottery`
-- [ ] `/state/goa/crafts/tile`
+- [x] `/state/goa/crafts/bamboo`
+- [x] `/state/goa/crafts/coconut`
+- [x] `/state/goa/crafts/crochet`
+- [x] `/state/goa/crafts/kunbi`
+- [x] `/state/goa/crafts/pottery`
+- [x] `/state/goa/crafts/tile`
 
 **products**
 
-- [ ] `/state/goa/products/blue-floral-decorative-tile`
-- [ ] `/state/goa/products/coconut-shell-trinket-bowl`
-- [ ] `/state/goa/products/cream-floral-crochet-runner`
-- [ ] `/state/goa/products/oval-bamboo-storage-basket`
-- [ ] `/state/goa/products/red-check-woven-textile`
-- [ ] `/state/goa/products/red-clay-decorative-vase`
+- [x] `/state/goa/products/blue-floral-decorative-tile`
+- [x] `/state/goa/products/coconut-shell-trinket-bowl`
+- [x] `/state/goa/products/cream-floral-crochet-runner`
+- [x] `/state/goa/products/oval-bamboo-storage-basket`
+- [x] `/state/goa/products/red-check-woven-textile`
+- [x] `/state/goa/products/red-clay-decorative-vase`
 
 **journal**
 
-- [ ] `/state/goa/journal/a-check-and-its-border`
-- [ ] `/state/goa/journal/blue-lines-on-white`
-- [ ] `/state/goa/journal/pattern-in-the-open-space`
+- [x] `/state/goa/journal/a-check-and-its-border`
+- [x] `/state/goa/journal/blue-lines-on-white`
+- [x] `/state/goa/journal/pattern-in-the-open-space`
 
 ### Gujarat — 16 pages
 
@@ -1198,6 +1198,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Gujarat full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Gujarati identity, regional artwork and distinct craft processes/attribution limits remain.
 
 - Maharashtra full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Marathi identity, regional artwork, source craft contexts and attribution limits remain.
+
+- Goa full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Konkani identity, artwork, region labels and internal/external visitor-link handling remain.
 
 ## Definition of done
 
