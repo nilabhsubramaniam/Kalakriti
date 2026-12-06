@@ -2,6 +2,7 @@ import type { Metadata } from 'next';
 import { HomeImage as Image } from '@/components/language/HomeCopy';
 import { TranslatedArticle, LanguageNav } from '@/components/language/TranslatedArticle';
 import * as biharCopy from '@/lib/language/bihar';
+import * as tamilNaduCopy from '@/lib/language/tamil-nadu-copy';
 import * as karnatakaCopy from '@/lib/language/karnataka-copy';
 import * as keralaCopy from '@/lib/language/kerala-copy';
 import * as chandigarhCopy from '@/lib/language/chandigarh-copy';
@@ -42,7 +43,7 @@ export default function ProductDetail({ productId }: { productId?: string }) {
   const craft = page?.crafts?.find(item => item.id === product?.craft);
   if (!entry || !product?.image || !craft || !page) notFound();
   const local = isHindiRegion(page.slug);
-  const { copy, hindi, sentence } = page.slug === 'karnataka' ? karnatakaCopy : page.slug === 'kerala' ? keralaCopy : page.slug === 'chandigarh' ? chandigarhCopy : page.slug === 'delhi' ? delhiCopy : page.slug === 'haryana' ? haryanaCopy : page.slug === 'punjab' ? punjabCopy : page.slug === 'chhattisgarh' ? chhattisgarhCopy : page.slug === 'madhya-pradesh' ? madhyaPradeshCopy : page.slug === 'himachal-pradesh' ? himachalPradeshCopy : page.slug === 'uttarakhand' ? uttarakhandCopy : page.slug === 'uttar-pradesh' ? uttarPradeshCopy : page.slug === 'jharkhand' ? jharkhandCopy : page.slug === 'odisha' ? odishaCopy : page.slug === 'west-bengal' ? westBengalCopy : page.slug === 'jammu-and-kashmir' ? jammuKashmirCopy : biharCopy;
+  const { copy, hindi, sentence } = page.slug === 'tamil-nadu' ? tamilNaduCopy : page.slug === 'karnataka' ? karnatakaCopy : page.slug === 'kerala' ? keralaCopy : page.slug === 'chandigarh' ? chandigarhCopy : page.slug === 'delhi' ? delhiCopy : page.slug === 'haryana' ? haryanaCopy : page.slug === 'punjab' ? punjabCopy : page.slug === 'chhattisgarh' ? chhattisgarhCopy : page.slug === 'madhya-pradesh' ? madhyaPradeshCopy : page.slug === 'himachal-pradesh' ? himachalPradeshCopy : page.slug === 'uttarakhand' ? uttarakhandCopy : page.slug === 'uttar-pradesh' ? uttarPradeshCopy : page.slug === 'jharkhand' ? jharkhandCopy : page.slug === 'odisha' ? odishaCopy : page.slug === 'west-bengal' ? westBengalCopy : page.slug === 'jammu-and-kashmir' ? jammuKashmirCopy : biharCopy;
   const text = (source: string) => local ? copy(source) : source;
   const translate = (source: string) => local ? hindi(source) : source;
   const phrase = (source: string, values: Record<string, string>) => local ? sentence(source, values) : Object.entries(values).reduce((result, [key, value]) => result.replaceAll(`{${key}}`, value), source);

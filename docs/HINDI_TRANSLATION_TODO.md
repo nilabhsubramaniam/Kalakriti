@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **263 / 564**.
+- Content pages completed: **279 / 564**.
 - General pages: **1 / 6**.
-- State pages: **262 / 558**, across **36** current registry regions.
+- State pages: **278 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **263 / 565**.
+- Total page tasks including the fallback: **279 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -66,7 +66,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Punjab | 1 | 6 | 6 | 3 | 16 | 16 |
 | Rajasthan | 1 | 6 | 6 | 3 | 16 | 0 |
 | Sikkim | 1 | 5 | 6 | 3 | 15 | 0 |
-| Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 0 |
+| Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 16 |
 | Telangana | 1 | 6 | 6 | 3 | 16 | 0 |
 | Tripura | 1 | 5 | 6 | 3 | 15 | 0 |
 | Uttar Pradesh | 1 | 6 | 6 | 3 | 16 | 16 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala and Karnataka batches are now checked. Next in the original regional rollout order: Tamil Nadu. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka and Tamil Nadu batches are now checked. Next in the original regional rollout order: Andhra Pradesh. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -967,31 +967,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/tamil-nadu`
+- [x] `/state/tamil-nadu`
 
 **crafts**
 
-- [ ] `/state/tamil-nadu/crafts/bronze`
-- [ ] `/state/tamil-nadu/crafts/kanchi`
-- [ ] `/state/tamil-nadu/crafts/kottan`
-- [ ] `/state/tamil-nadu/crafts/mat`
-- [ ] `/state/tamil-nadu/crafts/painting`
-- [ ] `/state/tamil-nadu/crafts/toda`
+- [x] `/state/tamil-nadu/crafts/bronze`
+- [x] `/state/tamil-nadu/crafts/kanchi`
+- [x] `/state/tamil-nadu/crafts/kottan`
+- [x] `/state/tamil-nadu/crafts/mat`
+- [x] `/state/tamil-nadu/crafts/painting`
+- [x] `/state/tamil-nadu/crafts/toda`
 
 **products**
 
-- [ ] `/state/tamil-nadu/products/cast-peacock-ornament`
-- [ ] `/state/tamil-nadu/products/crimson-edge-korai-mat`
-- [ ] `/state/tamil-nadu/products/crimson-woven-border-sari`
-- [ ] `/state/tamil-nadu/products/ganesha-relief-painting`
-- [ ] `/state/tamil-nadu/products/geometric-palm-leaf-basket`
-- [ ] `/state/tamil-nadu/products/ivory-counted-stitch-stole`
+- [x] `/state/tamil-nadu/products/cast-peacock-ornament`
+- [x] `/state/tamil-nadu/products/crimson-edge-korai-mat`
+- [x] `/state/tamil-nadu/products/crimson-woven-border-sari`
+- [x] `/state/tamil-nadu/products/ganesha-relief-painting`
+- [x] `/state/tamil-nadu/products/geometric-palm-leaf-basket`
+- [x] `/state/tamil-nadu/products/ivory-counted-stitch-stole`
 
 **journal**
 
-- [ ] `/state/tamil-nadu/journal/from-wax-model-to-cast-form`
-- [ ] `/state/tamil-nadu/journal/the-depth-of-a-painted-surface`
-- [ ] `/state/tamil-nadu/journal/the-work-at-a-woven-corner`
+- [x] `/state/tamil-nadu/journal/from-wax-model-to-cast-form`
+- [x] `/state/tamil-nadu/journal/the-depth-of-a-painted-surface`
+- [x] `/state/tamil-nadu/journal/the-work-at-a-woven-corner`
 
 ### Telangana — 16 pages
 
@@ -1180,6 +1180,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Kerala full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Malayalam identity, Kasavu artwork and native-script font rule remain.
 
 - Karnataka full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Kannada identity, regional artwork and distinct Kasuti/Lambani descriptions remain.
+
+- Tamil Nadu full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Tamil identity, regional artwork and distinct craft contexts remain.
 
 ## Definition of done
 
