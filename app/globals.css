@@ -5073,3 +5073,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Dadra & Nagar Haveli Hindi copy — preserve regional artwork and theme slots. */
 .kk-dn-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-dn-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Daman & Diu Hindi copy — preserve regional artwork and theme slots. */
+.kk-dd-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-dd-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
