@@ -5041,3 +5041,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Telangana Hindi copy — preserve regional artwork and theme slots. */
 .kk-tg-journal[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-tg-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Puducherry Hindi copy — preserve coastal artwork and regional theme slots. */
+.kk-py-journal[lang='hi'] { font-family: var(--font-deva-stack); }
+.kk-py-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

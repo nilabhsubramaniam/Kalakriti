@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **311 / 564**.
+- Content pages completed: **327 / 564**.
 - General pages: **1 / 6**.
-- State pages: **310 / 558**, across **36** current registry regions.
+- State pages: **326 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **311 / 565**.
+- Total page tasks including the fallback: **327 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -62,7 +62,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Mizoram | 1 | 5 | 6 | 3 | 15 | 0 |
 | Nagaland | 1 | 6 | 6 | 3 | 16 | 0 |
 | Odisha | 1 | 6 | 6 | 3 | 16 | 16 |
-| Puducherry | 1 | 6 | 6 | 3 | 16 | 0 |
+| Puducherry | 1 | 6 | 6 | 3 | 16 | 16 |
 | Punjab | 1 | 6 | 6 | 3 | 16 | 16 |
 | Rajasthan | 1 | 6 | 6 | 3 | 16 | 0 |
 | Sikkim | 1 | 5 | 6 | 3 | 15 | 0 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh and Telangana batches are now checked. Next in the original regional rollout order: Puducherry. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana and Puducherry batches are now checked. Next in the original regional rollout order: Andaman & Nicobar, then Lakshadweep. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -848,31 +848,31 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/puducherry`
+- [x] `/state/puducherry`
 
 **crafts**
 
-- [ ] `/state/puducherry/crafts/ceramic`
-- [ ] `/state/puducherry/crafts/clay`
-- [ ] `/state/puducherry/crafts/mache`
-- [ ] `/state/puducherry/crafts/mat`
-- [ ] `/state/puducherry/crafts/paper`
-- [ ] `/state/puducherry/crafts/stitch`
+- [x] `/state/puducherry/crafts/ceramic`
+- [x] `/state/puducherry/crafts/clay`
+- [x] `/state/puducherry/crafts/mache`
+- [x] `/state/puducherry/crafts/mat`
+- [x] `/state/puducherry/crafts/paper`
+- [x] `/state/puducherry/crafts/stitch`
 
 **products**
 
-- [ ] `/state/puducherry/products/coastal-border-grass-mat`
-- [ ] `/state/puducherry/products/deckle-edge-stitched-notebook`
-- [ ] `/state/puducherry/products/floral-embroidered-cushion-cover`
-- [ ] `/state/puducherry/products/incised-terracotta-horse`
-- [ ] `/state/puducherry/products/painted-floral-bird`
-- [ ] `/state/puducherry/products/sea-teal-studio-vase`
+- [x] `/state/puducherry/products/coastal-border-grass-mat`
+- [x] `/state/puducherry/products/deckle-edge-stitched-notebook`
+- [x] `/state/puducherry/products/floral-embroidered-cushion-cover`
+- [x] `/state/puducherry/products/incised-terracotta-horse`
+- [x] `/state/puducherry/products/painted-floral-bird`
+- [x] `/state/puducherry/products/sea-teal-studio-vase`
 
 **journal**
 
-- [ ] `/state/puducherry/journal/a-sheet-and-its-edges`
-- [ ] `/state/puducherry/journal/the-space-between-stitches`
-- [ ] `/state/puducherry/journal/the-warmth-of-fired-clay`
+- [x] `/state/puducherry/journal/a-sheet-and-its-edges`
+- [x] `/state/puducherry/journal/the-space-between-stitches`
+- [x] `/state/puducherry/journal/the-warmth-of-fired-clay`
 
 ### Punjab — 16 pages
 
@@ -1186,6 +1186,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Andhra Pradesh full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Telugu identity, Kalamkari artwork and pen/block tradition distinctions remain.
 
 - Telangana full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Telugu identity, artwork and distinct weaving/painting/metalwork descriptions remain.
+
+- Puducherry full batch: all 16 routes complete (1 overview, 6 collections, 6 products, 3 articles); 112 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. The Tamil identity, coastal artwork and region label remain.
 
 ## Definition of done
 
