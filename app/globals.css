@@ -5105,3 +5105,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Tripura Hindi copy — preserve regional artwork and theme slots. */
 .kk-tp-journal[lang='hi'], .kk-tp-journal[lang='hi'] .kk-rj-native { font-family: var(--font-deva-stack); }
 .kk-tp-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Sikkim Hindi copy — preserve regional artwork and theme slots. */
+.kk-sk-journal[lang='hi'], .kk-sk-journal[lang='hi'] .kk-rj-native { font-family: var(--font-deva-stack); }
+.kk-sk-journal[lang='hi'] :is(h1,h2,h3) { font-family: var(--font-deva-stack); line-height: 1.45; }

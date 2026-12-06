@@ -4,11 +4,11 @@ Updated 2026-12-06. This tracks **complete page content**, not merely translated
 
 ## Progress
 
-- Content pages completed: **544 / 564**.
+- Content pages completed: **559 / 564**.
 - General pages: **1 / 6**.
-- State pages: **543 / 558**, across **36** current registry regions.
+- State pages: **558 / 558**, across **36** current registry regions.
 - 404 fallback: **0 / 1**, tracked separately.
-- Total page tasks including the fallback: **544 / 565**.
+- Total page tasks including the fallback: **559 / 565**.
 
 Inventory source: the production prerender manifest and actual App Router files. Favicon is excluded. The build's 568 work items include framework/metadata work and are not the count of customer-facing content pages. Counts reflect the repository's existing region registry, including its separate Dadra & Nagar Haveli and Daman & Diu entries.
 
@@ -65,7 +65,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 | Puducherry | 1 | 6 | 6 | 3 | 16 | 16 |
 | Punjab | 1 | 6 | 6 | 3 | 16 | 16 |
 | Rajasthan | 1 | 6 | 6 | 3 | 16 | 16 |
-| Sikkim | 1 | 5 | 6 | 3 | 15 | 0 |
+| Sikkim | 1 | 5 | 6 | 3 | 15 | 15 |
 | Tamil Nadu | 1 | 6 | 6 | 3 | 16 | 16 |
 | Telangana | 1 | 6 | 6 | 3 | 16 | 16 |
 | Tripura | 1 | 5 | 6 | 3 | 15 | 15 |
@@ -75,7 +75,7 @@ Inventory source: the production prerender manifest and actual App Router files.
 
 ## Per-page state checklist
 
-Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur, Mizoram and Tripura batches are now checked. Next in the original regional rollout order: Sikkim. Continue through the remaining states in small verified batches. General pages can be translated between these batches; their checkboxes stay pending until their own content is complete.
+Start with the Bihar overview, then its craft collections, product/painting details and journal articles. The complete Bihar, Jammu & Kashmir, West Bengal, Odisha, Jharkhand, Uttar Pradesh, Uttarakhand, Himachal Pradesh, Madhya Pradesh, Chhattisgarh, Punjab, Haryana, Delhi, Chandigarh, Kerala, Karnataka, Tamil Nadu, Andhra Pradesh, Telangana, Puducherry, Andaman & Nicobar, Lakshadweep, Rajasthan, Gujarat, Maharashtra, Goa, Dadra & Nagar Haveli, Daman & Diu, Assam, Meghalaya, Arunachal Pradesh, Nagaland, Manipur, Mizoram, Tripura and Sikkim batches are now checked. All 36 regional batches are complete. Next: the general craft directory (`/crafts`), followed by the remaining general pages and 404 fallback. Their checkboxes stay pending until their own content is complete.
 
 ### Bihar — 26 pages
 
@@ -938,30 +938,30 @@ Start with the Bihar overview, then its craft collections, product/painting deta
 
 **Overview**
 
-- [ ] `/state/sikkim`
+- [x] `/state/sikkim`
 
 **crafts**
 
-- [ ] `/state/sikkim/crafts/bamboo`
-- [ ] `/state/sikkim/crafts/carpet`
-- [ ] `/state/sikkim/crafts/lepcha`
-- [ ] `/state/sikkim/crafts/paper`
-- [ ] `/state/sikkim/crafts/wood`
+- [x] `/state/sikkim/crafts/bamboo`
+- [x] `/state/sikkim/crafts/carpet`
+- [x] `/state/sikkim/crafts/lepcha`
+- [x] `/state/sikkim/crafts/paper`
+- [x] `/state/sikkim/crafts/wood`
 
 **products**
 
-- [ ] `/state/sikkim/products/blue-geometric-pile-carpet`
-- [ ] `/state/sikkim/products/deckle-edge-handmade-paper-set`
-- [ ] `/state/sikkim/products/fine-stripe-table-runner`
-- [ ] `/state/sikkim/products/fine-stripe-woven-stole`
-- [ ] `/state/sikkim/products/geometric-carved-keepsake-box`
-- [ ] `/state/sikkim/products/rounded-corner-bamboo-tray`
+- [x] `/state/sikkim/products/blue-geometric-pile-carpet`
+- [x] `/state/sikkim/products/deckle-edge-handmade-paper-set`
+- [x] `/state/sikkim/products/fine-stripe-table-runner`
+- [x] `/state/sikkim/products/fine-stripe-woven-stole`
+- [x] `/state/sikkim/products/geometric-carved-keepsake-box`
+- [x] `/state/sikkim/products/rounded-corner-bamboo-tray`
 
 **journal**
 
-- [ ] `/state/sikkim/journal/a-pattern-with-a-raised-surface`
-- [ ] `/state/sikkim/journal/a-sheet-and-its-fibres`
-- [ ] `/state/sikkim/journal/between-the-coloured-stripes`
+- [x] `/state/sikkim/journal/a-pattern-with-a-raised-surface`
+- [x] `/state/sikkim/journal/a-sheet-and-its-fibres`
+- [x] `/state/sikkim/journal/between-the-coloured-stripes`
 
 ### Tamil Nadu — 16 pages
 
@@ -1218,6 +1218,8 @@ Completed means translation plus technical verification; the separate fluent edi
 - Mizoram full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; named textile contexts, attribution limits and artwork remain.
 
 - Tripura full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; Risa/Rignai cultural contexts, material distinctions and artwork remain.
+
+- Sikkim full batch: all 15 routes complete (1 overview, 5 collections, 6 products, 3 articles); 105 responsive checks, Hindi image alternatives/visitor labels, English restoration, original theme/link comparisons and live-gallery/cart flows passed. Introductory text translates with the page; named-tradition limits, material distinctions and artwork remain.
 
 ## Definition of done
 
