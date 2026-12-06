@@ -5113,3 +5113,7 @@ body:has(.kk-explore) > .kk-site-footer { display: block; }
 /* Explore India Hindi copy — retain map geometry and regional colour slots. */
 .kk-explore-page[lang='hi'] { font-family: var(--font-deva-stack); }
 .kk-explore-page[lang='hi'] :is(h1,h2), .kk-explore-page[lang='hi'] .kk-select-trigger { font-family: var(--font-deva-stack); line-height: 1.45; }
+
+/* Hindi general-page typography — preserve craft, cart and account themes. */
+:is(.kk-craft-directory,.kk-cart-page,.kk-auth-page,.kk-craft-zoom)[lang='hi'], :is(.kk-craft-directory,.kk-cart-page,.kk-auth-page,.kk-craft-zoom)[lang='hi'] :is(h1,h2,h3,button,input,select) { font-family: var(--font-deva-stack); }
+:is(.kk-craft-directory,.kk-cart-page,.kk-auth-page)[lang='hi'] :is(h1,h2,h3) { line-height: 1.45; }

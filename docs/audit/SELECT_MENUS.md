@@ -22,3 +22,9 @@ TypeScript, strict ESLint and an isolated production build pass. Browser checks 
 ## Explore Hindi interface — 2026-12-06
 
 The Explore state picker now passes translated state/group labels while retaining original option values. `SelectField` opts its existing portal interface into Hindi on `/explore` through the optional Explore scope of `useRegionalLanguage`; other consumers retain their previous scope. Search instructions, empty results and accessible labels translate without changing the selected region. No menu styling or dependencies changed.
+
+## Published general-page language scope — 2026-12-06
+
+Craft/state filters, craft/cart shopping-region controls and login country labels now follow the current language. Original option values and market/country identifiers are retained. The optional picker scope now includes Explore and login; shared commerce controls also recognize crafts/cart. Signup controls keep their previous language scope. Hindi country options, craft filtering, EUR selection and saved market state passed in Chrome.
+
+Signup now joins login in the translated country-picker scope. Country values and dialling codes remain unchanged; Hindi options and the original Indian mobile rule passed in Chrome. Earlier scope notes describe the preceding batch.

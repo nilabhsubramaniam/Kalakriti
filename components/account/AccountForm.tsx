@@ -1,4 +1,5 @@
 'use client';
+import { useGeneralLanguage } from '@/components/language/GeneralCopy';
 
 import { useEffect, useId, useRef, useState, type FormEvent } from 'react';
 import Link from 'next/link';
@@ -41,6 +42,7 @@ const COPY = {
  * Submission goes through `submitAccountRequest`, which has no backend yet.
  */
 export default function AccountForm({ mode }: { mode: AccountMode }) {
+  const { t } = useGeneralLanguage();
   const id = useId();
   const [method, setMethod] = useState<AccountMethod>('password');
   const [values, setValues] = useState<AccountValues>(emptyAccountValues);
@@ -118,15 +120,12 @@ export default function AccountForm({ mode }: { mode: AccountMode }) {
     return (
       <section className="kk-auth-done" aria-labelledby={`${id}-done`}>
         <MailCheck size={34} strokeWidth={1.5} aria-hidden="true" />
-        <h2 id={`${id}-done`} ref={doneRef} tabIndex={-1}>{name ? `Thank you, ${name}.` : 'Thank you.'}</h2>
-        <p className="kk-auth-done-lead">{copy.done}</p>
-        <p>
-          Kalakriti accounts open soon. This is a preview: nothing was sent or stored,
-          and your details have not left this device.
-        </p>
+        <h2 id={`${id}-done`} ref={doneRef} tabIndex={-1}>{name ? t('Thank you, {name}.', { name }) : t('Thank you.')}</h2>
+        <p className="kk-auth-done-lead">{t(copy.done)}</p>
+        <p>{t("Kalakriti accounts open soon. This is a preview: nothing was sent or stored, and your details have not left this device.")}</p>
         <div className="kk-auth-done-actions">
-          <Link className="kk-auth-submit" href="/explore">Continue exploring <ArrowRight size={17} aria-hidden="true" /></Link>
-          <button className="kk-auth-text-button" type="button" onClick={reset}>Back to the form</button>
+          <Link className="kk-auth-submit" href="/explore">{t("Continue exploring")}<ArrowRight size={17} aria-hidden="true" /></Link>
+          <button className="kk-auth-text-button" type="button" onClick={reset}>{t("Back to the form")}</button>
         </div>
       </section>
     );
@@ -134,24 +133,21 @@ export default function AccountForm({ mode }: { mode: AccountMode }) {
 
   return (
     <form className="kk-auth-form" noValidate onSubmit={submit} aria-describedby={`${id}-preview`}>
-      <div className="kk-auth-methods" role="group" aria-label={mode === 'signin' ? 'How would you like to sign in?' : 'How would you like to sign up?'}>
+      <div className="kk-auth-methods" role="group" aria-label={t(mode === 'signin' ? 'How would you like to sign in?' : 'How would you like to sign up?')}>
         <button type="button" aria-pressed={method === 'password'} onClick={() => chooseMethod('password')}>
-          <KeyRound size={17} aria-hidden="true" />Password
-        </button>
+          <KeyRound size={17} aria-hidden="true" />{t("Password")}</button>
         <button type="button" aria-pressed={method === 'link'} onClick={() => chooseMethod('link')}>
-          <Mail size={17} aria-hidden="true" />Email link
-        </button>
+          <Mail size={17} aria-hidden="true" />{t("Email link")}</button>
         <button type="button" aria-pressed={method === 'phone'} onClick={() => chooseMethod('phone')}>
-          <Smartphone size={17} aria-hidden="true" />Mobile
-        </button>
+          <Smartphone size={17} aria-hidden="true" />{t("Mobile")}</button>
       </div>
 
       {listed.length > 0 && (
         <div className="kk-auth-summary" ref={summaryRef} tabIndex={-1} role="alert" aria-labelledby={`${id}-summary`} key={summaryKey}>
-          <h2 id={`${id}-summary`}><CircleAlert size={18} aria-hidden="true" />Please check {listed.length === 1 ? 'this detail' : `these ${listed.length} details`}</h2>
+          <h2 id={`${id}-summary`}><CircleAlert size={18} aria-hidden="true" />{t(listed.length === 1 ? 'Please check this detail' : 'Please check these {count} details', { count: listed.length })}</h2>
           <ul>
             {listed.map(field => (
-              <li key={field}><a href={`#${fieldId(field)}`} onClick={event => { event.preventDefault(); document.getElementById(fieldId(field))?.focus(); }}>{errors[field]}</a></li>
+              <li key={field}><a href={`#${fieldId(field)}`} onClick={event => { event.preventDefault(); document.getElementById(fieldId(field))?.focus(); }}>{t(errors[field]!)}</a></li>
             ))}
           </ul>
         </div>
@@ -187,10 +183,10 @@ export default function AccountForm({ mode }: { mode: AccountMode }) {
         <Field field="phone" id={fieldId('phone')} error={errors.phone} hint={PHONE_HINT}>
           <div className="kk-auth-phone">
             <SelectField
-              aria-label="Country code" name="countryCode" value={values.countryCode} autoComplete="tel-country-code"
+              aria-label={t("Country code")} name="countryCode" value={values.countryCode} autoComplete="tel-country-code"
               onChange={event => update('countryCode', event.target.value)}
             >
-              {COUNTRY_CODES.map(country => <option key={country.code} value={country.code}>{country.label}</option>)}
+              {COUNTRY_CODES.map(country => <option key={country.code} value={country.code}>{t(country.label)}</option>)}
             </SelectField>
             <input
               id={fieldId('phone')} name="phone" type="tel" inputMode="tel" value={values.phone}
@@ -216,39 +212,33 @@ export default function AccountForm({ mode }: { mode: AccountMode }) {
             />
             <button type="button" aria-pressed={showPassword} aria-controls={fieldId('password')} onClick={() => setShowPassword(shown => !shown)}>
               {showPassword ? <EyeOff size={18} aria-hidden="true" /> : <Eye size={18} aria-hidden="true" />}
-              <span>{showPassword ? 'Hide' : 'Show'}</span><span className="kk-sr-only"> password</span>
+              <span>{t(showPassword ? 'Hide' : 'Show')}</span><span className="kk-sr-only">{t(' password')}</span>
             </button>
           </div>
         </Field>
       )}
 
       {method === 'link' && (
-        <p className="kk-auth-note">
-          We’ll email you a one-time link{mode === 'signup' ? ' to confirm your address and finish your account' : ' that signs you in'} — no password to remember.
-        </p>
+        <p className="kk-auth-note">{t(mode === 'signup' ? 'We’ll email you a one-time link to confirm your address and finish your account — no password to remember.' : 'We’ll email you a one-time link that signs you in — no password to remember.')}</p>
       )}
 
       {mode === 'signin' && method === 'password' && (
         <div className="kk-auth-options">
-          <Check name="remember" checked={values.remember} onChange={checked => update('remember', checked)}>Keep me signed in on this device</Check>
-          <button className="kk-auth-text-button" type="button" onClick={() => chooseMethod('link')}>Forgot your password?</button>
+          <Check name="remember" checked={values.remember} onChange={checked => update('remember', checked)}>{t("Keep me signed in on this device")}</Check>
+          <button className="kk-auth-text-button" type="button" onClick={() => chooseMethod('link')}>{t("Forgot your password?")}</button>
         </div>
       )}
       {mode === 'signup' && (
-        <Check name="updates" checked={values.updates} onChange={checked => update('updates', checked)}>
-          Email me when new regional chapters open (optional)
-        </Check>
+        <Check name="updates" checked={values.updates} onChange={checked => update('updates', checked)}>{t("Email me when new regional chapters open (optional)")}</Check>
       )}
 
-      {submitError && <p className="kk-auth-field-error" role="alert">{submitError}</p>}
+      {submitError && <p className="kk-auth-field-error" role="alert">{t(submitError)}</p>}
 
       <button className="kk-auth-submit" type="submit" disabled={status === 'pending'}>
-        {status === 'pending' ? 'One moment…' : copy.submit}<ArrowRight size={17} aria-hidden="true" />
+        {t(status === 'pending' ? 'One moment…' : copy.submit)}<ArrowRight size={17} aria-hidden="true" />
       </button>
 
-      <p className="kk-auth-preview" id={`${id}-preview`}>
-        Preview: accounts open soon. This form checks your details but does not send them anywhere yet.
-      </p>
+      <p className="kk-auth-preview" id={`${id}-preview`}>{t("Preview: accounts open soon. This form checks your details but does not send them anywhere yet.")}</p>
     </form>
   );
 }
@@ -256,12 +246,13 @@ export default function AccountForm({ mode }: { mode: AccountMode }) {
 function Field({ field, id, error, hint, children }: {
   field: AccountField; id: string; error?: string; hint?: string; children: React.ReactNode;
 }) {
+  const { t } = useGeneralLanguage();
   return (
     <div className="kk-auth-field" data-invalid={error ? 'true' : undefined}>
-      <label htmlFor={id}>{LABELS[field]}</label>
-      {hint && <p className="kk-auth-hint" id={`${id}-hint`}>{hint}</p>}
+      <label htmlFor={id}>{t(LABELS[field])}</label>
+      {hint && <p className="kk-auth-hint" id={`${id}-hint`}>{t(hint)}</p>}
       {children}
-      {error && <p className="kk-auth-field-error" id={`${id}-error`}><CircleAlert size={15} aria-hidden="true" />{error}</p>}
+      {error && <p className="kk-auth-field-error" id={`${id}-error`}><CircleAlert size={15} aria-hidden="true" />{t(error)}</p>}
     </div>
   );
 }

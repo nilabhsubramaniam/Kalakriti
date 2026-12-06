@@ -30,10 +30,10 @@ export function useLanguage() {
   } };
 }
 
-/** Detail controls use published regional scope; the picker can also opt into Explore. */
-export function useRegionalLanguage(includeExplore = false) {
+/** Detail controls use published regional scope; published shopping pages are included, and the picker also covers Explore and account pages. */
+export function useRegionalLanguage(includePagePicker = false) {
   const context = useLanguage();
-  const enabled = isHindiRegionPath(context.path) || (includeExplore && context.path === '/explore');
+  const enabled = isHindiRegionPath(context.path) || context.path === '/crafts' || context.path === '/cart' || (includePagePicker && (context.path === '/explore' || context.path === '/login' || context.path === '/signup'));
   return { ...context, enabled, t: (source: string, values?: Record<string, string | number>) => {
     if (enabled) return context.t(source, values);
     let text = source;

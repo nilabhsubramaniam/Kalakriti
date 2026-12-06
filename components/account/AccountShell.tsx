@@ -1,3 +1,4 @@
+import { GeneralArticle, GeneralNav, GeneralText } from '@/components/language/GeneralCopy';
 import Link from 'next/link';
 import { Map } from 'lucide-react';
 import AccountForm from '@/components/account/AccountForm';
@@ -19,24 +20,24 @@ const HEADINGS: Record<AccountMode, { eyebrow: string; title: string; lead: stri
   },
 };
 
-/** The static form shell shares Mithila's palette; only the backdrop and form hydrate. */
+/** Static Mithila shell; localized text, backdrop and form hydrate independently. */
 export default function AccountShell({ mode }: { mode: AccountMode }) {
   const heading = HEADINGS[mode];
-  return <article className="kk-auth-page kk-auth-immersive" data-account-mode={mode} style={stateThemeVars('Bihar')}>
+  return <GeneralArticle className="kk-auth-page kk-auth-immersive" data-account-mode={mode} style={stateThemeVars('Bihar')}>
     <div className="kk-auth-layout">
       <AccountBackdrop />
       <section className="kk-auth-card" aria-labelledby="account-title">
-        <div className="kk-auth-card-heading"><Motif name="fish" size={34} strokeWidth={1.3} className="kk-auth-mark" /><p className="kk-auth-eyebrow">{heading.eyebrow}</p></div>
-        <h1 id="account-title">{heading.title}</h1>
-        <p className="kk-auth-lead">{heading.lead}</p>
-        <nav className="kk-auth-switch" aria-label="Account">
-          <Link href="/login" aria-current={mode === 'signin' ? 'page' : undefined}>Sign in</Link>
-          <Link href="/signup" aria-current={mode === 'signup' ? 'page' : undefined}>Create account</Link>
-        </nav>
+        <div className="kk-auth-card-heading"><Motif name="fish" size={34} strokeWidth={1.3} className="kk-auth-mark" /><p className="kk-auth-eyebrow"><GeneralText source={heading.eyebrow} /></p></div>
+        <h1 id="account-title"><GeneralText source={heading.title} /></h1>
+        <p className="kk-auth-lead"><GeneralText source={heading.lead} /></p>
+        <GeneralNav className="kk-auth-switch" aria-label="Account">
+          <Link href="/login" aria-current={mode === 'signin' ? 'page' : undefined}><GeneralText source="Sign in" /></Link>
+          <Link href="/signup" aria-current={mode === 'signup' ? 'page' : undefined}><GeneralText source="Create account" /></Link>
+        </GeneralNav>
         <AccountForm key={mode} mode={mode} />
-        <p className="kk-auth-alt">{mode === 'signin' ? <>New to Kalakriti? <Link href="/signup">Create an account</Link></> : <>Already have an account? <Link href="/login">Sign in</Link></>}</p>
+        <p className="kk-auth-alt">{mode === 'signin' ? <><GeneralText source="New to Kalakriti?" />{' '}<Link href="/signup"><GeneralText source="Create an account" /></Link></> : <><GeneralText source="Already have an account?" />{' '}<Link href="/login"><GeneralText source="Sign in" /></Link></>}</p>
       </section>
     </div>
-    <footer className="kk-auth-page-footer"><p>Rooted in Mithila. Open to India.</p><Link href="/explore">Keep exploring<Map size={15} aria-hidden="true" /></Link></footer>
-  </article>;
+    <footer className="kk-auth-page-footer"><p><GeneralText source="Rooted in Mithila. Open to India." /></p><Link href="/explore"><GeneralText source="Keep exploring" /><Map size={15} aria-hidden="true" /></Link></footer>
+  </GeneralArticle>;
 }

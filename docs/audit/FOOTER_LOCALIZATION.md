@@ -89,3 +89,7 @@ The completed Tripura Hindi batch opts into existing language controls and Hindi
 The completed Sikkim Hindi batch opts into existing language controls and Hindi branding through `lib/language/regions.ts`. The selector scope note includes Sikkim; menu destinations, native farewell and regional footer artwork remain unchanged. All 36 regional entries now support Hindi page bodies; remaining general pages are tracked separately.
 
 The completed Explore India Hindi batch adds `/explore` to the existing Hindi-brand scope and selector availability note. Original menu destinations, regional footer artwork and native farewell remain unchanged.
+
+The completed crafts/cart/login Hindi batch adds these three paths to existing Hindi-brand scope through `isHindiGeneralPath`. English branding, menu destinations, native farewells and language-menu simplicity remain. Signup remains outside this body/branding scope until its own batch.
+
+Signup now joins the published general-page Hindi-brand scope through `isHindiGeneralPath`. It uses the existing Hindi wordmark and tagline; no menu destination, footer artwork or language-menu availability text was added.

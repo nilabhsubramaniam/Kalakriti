@@ -6,3 +6,8 @@ export function isHindiRegion(slug: string): slug is typeof hindiRegions[number]
 export function isHindiRegionPath(path: string): boolean {
   return path.startsWith('/state/') && isHindiRegion(path.split('/')[2] ?? '');
 }
+
+/** General page bodies published for Hindi, independently of regional batches. */
+export function isHindiGeneralPath(path: string): boolean {
+  return ['/crafts', '/cart', '/login', '/signup'].includes(path);
+}

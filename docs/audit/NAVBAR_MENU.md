@@ -140,3 +140,7 @@ The completed Explore India Hindi batch adds `/explore` to the existing Hindi-br
 ## Language menu simplification — 2026-12-06
 
 Removed the availability/scope note from the language menu in both languages. The heading, language options, selected indicator and interaction behavior remain. Earlier batch notes above describe the historical rollout.
+
+The completed crafts/cart/login Hindi batch adds these three paths to existing Hindi-brand scope through `isHindiGeneralPath`. English branding, menu destinations, native farewells and language-menu simplicity remain. Signup remains outside this body/branding scope until its own batch.
+
+Signup now joins the published general-page Hindi-brand scope through `isHindiGeneralPath`. It uses the existing Hindi wordmark and tagline; no menu destination, footer artwork or language-menu availability text was added.
